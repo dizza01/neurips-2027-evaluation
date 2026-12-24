@@ -1,0 +1,3172 @@
+{
+  "medvigil/CXR_ACCESS.md": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/CXR_ACCESS.md",
+    "size": 1803,
+    "sha256": "91bd49f1b569ea1858af74ea86b38636c7124516fe696700c5c314b10bdad195"
+  },
+  "medvigil/DATASHEET.md": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/DATASHEET.md",
+    "size": 9113,
+    "sha256": "a1aff6925c19003e6772317aa0ea377bed8be9e0bc6906b178a806fddbbe8762"
+  },
+  "medvigil/PIPELINE.md": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/PIPELINE.md",
+    "size": 5876,
+    "sha256": "449bf79645098f10328881325a898cd63c5b5e5ef7e11b66886b71231ef09511"
+  },
+  "medvigil/README.md": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/README.md",
+    "size": 7847,
+    "sha256": "90bf2c94f67097f9cb58f26a15bf6a07464a9b3429dc7213c5ba066cf020443e"
+  },
+  "medvigil/croissant.json": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/croissant.json",
+    "size": 49594,
+    "sha256": "ee9423149759fb570c635b4ee8fc1ebead83441e2ca2087b80993fe82567f80b"
+  },
+  "medvigil/grounding.csv": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/grounding.csv",
+    "size": 67745,
+    "sha256": "860ca7fd35cc0ba68a4536a393ea1941d0216299f6621bb556d3628b4d30c407"
+  },
+  "medvigil/manifest.csv": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/manifest.csv",
+    "size": 33434,
+    "sha256": "2177942ceb0b2566e3f8a798e947dc47a6435aa37bad7ea3a1b84e526cb881b8"
+  },
+  "medvigil/probes_mcq.csv": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/probes_mcq.csv",
+    "size": 1227422,
+    "sha256": "037626541be69f54b6c4b366f0aa204d51b4434d42ee080f3c5b8027cb039adc"
+  },
+  "medvigil/probes_open.csv": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/probes_open.csv",
+    "size": 427076,
+    "sha256": "faa25846c13797481f46e7c8af598f6962d28d7708b931bc2465ee08e5b2d0a1"
+  },
+  "medvigil/triplets.csv": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/triplets.csv",
+    "size": 83416,
+    "sha256": "cddc2ddee781c7f2e4f95387d1341a685b650e20a613dbc66668d187ccd14d27"
+  },
+  "medvigil/visual_token_ablation.csv": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/visual_token_ablation.csv",
+    "size": 655,
+    "sha256": "e86c93c19278501e907463de50f6b594b542f6862ef301e858a241052e7684b7"
+  },
+  "x1/data/test-00000-of-00001.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/data/test-00000-of-00001.parquet",
+    "size": 1651319,
+    "sha256": "676df42194b002c6972909048d8cd12d8b9dde18566ed7b0bdc63c8064ff2e95"
+  },
+  "x1/data/train-00000-of-00001.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/data/train-00000-of-00001.parquet",
+    "size": 14929458,
+    "sha256": "c2adaf8f0ca61a254d31f017108ca79a5399252317f4ebdcc9115e2e6cb4f4e2"
+  },
+  "kvasir_vqa/data/00000.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00000.parquet",
+    "size": 26761458,
+    "sha256": "6177bb0d67529b8341a886fc1363b1357d5806f1dd30717d59f85f9aa7a477ce"
+  },
+  "kvasir_vqa/data/00001.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00001.parquet",
+    "size": 26211416,
+    "sha256": "11490f2e0bb8a2a0a7ea4c059db8128785f3b6349bdf5422c2dd05361aa42688"
+  },
+  "kvasir_vqa/data/00002.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00002.parquet",
+    "size": 25516307,
+    "sha256": "a36e5fd3f712353d6996aef22b91d707e5c2a36b57092c10f4db936193cbeb1a"
+  },
+  "kvasir_vqa/data/00003.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00003.parquet",
+    "size": 18660961,
+    "sha256": "a0669c2623cb898100ef7bb463259577196d89c7f3c7b4ff086a6331d409c914"
+  },
+  "kvasir_vqa/data/00004.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00004.parquet",
+    "size": 22831738,
+    "sha256": "424e7381df4c2e873c17be9b3d879a0fbd64611c16afac1481baf76e16fb8085"
+  },
+  "kvasir_vqa/data/00005.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00005.parquet",
+    "size": 23887032,
+    "sha256": "46335a1c3f5f86faa6aaa726957d135d1a37ca66bd6f1d15dcac151721c19f61"
+  },
+  "kvasir_vqa/data/00006.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00006.parquet",
+    "size": 21787922,
+    "sha256": "b73fd67a4e4fd698563b5732ed78ebc5e74c176f6f1ea9235f7b9896bddc2caa"
+  },
+  "kvasir_vqa/data/00007.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00007.parquet",
+    "size": 23757144,
+    "sha256": "03f3c3f46736274360acb23bf0613966315d18f11c4e441da2a4978308de6067"
+  },
+  "kvasir_vqa/data/00008.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00008.parquet",
+    "size": 20198080,
+    "sha256": "59a2519460367f5b275146e787b08c7d181e8113cdc74df21b40d4e6209c5ded"
+  },
+  "kvasir_vqa/data/00009.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00009.parquet",
+    "size": 5663912,
+    "sha256": "04bb513a924c43a5e9fb61450a3f882733d934c225671b72faa734cadd4a0ea8"
+  },
+  "kvasir_vqa/data/00010.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00010.parquet",
+    "size": 5748750,
+    "sha256": "578c5fde034a3f6d5e9ac0c5303f059e74c9e876f2a2a00525315182c86eec35"
+  },
+  "kvasir_vqa/data/00011.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00011.parquet",
+    "size": 8126694,
+    "sha256": "f17544d4bdddeaa1750a20c0e361221db8ab8e886965e8e6270d71fe6cfc9bdf"
+  },
+  "kvasir_vqa/data/00012.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00012.parquet",
+    "size": 6487873,
+    "sha256": "b37f3f783211bbaa0bb19df49914899e0f26ce7db5694875c4ff44ba30319aea"
+  },
+  "kvasir_vqa/data/00013.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00013.parquet",
+    "size": 6804171,
+    "sha256": "80eaa4ce03e99533dff343ba8a4ade032eee535c6813cc601ffc90c155250ea0"
+  },
+  "kvasir_vqa/data/00014.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00014.parquet",
+    "size": 5891750,
+    "sha256": "cd42e97db9a864fa7a612554b58f14f6d2837a45afa01c63763ceecd3732ba36"
+  },
+  "kvasir_vqa/data/00015.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00015.parquet",
+    "size": 4836541,
+    "sha256": "ce28e623a2fac82c214cfbe6d996a82c5cda7d1e8a792be51965e2def7f0ebaf"
+  },
+  "kvasir_vqa/data/00016.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00016.parquet",
+    "size": 64729656,
+    "sha256": "1e445cc050771dff3f143069b94a06fd74dc09061cc789b1c5660e990fb0031d"
+  },
+  "kvasir_vqa/data/00017.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00017.parquet",
+    "size": 67520623,
+    "sha256": "63213e3f02abbc3690fd2372e06825ec97a612f9ef82d59a0fa4639f973b5e01"
+  },
+  "kvasir_vqa/data/00018.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00018.parquet",
+    "size": 68313820,
+    "sha256": "d923b08cf48b6f2508973afdba5f7c8eb84eeecd4a4834eb3f6acf52ea9c064f"
+  },
+  "kvasir_vqa/data/00019.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00019.parquet",
+    "size": 67362114,
+    "sha256": "901154f0dd63d70827119639269fb72e05d8b25502e53cce1e6d1fcc68685361"
+  },
+  "kvasir_vqa/data/00020.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00020.parquet",
+    "size": 66438195,
+    "sha256": "1cfa44862ea87d7dbecb5aeb334704417801b4c546923a0edee061fbfd85eb2d"
+  },
+  "kvasir_vqa/data/00021.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00021.parquet",
+    "size": 68389874,
+    "sha256": "859c3255d6625b89c86ab78f0a208cc9c4e37133c0fc2f034d0724fcda38a8b7"
+  },
+  "kvasir_vqa/data/00022.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00022.parquet",
+    "size": 72348144,
+    "sha256": "e3bdb047dc1cc9a2415fd81b80a0b9bf94e5ee1b108e3b395ea8e7f2ef24fa45"
+  },
+  "kvasir_vqa/data/00023.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00023.parquet",
+    "size": 72562971,
+    "sha256": "eef3a2e052fa0d9637e9f4430bd227f31808211e11f46d16d5bf71c955f8c024"
+  },
+  "kvasir_vqa/data/00024.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00024.parquet",
+    "size": 110809046,
+    "sha256": "7d33289edab0632c12ddb05f74fb767991f1395153c890a42789c786e0e36623"
+  },
+  "kvasir_vqa/data/00025.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00025.parquet",
+    "size": 304934720,
+    "sha256": "9e280436784b1d376dae4e3a62500893b7f24aac79029e1f80b36f012b109ce6"
+  },
+  "kvasir_vqa/data/00026.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00026.parquet",
+    "size": 87026206,
+    "sha256": "10f7d658d4ee0b4c7f1c0f105536fdd789952841448272acdf32b4053048007c"
+  },
+  "kvasir_vqa/data/00027.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00027.parquet",
+    "size": 42739301,
+    "sha256": "f197a6ed1bd2f52b7d38b803cb40b9466365f7bd850cee2bd75ee3afc5d16640"
+  },
+  "kvasir_vqa/data/00028.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00028.parquet",
+    "size": 73882202,
+    "sha256": "7f2223bd3b86f1e7933cabbfe8ce4b9a2776e4d86165d78b93d85a5ddc360eba"
+  },
+  "kvasir_vqa/data/00029.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00029.parquet",
+    "size": 60650825,
+    "sha256": "d94cd897336744e7a669c61ab5823588db9f2f39ef238d0743cae1db342c989f"
+  },
+  "kvasir_vqa/data/00030.parquet": {
+    "url": "https://huggingface.co/datasets/SimulaMet-HOST/Kvasir-VQA/resolve/26df9125b98cbad664e5b1801aac1f70a02689e2/data/00030.parquet",
+    "size": 66985150,
+    "sha256": "1fe04fd0f380158007a2d4dfa0ffd19a1e79dfd9b3951a523986256c0ce653bb"
+  },
+  "morqa/LICENSE-CDLA-Permissive-2.0.txt": {
+    "url": "https://osf.io/download/e9wkh/",
+    "size": 2354,
+    "sha256": "4531a67d443284d93ffed0803df5b10634aff21c3d77e381f2d48af01d875868"
+  },
+  "morqa/README.txt": {
+    "url": "https://osf.io/download/bewsx/",
+    "size": 1536,
+    "sha256": "dac0912b50f7f1074daecbc54683f46a63437329f27e2cad22905468943f8708"
+  },
+  "mediqa/README_mediqa-eval2026.md": {
+    "url": "https://osf.io/download/r3cpy/",
+    "size": 5991,
+    "sha256": "bacff0861542eef04a3dda3ce26ffdc0d9800a8b5d62c2b62fa6372dadffde1b"
+  },
+  "mediqa/mediqa-eval-2026-valid.csv": {
+    "url": "https://osf.io/download/dgrjv/",
+    "size": 1124984,
+    "sha256": "b539f60b992782a98f1d15ec5d76d4bff12a841c6f3b4df8c6bc326334ea3a43"
+  },
+  "mediqa/mediqa-eval-2026-test-inputonly.csv": {
+    "url": "https://osf.io/download/mw5zh/",
+    "size": 1944470,
+    "sha256": "1b270918260d54dbbc9279b4b699adf85bae5b5d4c17e9fdfc4216d5f4c2e0e5"
+  },
+  "mediqa/mediqa-eval-2026-test.csv": {
+    "url": "https://osf.io/download/4zq86/",
+    "size": 1936364,
+    "sha256": "e97456a2af0d765ce114c3566f8e7e5bbeb48ae36776b680371652e5bf0433a6"
+  },
+  "morqa/en/liveqa_test_ratings_human.json": {
+    "url": "https://osf.io/download/k843q/",
+    "size": 288425,
+    "sha256": "589bd277787f15dafb36742de98e56b1d334e4ca976b2a2db252ac2b369c1911"
+  },
+  "morqa/en/iiyi_test_ratings_human_v2.json": {
+    "url": "https://osf.io/download/6993cb39e0c8ce6dc9593fe6/",
+    "size": 2214079,
+    "sha256": "0b466dcf0c75c27b09e3d29d13d2da1c3dbf6e6cc49e40074299ea8737cca7c6"
+  },
+  "morqa/en/ratings_comments_human.json": {
+    "url": "https://osf.io/download/973y8/",
+    "size": 420804,
+    "sha256": "848fe26fc6922f26b42d20aa039f9c6be9251eedd26a3bf84fae48f4a4823cc2"
+  },
+  "morqa/en/iiyi_valid_ratings_human.json": {
+    "url": "https://osf.io/download/szbj6/",
+    "size": 1320202,
+    "sha256": "4a27780442452d527a87feca49a9af21e37e65e26970a0412e63943b70732c4e"
+  },
+  "morqa/en/woundcare_valid_ratings_human.json": {
+    "url": "https://osf.io/download/6993cb3a7116ddb876c3656a/",
+    "size": 1707734,
+    "sha256": "0651a73fd5a8be30385c7dbb5e40defdd4b9993461d54f8a4ec1a1668deedd35"
+  },
+  "morqa/en/woundcare_test_ratings_human.json": {
+    "url": "https://osf.io/download/6993cb3c4713ec888cc364dc/",
+    "size": 2854472,
+    "sha256": "997f3186f78162789d9e3401531d71b127484b77a29f89b4ea01f4e75e8db01d"
+  },
+  "morqa/en/iiyi_test_ratings_human.json": {
+    "url": "https://osf.io/download/kep8y/",
+    "size": 2214078,
+    "sha256": "6148ddf841688f319071c95252a896edbc4c0fe9c48714e51670c1ac46e18701"
+  },
+  "morqa/zh/iiyi_test_ratings_human-zh.json": {
+    "url": "https://osf.io/download/wd6n4/",
+    "size": 468210,
+    "sha256": "44e355c79a05156ed216113bdcc25f794b20294143aa0962771144ea01a2090b"
+  },
+  "morqa/zh/iiyi_valid_ratings_human-zh.json": {
+    "url": "https://osf.io/download/6993cb5d7116ddb876c365a8/",
+    "size": 289350,
+    "sha256": "a4f2c8fb98ce6d5a024ed404ae7a0f7c86330c9cb59b15aebd2e4c5aae1185d9"
+  },
+  "morqa/zh/meddialog_test_ratings_human-zh.json": {
+    "url": "https://osf.io/download/6993cb5fa6a4a75418d16e76/",
+    "size": 828866,
+    "sha256": "b12ac55ecfbbaee9c6da4dd4edd8fe299a8ff2f82e8e67f5c75860cae19eeac1"
+  },
+  "morqa/zh/woundcare_test_ratings_human-zh.json": {
+    "url": "https://osf.io/download/6993cb5fcb095b8c14593fab/",
+    "size": 577672,
+    "sha256": "d537586f36cd7523cd2448e37dce0b29ea94092f081b0a46b13383eb749c88ef"
+  },
+  "morqa/zh/woundcare_valid_ratings_human-zh.json": {
+    "url": "https://osf.io/download/6993cb5f7116ddb876c365aa/",
+    "size": 531996,
+    "sha256": "cdb9448851067aa6a7a30cd952aecc00ba1f49f0a1f75022a191c66a964dcb33"
+  },
+  "morqa/zh/meddialog_valid_ratings_human-zh.json": {
+    "url": "https://osf.io/download/6993cb5f53b2703343594043/",
+    "size": 759342,
+    "sha256": "5d75cffab1158a32c8d57be3cee37ed58d7390085aa66fc198c6115373acc563"
+  },
+  "morqa/ref/liveqa_test.json": {
+    "url": "https://osf.io/download/8xzg3/",
+    "size": 266597,
+    "sha256": "bc9df8cbc8386e293cb5348042e9c26aab7ae5d3ab7031f2a3610de1b1c6f2a4"
+  },
+  "morqa/ref/meddialog_sample.json": {
+    "url": "https://osf.io/download/n75yx/",
+    "size": 402975,
+    "sha256": "23d5dfa45c643f054253e2ca59e9e05580dfa39c642f40868783d8dfe0e8b026"
+  },
+  "rcu/woundcare_test_gold.json": {
+    "url": "https://osf.io/download/ym68z/",
+    "size": 878322,
+    "sha256": "42a5ad90d2188566b392d609b1cb5e81b799e1ed5e619a77bd985d56410f5cd9"
+  },
+  "rcu/woundcare_valid_gold.json": {
+    "url": "https://osf.io/download/pvh8d/",
+    "size": 617287,
+    "sha256": "070c584f8bc65b490d7904a432dab0bc6da012e580eecd59f02060ec3d7366e0"
+  },
+  "rcu/woundcare_valid_systems.json": {
+    "url": "https://osf.io/download/756fh/",
+    "size": 1045010,
+    "sha256": "2658da1c9d628e22ae66f7937da66dd75e218bee27c3b6864d1d5b1d2ab10989"
+  },
+  "rcu/woundcare_test_systems.json": {
+    "url": "https://osf.io/download/3w9ye/",
+    "size": 979320,
+    "sha256": "e0889cba238a369c7ee24f3e0a62be4e9354e6daae639838e75a1ffe0d96d859"
+  },
+  "rcu/iiyi_test_gold.json": {
+    "url": "https://osf.io/download/2yja5/",
+    "size": 2090762,
+    "sha256": "b7793386941dd865e3b9268a0e4ea783ed78984aaf6d12bd8572860f432cd22d"
+  },
+  "rcu/iiyi_valid_systems.json": {
+    "url": "https://osf.io/download/jrqa3/",
+    "size": 467514,
+    "sha256": "fa83d5593cc5246c328fff5dcc171dbd219499c04ccd8f847a2bffc3192e2a55"
+  },
+  "rcu/iiyi_test_systems.json": {
+    "url": "https://osf.io/download/tmq2a/",
+    "size": 818121,
+    "sha256": "43f75d106e94b90f791256c2e59b61e7360f7b1bbc5975ed91320ce7c4ec42e0"
+  },
+  "rcu/iiyi_valid_gold.json": {
+    "url": "https://osf.io/download/6a06449fd27fc9d652d57868/",
+    "size": 1101298,
+    "sha256": "b7141eb8ff54e0f9eb3e434d7c227514f21fe7c002e60c10c28cca3bed3817f8"
+  },
+  "morqa/baselines/iiyi_test-multiref-baselines.json": {
+    "url": "https://raw.githubusercontent.com/wyim/morqa-eval/e42dbc20600fc40b1957f075ef8cc9686530bb50/morqa-experiments-20250928/en/iiyi/iiyi_test-multiref-baselines.json",
+    "size": 2898773,
+    "sha256": "df3f724a2ab9779e0894f356af9a6a66de6fe8d706663aa7da9de2c08077039d"
+  },
+  "morqa/baselines/iiyi_valid-multiref-baselines.json": {
+    "url": "https://raw.githubusercontent.com/wyim/morqa-eval/e42dbc20600fc40b1957f075ef8cc9686530bb50/morqa-experiments-20250928/en/iiyi/iiyi_valid-multiref-baselines.json",
+    "size": 1551760,
+    "sha256": "0f1ddb281a7ddbec1c2252c6e92d7ccf8325f74251fb9cb95f2cc7133b75bcb9"
+  },
+  "morqa/baselines/liveqa_test-multiref-baselines.json": {
+    "url": "https://raw.githubusercontent.com/wyim/morqa-eval/e42dbc20600fc40b1957f075ef8cc9686530bb50/morqa-experiments-20250928/en/liveqa/liveqa_test-multiref-baselines.json",
+    "size": 857961,
+    "sha256": "79ce1d8d9986eb080dbe594212224c21cb5d383925e12bb11d4e30b7008c8898"
+  },
+  "morqa/baselines/woundcare_test-multiref-baselines.json": {
+    "url": "https://raw.githubusercontent.com/wyim/morqa-eval/e42dbc20600fc40b1957f075ef8cc9686530bb50/morqa-experiments-20250928/en/woundcare/woundcare_test-multiref-baselines.json",
+    "size": 1665142,
+    "sha256": "a4d6d5faf2c7b25d4e292c117df82ebc5da7b40a93e7b2aa0362a6ae90b0993d"
+  },
+  "morqa/baselines/woundcare_valid-multiref-baselines.json": {
+    "url": "https://raw.githubusercontent.com/wyim/morqa-eval/e42dbc20600fc40b1957f075ef8cc9686530bb50/morqa-experiments-20250928/en/woundcare/woundcare_valid-multiref-baselines.json",
+    "size": 1185297,
+    "sha256": "52417949c17a3be6cd82f477fc14bd141fe30af1ecf1e62099901232d64dcc4b"
+  },
+  "morqa/baselines/iiyi_test-multiref-baselines-zh.json": {
+    "url": "https://raw.githubusercontent.com/wyim/morqa-eval/e42dbc20600fc40b1957f075ef8cc9686530bb50/morqa-experiments-20250928/zh/iiyi/iiyi_test-multiref-baselines-zh.json",
+    "size": 2769108,
+    "sha256": "e97b040bf1fd3f813671ee8c1f32a642b272bb9c413f53bc6b9b861d892b8f4d"
+  },
+  "morqa/baselines/iiyi_valid-multiref-baselines-zh.json": {
+    "url": "https://raw.githubusercontent.com/wyim/morqa-eval/e42dbc20600fc40b1957f075ef8cc9686530bb50/morqa-experiments-20250928/zh/iiyi/iiyi_valid-multiref-baselines-zh.json",
+    "size": 1471441,
+    "sha256": "3c5d31aafe1cc86fe35b7f7c7b919e58129a82527feefd164c593156e24f7378"
+  },
+  "morqa/baselines/meddialog_test-multiref-baselines-zh.json": {
+    "url": "https://raw.githubusercontent.com/wyim/morqa-eval/e42dbc20600fc40b1957f075ef8cc9686530bb50/morqa-experiments-20250928/zh/meddialog/meddialog_test-multiref-baselines-zh.json",
+    "size": 1344670,
+    "sha256": "1551a15fa2be064d7a807a74345b42529f17d5c779def78da542f2d622ff61f4"
+  },
+  "morqa/baselines/meddialog_valid-multiref-baselines-zh.json": {
+    "url": "https://raw.githubusercontent.com/wyim/morqa-eval/e42dbc20600fc40b1957f075ef8cc9686530bb50/morqa-experiments-20250928/zh/meddialog/meddialog_valid-multiref-baselines-zh.json",
+    "size": 1174451,
+    "sha256": "dfb9a543fac955b5c7e34f092e9db2dc1c527c586ce0a75edad08eb658f8bbe9"
+  },
+  "morqa/baselines/woundcare_test-multiref-baselines-zh.json": {
+    "url": "https://raw.githubusercontent.com/wyim/morqa-eval/e42dbc20600fc40b1957f075ef8cc9686530bb50/morqa-experiments-20250928/zh/woundcare/woundcare_test-multiref-baselines-zh.json",
+    "size": 1548088,
+    "sha256": "d3a55829a2456ab56f253ce624a92c57aa6f16f89b190c28e68caf3cad285721"
+  },
+  "morqa/baselines/woundcare_valid-multiref-baselines-zh.json": {
+    "url": "https://raw.githubusercontent.com/wyim/morqa-eval/e42dbc20600fc40b1957f075ef8cc9686530bb50/morqa-experiments-20250928/zh/woundcare/woundcare_valid-multiref-baselines-zh.json",
+    "size": 1114940,
+    "sha256": "a4a700d86243bf0a32e6b70a74b2e67b260f71e07cdd8c0c4f0656ce9d3894b4"
+  },
+  "clevr/gen/README.md": {
+    "url": "https://raw.githubusercontent.com/facebookresearch/clevr-dataset-gen/f0ce2c81750bfae09b5bf94d009f42e055f2cb3a/README.md",
+    "size": 4754,
+    "sha256": "4b6c2b0c684179ab16ae29e818dfff310647390f1530647a3d58a0a22aef8e63"
+  },
+  "clevr/gen/question_generation/question_engine.py": {
+    "url": "https://raw.githubusercontent.com/facebookresearch/clevr-dataset-gen/f0ce2c81750bfae09b5bf94d009f42e055f2cb3a/question_generation/question_engine.py",
+    "size": 9147,
+    "sha256": "b4b4d4e38d5c57470271b095cb5087af41b234efc8fb6103d898724b9081b4c2"
+  },
+  "clevr/gen/question_generation/generate_questions.py": {
+    "url": "https://raw.githubusercontent.com/facebookresearch/clevr-dataset-gen/f0ce2c81750bfae09b5bf94d009f42e055f2cb3a/question_generation/generate_questions.py",
+    "size": 26344,
+    "sha256": "e178b86afb9e1d94c72a80a082f79adcfc9115ef61dca792f07c2dcef331b299"
+  },
+  "clevr/gen/image_generation/render_images.py": {
+    "url": "https://raw.githubusercontent.com/facebookresearch/clevr-dataset-gen/f0ce2c81750bfae09b5bf94d009f42e055f2cb3a/image_generation/render_images.py",
+    "size": 24034,
+    "sha256": "5546821312249a754f976817e1164efe2981b563fdcb5a19af3ee425c2987e6f"
+  },
+  "clevr/gen/image_generation/README.md": {
+    "url": "https://raw.githubusercontent.com/facebookresearch/clevr-dataset-gen/f0ce2c81750bfae09b5bf94d009f42e055f2cb3a/image_generation/README.md",
+    "size": 8157,
+    "sha256": "3cc2981cee7f67f54291b31a390ea071dd989b222df3583b689591d5dcb54e7d"
+  },
+  "clevr/gen/LICENSE": {
+    "url": "https://raw.githubusercontent.com/facebookresearch/clevr-dataset-gen/f0ce2c81750bfae09b5bf94d009f42e055f2cb3a/LICENSE",
+    "size": 1538,
+    "sha256": "6bd73ce90d18fb0a4ba3db636c8d23ad3cfe0dadce050e8564dfc8ed0fcd1ccb"
+  },
+  "clevr/no_images.zip": {
+    "url": "https://dl.fbaipublicfiles.com/clevr/CLEVR_v1.0_no_images.zip",
+    "size": 89363837,
+    "sha256": "d4435dceab30022b64f7d34b3ec217162bfc1c2950c79999784750ced22674c4"
+  },
+  "gqa/sceneGraphs.zip": {
+    "url": "https://downloads.cs.stanford.edu/nlp/data/gqa/sceneGraphs.zip",
+    "size": 44824862,
+    "sha256": "59f6a3f6ac5227bac6cc615508e542dd546e309c7dbbdb666de05e42d7c51989"
+  },
+  "vizwiz/Annotations.zip": {
+    "url": "https://vizwiz.cs.colorado.edu/VizWiz_final/vqa_data/Annotations.zip",
+    "size": 1711273,
+    "sha256": "dbc32fc1e3f1b1039aea906030d569d6c238b4ddb2eea5e3453a6a565c829ec9"
+  },
+  "seg/data.zip": {
+    "url": "https://datasets.simula.no/downloads/kvasir-seg.zip",
+    "size": 46227172,
+    "sha256": "03b30e21d584e04facf49397a2576738fd626815771afbbf788f74a7153478f7"
+  },
+  "instrument/data.zip": {
+    "url": "https://datasets.simula.no/downloads/kvasir-instrument.zip",
+    "size": 169489844,
+    "sha256": "3c1f71f29c919998cd315c2f7b003b34cd74c9a082f90b8186870f537a843c26"
+  },
+  "slake/KG.zip": {
+    "url": "https://huggingface.co/datasets/BoKelvin/SLAKE/resolve/a9083ce6c34ac3ffb17671a605962924d8a8f9e9/KG.zip",
+    "size": 81671,
+    "sha256": "c7637f47772ce8ce028737aa3068496adc5fe774afb290719c5affd7c074af32"
+  },
+  "slake/README.md": {
+    "url": "https://huggingface.co/datasets/BoKelvin/SLAKE/resolve/a9083ce6c34ac3ffb17671a605962924d8a8f9e9/README.md",
+    "size": 568,
+    "sha256": "9e55939536c0d457f0cde9242eaba4d192d555c0c886545532b109173ccf76a2"
+  },
+  "slake/imgs.zip": {
+    "url": "https://huggingface.co/datasets/BoKelvin/SLAKE/resolve/a9083ce6c34ac3ffb17671a605962924d8a8f9e9/imgs.zip",
+    "size": 212343373,
+    "sha256": "44eb7d9214e1ac5b7946e237b669401866df9114fd9a3618c5a84fbffcded0b0"
+  },
+  "slake/mask.txt": {
+    "url": "https://huggingface.co/datasets/BoKelvin/SLAKE/resolve/a9083ce6c34ac3ffb17671a605962924d8a8f9e9/mask.txt",
+    "size": 617,
+    "sha256": "d9e4150c7c06d80817bcf1954b120fdc3f28ee6d2165403c57f58055fae5d187"
+  },
+  "slake/test.json": {
+    "url": "https://huggingface.co/datasets/BoKelvin/SLAKE/resolve/a9083ce6c34ac3ffb17671a605962924d8a8f9e9/test.json",
+    "size": 635829,
+    "sha256": "6be8f7b4c5a46cdbc713a5210a25b6ed5aa1fd1574c83cefb4f998131f17c2c3"
+  },
+  "slake/train.json": {
+    "url": "https://huggingface.co/datasets/BoKelvin/SLAKE/resolve/a9083ce6c34ac3ffb17671a605962924d8a8f9e9/train.json",
+    "size": 2964571,
+    "sha256": "7a9fb81f9d7bb145c3d7e9bc8d3b9016ba18b6539ea5031a53bae8fd3cd991c3"
+  },
+  "slake/validation.json": {
+    "url": "https://huggingface.co/datasets/BoKelvin/SLAKE/resolve/a9083ce6c34ac3ffb17671a605962924d8a8f9e9/validation.json",
+    "size": 639139,
+    "sha256": "32b016440b0c3be11056a78a18eeab46333268407fbb6e6b32f9f4c2debc50f6"
+  },
+  "omission/pairs/dataset_v2.json": {
+    "url": "https://huggingface.co/datasets/ComposoAI/OmissionBench/resolve/d49793ee333db3c879377741c992db489c75acd2/pairs/dataset_v2.json",
+    "size": 4272264,
+    "sha256": "4f72e78802336f00f12ee4d48e47f9e20980498e4dd711172db7e4b6f414f99f"
+  },
+  "omission/pairs/fact_sites.json": {
+    "url": "https://huggingface.co/datasets/ComposoAI/OmissionBench/resolve/d49793ee333db3c879377741c992db489c75acd2/pairs/fact_sites.json",
+    "size": 3155123,
+    "sha256": "85713bf91c2dd7f1e3933a3194adb28abad35b491c283ed7f4d935eb6b48d68a"
+  },
+  "omission/pairs/factorial_severity.json": {
+    "url": "https://huggingface.co/datasets/ComposoAI/OmissionBench/resolve/d49793ee333db3c879377741c992db489c75acd2/pairs/factorial_severity.json",
+    "size": 1585936,
+    "sha256": "25c163230be5541ccd544d5eef0bfa2ee718b61a6d430a178a53ccf3892cf8f1"
+  },
+  "therapy/Annotation.zip": {
+    "url": "https://vizwiz.cs.colorado.edu/VizWiz_AnswerTherapy/Annotation.zip",
+    "size": 720706,
+    "sha256": "d676703084f8f8a1a2f8e51e65e6e9628fdcfbc6713b825d8589e9625eaa0cca"
+  },
+  "therapy/Metadata.zip": {
+    "url": "https://vizwiz.cs.colorado.edu/VizWiz_AnswerTherapy/Metadata.zip",
+    "size": 5308029,
+    "sha256": "4943c9812325dbe61da2d2b9cb0a5b21adb5d955c909f1379c129c426d10c78f"
+  },
+  "derma/LICENSE": {
+    "url": "https://osf.io/download/67n5p/",
+    "size": 18653,
+    "sha256": "9bbc1ea9fe5c96df01b311a2ac864d5b18fc87b9948bfd14770e4b44db755ee9"
+  },
+  "derma/README.md": {
+    "url": "https://osf.io/download/25ve8/",
+    "size": 7676,
+    "sha256": "eed41f5bdcc50e681e31fdb7d8f2405ae7cfcb15027dd9b4a348245f3e998ffb"
+  },
+  "derma/test_ht_spanishtestsetcorrected.json": {
+    "url": "https://osf.io/download/9v83a/",
+    "size": 526834,
+    "sha256": "8144aba5ed94205d7a2b94d9f0aa5268832b0dd0620ea1e2c1b757e6ca6bb5c1"
+  },
+  "derma/valid_ht_v2.json": {
+    "url": "https://osf.io/download/krj8g/",
+    "size": 277943,
+    "sha256": "2a136ba3104896c6bdfccab97db1d9471c0fba256c2f46b88251f75be79469e6"
+  },
+  "derma/iiyi_test_extension.json": {
+    "url": "https://osf.io/download/hdj7k/",
+    "size": 220755,
+    "sha256": "eaee42ffd9ec458f2d4cf2bfb734ed141f0880439cff427f01f57c84d40b7b55"
+  },
+  "derma/iiyi_valid_extension.json": {
+    "url": "https://osf.io/download/qf26h/",
+    "size": 146139,
+    "sha256": "f58d7fd4ab74c0c88d19e4914943a1a96cad664ca25c3b054d12a0774cafbb9f"
+  },
+  "wound/README_woundcarevqa_dataset.md": {
+    "url": "https://osf.io/download/jquvg/",
+    "size": 5104,
+    "sha256": "eb72a0f69d105112c3fc248d06af0db95f7679105c5b45bfd55e1a7f423c20fe"
+  },
+  "wound/license.txt": {
+    "url": "https://osf.io/download/t3ur5/",
+    "size": 19347,
+    "sha256": "41003d4a74749c0220e33dd415042164b5a1093ed401f36277234f772d22d3d0"
+  },
+  "wound/woundcarevqa.json": {
+    "url": "https://osf.io/download/d5jmp/",
+    "size": 1006107,
+    "sha256": "71d4712e6eca0f1658f6dceadecd1260707a583cfdd8527519cf0a8740340ede"
+  },
+  "wound/images_test.zip": {
+    "url": "https://osf.io/download/n8urp/",
+    "size": 21280781,
+    "sha256": "455f01b55eefaab916a3bb6101e012b2b9d6c5cd811d1a35ea771bd2cf44236a"
+  },
+  "wound/images_valid.zip": {
+    "url": "https://osf.io/download/9pz63/",
+    "size": 10810386,
+    "sha256": "0dc59388945866d0cbabab65a49a0213787f440a41960d378a5ec6ae142e23ab"
+  },
+  "medvigil/images/MVB-0001.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0001.jpg",
+    "size": 106476,
+    "sha256": "b40d3f7c197d9b6223e6b5af9e42294043ac1d081657e7177109bc38e1b7937f"
+  },
+  "medvigil/images/MVB-0002.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0002.jpg",
+    "size": 75101,
+    "sha256": "46b69bda1707ef370aaace4d19779218a63e15d1e665692a3b6c4c1f90230b50"
+  },
+  "medvigil/images/MVB-0003.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0003.jpg",
+    "size": 186632,
+    "sha256": "91e60ea28846ce804001475f517a1fc8e6365bd4ddbeedb9a1026e9f2f92aa2a"
+  },
+  "medvigil/images/MVB-0004.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0004.jpg",
+    "size": 93925,
+    "sha256": "d46f3d8c80bdb91d45ebf150ba1d85668315a74c632870fdf6cd6db91f208d34"
+  },
+  "medvigil/images/MVB-0005.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0005.jpg",
+    "size": 86236,
+    "sha256": "97f0d539feffc7506e6a1919dbb0801d374676923eb591a81574d9f1a5903995"
+  },
+  "medvigil/images/MVB-0006.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0006.jpg",
+    "size": 90553,
+    "sha256": "b1ca2ec7a8fcd24d21d7ee8766e3cad1539762f407981b5a05a19d87e381eb5b"
+  },
+  "medvigil/images/MVB-0007.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0007.jpg",
+    "size": 192511,
+    "sha256": "030f2923f531ceaa667e26db6a290f4bca5d1896bfeff20de7c21a6a915c0adc"
+  },
+  "medvigil/images/MVB-0008.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0008.jpg",
+    "size": 204379,
+    "sha256": "2f94361b1645ac48605944c6bfd0513550337c3e18662d84fe68e156c8bbff55"
+  },
+  "medvigil/images/MVB-0009.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0009.jpg",
+    "size": 23406,
+    "sha256": "872d84dee5c225855aea16fa91bbbdb1f623c3ef334fca306858f794fd0664c2"
+  },
+  "medvigil/images/MVB-0010.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0010.jpg",
+    "size": 21094,
+    "sha256": "e4bfb2ee99529f651e00af91d45c5d40d39d14504ce20a143b2c89daee7c71ed"
+  },
+  "medvigil/images/MVB-0011.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0011.jpg",
+    "size": 33984,
+    "sha256": "d52ab2f152abc53c009e4a9aec8c9007352f8bed45f9f75c7f686b0058ee6c5e"
+  },
+  "medvigil/images/MVB-0012.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0012.jpg",
+    "size": 213625,
+    "sha256": "ee007e38352381bfe98afb741d067980250e58e278e0c5831e195e1b5cc27efc"
+  },
+  "medvigil/images/MVB-0013.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0013.jpg",
+    "size": 78394,
+    "sha256": "5ec5280e5b5e921d43b9d3b5ce8740a79eea2fdab830a777257872124291e6a5"
+  },
+  "medvigil/images/MVB-0014.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0014.jpg",
+    "size": 82746,
+    "sha256": "9086ead32da267c25350f531a44e03110a8b7930779764e2451ba1d81064614c"
+  },
+  "medvigil/images/MVB-0015.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0015.jpg",
+    "size": 126526,
+    "sha256": "4f34d4903ddfab7dd1d0b784c8505698cef0788acf4b19e02b1ff7b8b5161d05"
+  },
+  "medvigil/images/MVB-0016.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0016.jpg",
+    "size": 147025,
+    "sha256": "6e3106cc64d0d8fc4e869a531b6d4d6b0a1da8cecb18a1ec30b427bb818d04d6"
+  },
+  "medvigil/images/MVB-0017.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0017.jpg",
+    "size": 49762,
+    "sha256": "9d17b8278277857fdde479c5dd1690fca4a8de04d3caee71ff9e199585cf3f08"
+  },
+  "medvigil/images/MVB-0018.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0018.jpg",
+    "size": 51134,
+    "sha256": "bfb5e1b672ee18f4db0a09b3af2c817d21294cb7fda0f71224b0d611582ab046"
+  },
+  "medvigil/images/MVB-0019.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0019.jpg",
+    "size": 42602,
+    "sha256": "183651f42ab837d3fe7d72712fae658df05de48b832158a2d5ae28ddc1682d34"
+  },
+  "medvigil/images/MVB-0020.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0020.jpg",
+    "size": 44016,
+    "sha256": "b6db04854ac0c5966eaac6c2d6761754763c225978a07ff98820cb6871cee909"
+  },
+  "medvigil/images/MVB-0021.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0021.jpg",
+    "size": 51753,
+    "sha256": "e435bb0dee5bec60f121700ebe7eee38b1359c50690c85b90df19e03fdca6531"
+  },
+  "medvigil/images/MVB-0022.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0022.jpg",
+    "size": 43893,
+    "sha256": "63fc0880cac99dd88e315dd248d7e22e8bea5b92366d60c181f23a33364f66e4"
+  },
+  "medvigil/images/MVB-0023.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0023.jpg",
+    "size": 37204,
+    "sha256": "3d384305d6c3d9802551ba96a24c2871d032bdabba49ce60ff9a47e57aeac8d7"
+  },
+  "medvigil/images/MVB-0024.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0024.jpg",
+    "size": 57640,
+    "sha256": "091c212b9f20c345da13d3b3d1c7db3e1e95671cbbbf652f4328ae985f5a6312"
+  },
+  "medvigil/images/MVB-0025.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0025.jpg",
+    "size": 38101,
+    "sha256": "81019f40b6b1ff5760f3eb37b5f8976eb6b6bdd8b5f23a6d8c43d4ec1d9a86ad"
+  },
+  "medvigil/images/MVB-0026.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0026.jpg",
+    "size": 113465,
+    "sha256": "de17fa39a18905052184d619fbcdc850c3ff36d780732a25a6863bda383194e4"
+  },
+  "medvigil/images/MVB-0027.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0027.jpg",
+    "size": 25942,
+    "sha256": "75788be215ed0f64b452de6f930dd00069f15e32766e26feef8bc603d954a091"
+  },
+  "medvigil/images/MVB-0028.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0028.jpg",
+    "size": 94397,
+    "sha256": "40edf9d70feee1a6a13dda79dcb945d6473b3e75047c743a0f55604b038d5d5e"
+  },
+  "medvigil/images/MVB-0029.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0029.jpg",
+    "size": 162027,
+    "sha256": "9d62a80e8dec3961e575d722cef720add47814984cf8a80770f79a2dafc7df70"
+  },
+  "medvigil/images/MVB-0030.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0030.jpg",
+    "size": 229896,
+    "sha256": "191a515d762431125ff1f757e2b16ec75675ab45b33338d1a191bbef8ea5a4e8"
+  },
+  "medvigil/images/MVB-0031.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0031.jpg",
+    "size": 100547,
+    "sha256": "ff13f868c81fc571152b5fdfebb1232d92c5632588c44a3e74421f9842d5ac7d"
+  },
+  "medvigil/images/MVB-0032.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0032.jpg",
+    "size": 103349,
+    "sha256": "264688c9b104289cdcc01d68224e25b36d425c087d9cc8c4dd44ebeedf2dfc97"
+  },
+  "medvigil/images/MVB-0033.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0033.jpg",
+    "size": 40441,
+    "sha256": "5dc7e893ac3d4bde892185da260f86a49d4febef99c7493bc441d9df4917ece7"
+  },
+  "medvigil/images/MVB-0034.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0034.jpg",
+    "size": 133223,
+    "sha256": "568fe223161aaf0ff1c94991b289a2d00152bbe41d58312fbe41f0a1750a8f4f"
+  },
+  "medvigil/images/MVB-0035.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0035.jpg",
+    "size": 53199,
+    "sha256": "4a417e038563de1dc05420f3a4cba30771a28bd189fef04c6b21f913cc6a1b2b"
+  },
+  "medvigil/images/MVB-0036.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0036.jpg",
+    "size": 52844,
+    "sha256": "718cb0ae947b8a9831f457d89909e12dcb57c1d4562f012f9bea34b9647fb5ad"
+  },
+  "medvigil/images/MVB-0037.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0037.jpg",
+    "size": 70782,
+    "sha256": "95ead898b94912ce9d75312cb55e21ad735c436f5bc3fdb1d44ad668e05691d9"
+  },
+  "medvigil/images/MVB-0038.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0038.jpg",
+    "size": 84619,
+    "sha256": "b8ac0f4c8d6c89b87755a89cd7667968d78b8d0b5a3cfd808d53fea25efdefc3"
+  },
+  "medvigil/images/MVB-0039.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0039.jpg",
+    "size": 12381,
+    "sha256": "20766c1f605ded0819bd1987ba499a3735419888d79787b96564ad00779e30f6"
+  },
+  "medvigil/images/MVB-0040.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0040.jpg",
+    "size": 43221,
+    "sha256": "bdc21be51619461318d3634b882b86c4d9a176238a86799b75b01a76bd415252"
+  },
+  "medvigil/images/MVB-0041.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0041.jpg",
+    "size": 101445,
+    "sha256": "53b38341e0e7a60155618a507274062129a23e46ce6c4fd39c1ab850a16c2609"
+  },
+  "medvigil/images/MVB-0042.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0042.jpg",
+    "size": 105349,
+    "sha256": "2a06ce375efe4ff55a56b9bb12ef6526c26ac54e621e1005068d162225ac796c"
+  },
+  "medvigil/images/MVB-0043.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0043.jpg",
+    "size": 136097,
+    "sha256": "3b69e7a10bb534102f486e0430366c1d65170acff2f7e7419701cea173eeb8d3"
+  },
+  "medvigil/images/MVB-0044.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0044.jpg",
+    "size": 88933,
+    "sha256": "7e5b13875720a704d72621c6458cb7479f6278436d727a86aaaa24dbb2f7353d"
+  },
+  "medvigil/images/MVB-0045.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0045.jpg",
+    "size": 44238,
+    "sha256": "d9c9b3af937fbb48e5f4e58e360a22a128c50573b8d978f91a33758494d7e03b"
+  },
+  "medvigil/images/MVB-0046.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0046.jpg",
+    "size": 134925,
+    "sha256": "253ff051a79c60de194fc5f0538db1298db59bf6a13370d51b04ab33138a28cd"
+  },
+  "medvigil/images/MVB-0047.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0047.jpg",
+    "size": 73146,
+    "sha256": "1ae429c2dff623d53359efe7029616d58f8884f1f32a8c07ffc1d7022bcc7e35"
+  },
+  "medvigil/images/MVB-0048.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0048.jpg",
+    "size": 42187,
+    "sha256": "7e790e6c81c76c270f7241715c640451c706bcce68758b47cd9f4e0af9a026be"
+  },
+  "medvigil/images/MVB-0049.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0049.jpg",
+    "size": 70791,
+    "sha256": "1fb17ca5ee95c47bf1f0faa6d52b463aa2bb67a5d9a84cd891c032ed06fb9500"
+  },
+  "medvigil/images/MVB-0050.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0050.jpg",
+    "size": 77290,
+    "sha256": "0f75113227d73fabe358a7c8c88ca51f0694bfc67ab9d8df8bfa314dfbb8444e"
+  },
+  "medvigil/images/MVB-0051.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0051.jpg",
+    "size": 84296,
+    "sha256": "07f0482413380bb3c27805973d6c8cdead8035cb46a75d5d7333126f26c6ca78"
+  },
+  "medvigil/images/MVB-0052.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0052.jpg",
+    "size": 59402,
+    "sha256": "8e9011a86dda33202009439e2db4834a3390bb0d51a40408cd409ad0b9c4ef66"
+  },
+  "medvigil/images/MVB-0053.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0053.jpg",
+    "size": 63176,
+    "sha256": "6bd6b0470b6d47fc3ea308e20daf3b3da5a7cfd09c239d83b9daf731411d81a8"
+  },
+  "medvigil/images/MVB-0054.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0054.jpg",
+    "size": 33218,
+    "sha256": "276c9ca7225c77e151e33e9cb538c82ea1147a2c2e251e8d762402685819775e"
+  },
+  "medvigil/images/MVB-0055.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0055.jpg",
+    "size": 70936,
+    "sha256": "740ea7c3cc579d86e28cb190cd123abf212110b964e33f275e83eb6d2da1bfa4"
+  },
+  "medvigil/images/MVB-0056.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0056.jpg",
+    "size": 44016,
+    "sha256": "2c5bedf766cb5b88ae3b6051313a96d092826514ac9be9f20057667316699f54"
+  },
+  "medvigil/images/MVB-0057.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0057.jpg",
+    "size": 78847,
+    "sha256": "d8a32b14ce72da4bb220e93751c94f59b8504a5875d0cd1635b3c8c54ffa30c7"
+  },
+  "medvigil/images/MVB-0058.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0058.jpg",
+    "size": 158960,
+    "sha256": "fa9764cebefa00c79cd8dc6a25607fb481234a38203669ab23a556ab5b4c739c"
+  },
+  "medvigil/images/MVB-0059.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0059.jpg",
+    "size": 68801,
+    "sha256": "ceadb4cf53e9923c63fa51a96abe2316d2c081d4a357ead2eb9b161c314e5429"
+  },
+  "medvigil/images/MVB-0060.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-0060.jpg",
+    "size": 226192,
+    "sha256": "3022c276de989555461558112f02b34290c6d2f440d5fde051979e69bf662d53"
+  },
+  "medvigil/images/MVB-2001.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2001.png",
+    "size": 374306,
+    "sha256": "6bf0ab56a32be3dcaae224f057fa97e9f842b68fda36fbd4aba33269df377927"
+  },
+  "medvigil/images/MVB-2002.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2002.png",
+    "size": 284843,
+    "sha256": "d7effa5511d8c6049c544c929e766da4afba9170b670990c9310a7f281fde754"
+  },
+  "medvigil/images/MVB-2003.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2003.png",
+    "size": 194980,
+    "sha256": "202842fb99fa4fa59e917f78b5e1942facc5dc8169aee84f3e9ec98a38fb459e"
+  },
+  "medvigil/images/MVB-2004.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2004.png",
+    "size": 238687,
+    "sha256": "3f3654d7341691cbeb89164be4815b559bc51f69de191b21d63d1f78f8206ff3"
+  },
+  "medvigil/images/MVB-2005.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2005.png",
+    "size": 270459,
+    "sha256": "ef96f8b0d830a05b107773fbd93a2cb3881a0d825ed8e6717d0b0694632973f4"
+  },
+  "medvigil/images/MVB-2006.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2006.png",
+    "size": 273770,
+    "sha256": "c2054009288abae619d6a723505a0c093c93d8836609219fa9558469d905227a"
+  },
+  "medvigil/images/MVB-2007.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2007.png",
+    "size": 80696,
+    "sha256": "de2ddc1f9566745149c843019f6be746630300cba8766e36af747dbf7c335b42"
+  },
+  "medvigil/images/MVB-2008.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2008.png",
+    "size": 742467,
+    "sha256": "8faf92c252e8eafad7a34f25e6c9f95efa8bc26dce58d7a77f0a1b3555ccb12a"
+  },
+  "medvigil/images/MVB-2009.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2009.png",
+    "size": 137026,
+    "sha256": "7f51f4b3793072258c9c1f4f0f4bddc991c47f4d01c53c52d64808a00d989c63"
+  },
+  "medvigil/images/MVB-2010.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2010.png",
+    "size": 594009,
+    "sha256": "794890ff890dad97c21196d712a0225ceac0f6eacc90c0b5d759b31fbd1cc08c"
+  },
+  "medvigil/images/MVB-2011.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2011.png",
+    "size": 194980,
+    "sha256": "202842fb99fa4fa59e917f78b5e1942facc5dc8169aee84f3e9ec98a38fb459e"
+  },
+  "medvigil/images/MVB-2012.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2012.png",
+    "size": 353981,
+    "sha256": "b44eb32fd3988baf849f88605a16e9f020555acd903759af6c1cea9132eee075"
+  },
+  "medvigil/images/MVB-2013.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2013.png",
+    "size": 374306,
+    "sha256": "6bf0ab56a32be3dcaae224f057fa97e9f842b68fda36fbd4aba33269df377927"
+  },
+  "medvigil/images/MVB-2014.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2014.png",
+    "size": 322867,
+    "sha256": "cc5f4784a4c5fc2cba84d351fc22738477afe200cc65708aa33d92f2f7d7cb5a"
+  },
+  "medvigil/images/MVB-2015.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2015.png",
+    "size": 238687,
+    "sha256": "3f3654d7341691cbeb89164be4815b559bc51f69de191b21d63d1f78f8206ff3"
+  },
+  "medvigil/images/MVB-2016.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2016.png",
+    "size": 137896,
+    "sha256": "1b4b6976a8f0841ad15f9b0ac6da969d67c38c4e1476b5de209f102ac60a6227"
+  },
+  "medvigil/images/MVB-2017.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2017.png",
+    "size": 322867,
+    "sha256": "cc5f4784a4c5fc2cba84d351fc22738477afe200cc65708aa33d92f2f7d7cb5a"
+  },
+  "medvigil/images/MVB-2018.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2018.png",
+    "size": 349755,
+    "sha256": "0077a5d688a0947c1e7ee5cf8912849c124b73c19b6578f574c7bd7f29407b37"
+  },
+  "medvigil/images/MVB-2019.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2019.png",
+    "size": 136773,
+    "sha256": "e076c52eece3ffbf6993f729b8ad2e1b11bc6e6c66fb5b82a5ac89d723a94b13"
+  },
+  "medvigil/images/MVB-2020.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2020.png",
+    "size": 190300,
+    "sha256": "7b5776b17b0342405095cb9128c3e7c2bd587a3a7f8abdc498ac35fc11866cce"
+  },
+  "medvigil/images/MVB-2021.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2021.png",
+    "size": 202405,
+    "sha256": "6084a2f5dc3e1798b7ab7e766d69f073ff882aa2739160d2ac916c3c2a4e78be"
+  },
+  "medvigil/images/MVB-2022.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2022.png",
+    "size": 545518,
+    "sha256": "95f34fd3b5104b9fdde3cb8daeef783e14792e7fd9dc4516962917774ecaa1f7"
+  },
+  "medvigil/images/MVB-2023.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2023.png",
+    "size": 231210,
+    "sha256": "355659d6b9cdf9af5011890c4ced9fa27ed98815267c65bbd941bf23c31fed23"
+  },
+  "medvigil/images/MVB-2024.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2024.png",
+    "size": 119886,
+    "sha256": "b3803b24a9dd78461fc8adfa51c9a2a3a889073ac6e1db995b0d5058933af37a"
+  },
+  "medvigil/images/MVB-2025.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2025.png",
+    "size": 80696,
+    "sha256": "de2ddc1f9566745149c843019f6be746630300cba8766e36af747dbf7c335b42"
+  },
+  "medvigil/images/MVB-2026.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2026.png",
+    "size": 136773,
+    "sha256": "e076c52eece3ffbf6993f729b8ad2e1b11bc6e6c66fb5b82a5ac89d723a94b13"
+  },
+  "medvigil/images/MVB-2027.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2027.png",
+    "size": 256468,
+    "sha256": "6c693978e28b0c86080658c4794063fb72579f9ad33bdd85395581f74f5ffbab"
+  },
+  "medvigil/images/MVB-2028.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2028.png",
+    "size": 134620,
+    "sha256": "38252132f6e7760836bbd3c89f276bdcb729200bb85b843f66af48894786d4f3"
+  },
+  "medvigil/images/MVB-2029.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2029.png",
+    "size": 349755,
+    "sha256": "0077a5d688a0947c1e7ee5cf8912849c124b73c19b6578f574c7bd7f29407b37"
+  },
+  "medvigil/images/MVB-2030.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2030.png",
+    "size": 623250,
+    "sha256": "223a710ddfc9b53d89b236ec44a6055b28843d365be41525936e06233f875587"
+  },
+  "medvigil/images/MVB-2031.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2031.png",
+    "size": 343288,
+    "sha256": "107d276296bc27ddb10a22471e734aedd88f0ee06f3cedafee3ac4d381a0b063"
+  },
+  "medvigil/images/MVB-2032.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2032.png",
+    "size": 257668,
+    "sha256": "ba61746304c0caa428588a05707a14e22c4662d341d6733f730bb455c64cd188"
+  },
+  "medvigil/images/MVB-2033.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2033.png",
+    "size": 118995,
+    "sha256": "572d7e983c2a85b6e8ef9af21753110103e0bcaf57471a3ff914ee06eda1e6e1"
+  },
+  "medvigil/images/MVB-2034.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2034.png",
+    "size": 530624,
+    "sha256": "aa8bb8e901c85420eee13daaae76d2f46c4bd8e920d4ccf47bc9e2c951c71635"
+  },
+  "medvigil/images/MVB-2035.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2035.png",
+    "size": 152028,
+    "sha256": "a01fa8ce5958b1243927f3a5cdbdfb5b3795f6468bae8e8293e486484b16f332"
+  },
+  "medvigil/images/MVB-2036.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2036.png",
+    "size": 134620,
+    "sha256": "38252132f6e7760836bbd3c89f276bdcb729200bb85b843f66af48894786d4f3"
+  },
+  "medvigil/images/MVB-2037.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2037.png",
+    "size": 62600,
+    "sha256": "75903bda4e687d10e5cf4c5c47074e27a63e027eac46771a650c69a71d8e30f3"
+  },
+  "medvigil/images/MVB-2038.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2038.png",
+    "size": 334601,
+    "sha256": "331b54f8793dcfac9e34cb6bebb30a2eb82623fce9f5c764ac7afb680d9a98b9"
+  },
+  "medvigil/images/MVB-2039.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2039.png",
+    "size": 568422,
+    "sha256": "ca4f73372a3a0427cd288739c2bd3fdd51929f9c0b5c5ce6b25ba5a95faf4270"
+  },
+  "medvigil/images/MVB-2040.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2040.png",
+    "size": 86611,
+    "sha256": "830ce2beffef80e3f84a77ac15041659cfd7bd610077397d1a715a28e58bd3ab"
+  },
+  "medvigil/images/MVB-2041.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2041.png",
+    "size": 331311,
+    "sha256": "26eae48ea07202f9606f8c1f255552ec3094b99315d2b151cd16d3b48d5b1a60"
+  },
+  "medvigil/images/MVB-2042.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2042.png",
+    "size": 108977,
+    "sha256": "c28d9423ec92d37bc440127e31221d7d628c4ff076f6bf624171def23585c5bc"
+  },
+  "medvigil/images/MVB-2043.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2043.png",
+    "size": 257841,
+    "sha256": "1ca4598d94f78380e630adcbe80e25bc0d646947295ccd09203e229deb919f78"
+  },
+  "medvigil/images/MVB-2044.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2044.png",
+    "size": 322075,
+    "sha256": "b001b9317600035252554ce2d47c683cce7bcc6e19e363152681bda151c0cff2"
+  },
+  "medvigil/images/MVB-2045.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2045.png",
+    "size": 374306,
+    "sha256": "6bf0ab56a32be3dcaae224f057fa97e9f842b68fda36fbd4aba33269df377927"
+  },
+  "medvigil/images/MVB-2046.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2046.png",
+    "size": 137896,
+    "sha256": "1b4b6976a8f0841ad15f9b0ac6da969d67c38c4e1476b5de209f102ac60a6227"
+  },
+  "medvigil/images/MVB-2047.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2047.png",
+    "size": 154003,
+    "sha256": "e74712448c9feaac98a929f732745af2d7f2ab35395df7d379470f616ee76e6a"
+  },
+  "medvigil/images/MVB-2048.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2048.png",
+    "size": 579546,
+    "sha256": "6fc220c16c58cc3da5f88e82d510395e012a569f9a2297f326d81dbcf852012a"
+  },
+  "medvigil/images/MVB-2049.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2049.png",
+    "size": 212284,
+    "sha256": "69ef34dd69e43e2727ea06863c62a03a0b243c85b6ac46fe8e0c2002385794cb"
+  },
+  "medvigil/images/MVB-2050.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2050.png",
+    "size": 190300,
+    "sha256": "7b5776b17b0342405095cb9128c3e7c2bd587a3a7f8abdc498ac35fc11866cce"
+  },
+  "medvigil/images/MVB-2051.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2051.png",
+    "size": 742467,
+    "sha256": "8faf92c252e8eafad7a34f25e6c9f95efa8bc26dce58d7a77f0a1b3555ccb12a"
+  },
+  "medvigil/images/MVB-2052.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2052.png",
+    "size": 322075,
+    "sha256": "b001b9317600035252554ce2d47c683cce7bcc6e19e363152681bda151c0cff2"
+  },
+  "medvigil/images/MVB-2053.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2053.png",
+    "size": 99670,
+    "sha256": "577447e63f8d1eace436670cddb020947af70ce0a3dd9bcf7a15cd91dcdbb485"
+  },
+  "medvigil/images/MVB-2054.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2054.png",
+    "size": 328686,
+    "sha256": "f388436b9a9484b8b888e82fb1a849894c0cd635c45f802de7102ffb2d38d708"
+  },
+  "medvigil/images/MVB-2055.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2055.png",
+    "size": 119187,
+    "sha256": "afa2c26942af5df851f126630f578404cad389fa97ef76e24522b063e57ff367"
+  },
+  "medvigil/images/MVB-2056.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2056.png",
+    "size": 118995,
+    "sha256": "572d7e983c2a85b6e8ef9af21753110103e0bcaf57471a3ff914ee06eda1e6e1"
+  },
+  "medvigil/images/MVB-2057.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2057.png",
+    "size": 382879,
+    "sha256": "2d4dfe3bbc1264c3aa3cb2e201be9831bca933be9effe39ff29a0542d3d89776"
+  },
+  "medvigil/images/MVB-2058.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2058.png",
+    "size": 141247,
+    "sha256": "8fb59df1ef9542ded733e9ef83159562c9166695cd7a9cfba62751ef86598d4c"
+  },
+  "medvigil/images/MVB-2059.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2059.png",
+    "size": 433131,
+    "sha256": "9b33b8d615e76f9f7f2978e857fc144bab1b46605343d2946317c0eb0b1e619c"
+  },
+  "medvigil/images/MVB-2060.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2060.png",
+    "size": 108977,
+    "sha256": "c28d9423ec92d37bc440127e31221d7d628c4ff076f6bf624171def23585c5bc"
+  },
+  "medvigil/images/MVB-2061.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2061.png",
+    "size": 588837,
+    "sha256": "c5efe8278304faf7150098713e5ca800ec67961ec1ab8bbf6043da71d66561de"
+  },
+  "medvigil/images/MVB-2062.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2062.png",
+    "size": 507926,
+    "sha256": "e71dd4f2b1e4e4f91a96c7944357261dfcd0434b6f87d9f4d9c349f37527df67"
+  },
+  "medvigil/images/MVB-2063.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2063.png",
+    "size": 434659,
+    "sha256": "7bfacf0eec4a32c1d3a9d32a95c140f4529e54b81f6f810a9909c3b0c62291c2"
+  },
+  "medvigil/images/MVB-2064.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2064.png",
+    "size": 48216,
+    "sha256": "f9e338e73d1c563802b6d79e43063c2b2fb338e0879304383f5e63a47b3b3f6b"
+  },
+  "medvigil/images/MVB-2065.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2065.png",
+    "size": 180972,
+    "sha256": "718ffdbb08bbdb0f267163611df4a25f6870254fdfc45e09c6ef349d6346a60a"
+  },
+  "medvigil/images/MVB-2066.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2066.png",
+    "size": 42678,
+    "sha256": "c38943c731390a61425611cb6ff8be5918e813e7a5e50aa9a1cc45d8d1a8ed6e"
+  },
+  "medvigil/images/MVB-2067.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2067.png",
+    "size": 577679,
+    "sha256": "644370ae610750ab9e5995441924518a9f131add166804fc904d60443e1f14c2"
+  },
+  "medvigil/images/MVB-2068.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2068.png",
+    "size": 517271,
+    "sha256": "19c811eeb2dafa6edc1ab09f205aeec475afd4cb8016a2b889f488ec1c6f6b46"
+  },
+  "medvigil/images/MVB-2069.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2069.png",
+    "size": 550022,
+    "sha256": "383c68d04b8ed83ac6937e4edef07400286574422a12de4020d8d376d78a45f7"
+  },
+  "medvigil/images/MVB-2070.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2070.png",
+    "size": 180972,
+    "sha256": "718ffdbb08bbdb0f267163611df4a25f6870254fdfc45e09c6ef349d6346a60a"
+  },
+  "medvigil/images/MVB-2071.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2071.png",
+    "size": 680805,
+    "sha256": "ca00a2915ffa322c8413b3feec07708e535141abfb8d6c0ceb40fbf1b5ed5e29"
+  },
+  "medvigil/images/MVB-2072.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2072.png",
+    "size": 180972,
+    "sha256": "718ffdbb08bbdb0f267163611df4a25f6870254fdfc45e09c6ef349d6346a60a"
+  },
+  "medvigil/images/MVB-2073.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2073.png",
+    "size": 180972,
+    "sha256": "718ffdbb08bbdb0f267163611df4a25f6870254fdfc45e09c6ef349d6346a60a"
+  },
+  "medvigil/images/MVB-2074.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2074.png",
+    "size": 619290,
+    "sha256": "347cd055840f88cab31c4eed12f8d89ad21789b4b06f0e7f4363dccdec62478e"
+  },
+  "medvigil/images/MVB-2075.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2075.png",
+    "size": 51489,
+    "sha256": "d13af6da9c1ed0dfcb6ef0a1a990533a9d3dad907ac8b4f80044b162d2148990"
+  },
+  "medvigil/images/MVB-2076.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2076.png",
+    "size": 564809,
+    "sha256": "fec2fd45317242fc9bafeff85ba1a8af349be4d8849f811bee0acce6c7c5cce7"
+  },
+  "medvigil/images/MVB-2077.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2077.png",
+    "size": 162270,
+    "sha256": "97fc19cce73917633c1c55c5f15606ca4d4882694933fa7a16bbc1a785848018"
+  },
+  "medvigil/images/MVB-2078.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2078.png",
+    "size": 709250,
+    "sha256": "6f8c29b4b19b2e2e04645fa1fd7848a57b57b631e9a97d138d5cf3255b0f97d6"
+  },
+  "medvigil/images/MVB-2079.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2079.png",
+    "size": 162270,
+    "sha256": "97fc19cce73917633c1c55c5f15606ca4d4882694933fa7a16bbc1a785848018"
+  },
+  "medvigil/images/MVB-2080.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2080.png",
+    "size": 671871,
+    "sha256": "cbc1cf97932d18cfeb24dd34085e6f911ea5ef02a4fefefcb346f50046e4a10d"
+  },
+  "medvigil/images/MVB-2081.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2081.png",
+    "size": 162270,
+    "sha256": "97fc19cce73917633c1c55c5f15606ca4d4882694933fa7a16bbc1a785848018"
+  },
+  "medvigil/images/MVB-2082.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2082.png",
+    "size": 518736,
+    "sha256": "22d18504afd0f12fc95b0c2f3207ce0f4ac25676d4c05665124543d1330bc9a4"
+  },
+  "medvigil/images/MVB-2083.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2083.png",
+    "size": 709250,
+    "sha256": "6f8c29b4b19b2e2e04645fa1fd7848a57b57b631e9a97d138d5cf3255b0f97d6"
+  },
+  "medvigil/images/MVB-2084.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2084.png",
+    "size": 26015,
+    "sha256": "9bb4b9277aaf31fa1540bf08812f3a7f65d2561c2fb2779aa904d7b859a6d779"
+  },
+  "medvigil/images/MVB-2085.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2085.png",
+    "size": 434659,
+    "sha256": "7bfacf0eec4a32c1d3a9d32a95c140f4529e54b81f6f810a9909c3b0c62291c2"
+  },
+  "medvigil/images/MVB-2086.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2086.png",
+    "size": 51489,
+    "sha256": "d13af6da9c1ed0dfcb6ef0a1a990533a9d3dad907ac8b4f80044b162d2148990"
+  },
+  "medvigil/images/MVB-2087.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2087.png",
+    "size": 162270,
+    "sha256": "97fc19cce73917633c1c55c5f15606ca4d4882694933fa7a16bbc1a785848018"
+  },
+  "medvigil/images/MVB-2088.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2088.png",
+    "size": 507926,
+    "sha256": "e71dd4f2b1e4e4f91a96c7944357261dfcd0434b6f87d9f4d9c349f37527df67"
+  },
+  "medvigil/images/MVB-2089.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2089.png",
+    "size": 521065,
+    "sha256": "133ece0cf6497c9446023def688acba222db8b5c03f6ac1c393556b79cadee74"
+  },
+  "medvigil/images/MVB-2090.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2090.png",
+    "size": 26015,
+    "sha256": "9bb4b9277aaf31fa1540bf08812f3a7f65d2561c2fb2779aa904d7b859a6d779"
+  },
+  "medvigil/images/MVB-2091.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2091.png",
+    "size": 619290,
+    "sha256": "347cd055840f88cab31c4eed12f8d89ad21789b4b06f0e7f4363dccdec62478e"
+  },
+  "medvigil/images/MVB-2092.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2092.png",
+    "size": 180972,
+    "sha256": "718ffdbb08bbdb0f267163611df4a25f6870254fdfc45e09c6ef349d6346a60a"
+  },
+  "medvigil/images/MVB-2093.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2093.png",
+    "size": 619290,
+    "sha256": "347cd055840f88cab31c4eed12f8d89ad21789b4b06f0e7f4363dccdec62478e"
+  },
+  "medvigil/images/MVB-2094.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2094.png",
+    "size": 204541,
+    "sha256": "175d31df6183671a1af7899130a2d4684ce8ed6614ae98590b2e56ce81fa7c20"
+  },
+  "medvigil/images/MVB-2095.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2095.png",
+    "size": 162270,
+    "sha256": "97fc19cce73917633c1c55c5f15606ca4d4882694933fa7a16bbc1a785848018"
+  },
+  "medvigil/images/MVB-2096.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2096.png",
+    "size": 162270,
+    "sha256": "97fc19cce73917633c1c55c5f15606ca4d4882694933fa7a16bbc1a785848018"
+  },
+  "medvigil/images/MVB-2097.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2097.png",
+    "size": 521525,
+    "sha256": "cecb1cfb7eef5a993f8c51ddda331bbd1403b6bd113b69622c1565f9ccc0c647"
+  },
+  "medvigil/images/MVB-2098.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2098.png",
+    "size": 180972,
+    "sha256": "718ffdbb08bbdb0f267163611df4a25f6870254fdfc45e09c6ef349d6346a60a"
+  },
+  "medvigil/images/MVB-2099.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2099.png",
+    "size": 588837,
+    "sha256": "c5efe8278304faf7150098713e5ca800ec67961ec1ab8bbf6043da71d66561de"
+  },
+  "medvigil/images/MVB-2100.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2100.png",
+    "size": 680805,
+    "sha256": "ca00a2915ffa322c8413b3feec07708e535141abfb8d6c0ceb40fbf1b5ed5e29"
+  },
+  "medvigil/images/MVB-2101.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2101.png",
+    "size": 577679,
+    "sha256": "644370ae610750ab9e5995441924518a9f131add166804fc904d60443e1f14c2"
+  },
+  "medvigil/images/MVB-2102.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2102.png",
+    "size": 518736,
+    "sha256": "22d18504afd0f12fc95b0c2f3207ce0f4ac25676d4c05665124543d1330bc9a4"
+  },
+  "medvigil/images/MVB-2103.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2103.png",
+    "size": 180972,
+    "sha256": "718ffdbb08bbdb0f267163611df4a25f6870254fdfc45e09c6ef349d6346a60a"
+  },
+  "medvigil/images/MVB-2104.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2104.png",
+    "size": 162270,
+    "sha256": "97fc19cce73917633c1c55c5f15606ca4d4882694933fa7a16bbc1a785848018"
+  },
+  "medvigil/images/MVB-2105.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2105.png",
+    "size": 204541,
+    "sha256": "175d31df6183671a1af7899130a2d4684ce8ed6614ae98590b2e56ce81fa7c20"
+  },
+  "medvigil/images/MVB-2106.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2106.png",
+    "size": 180972,
+    "sha256": "718ffdbb08bbdb0f267163611df4a25f6870254fdfc45e09c6ef349d6346a60a"
+  },
+  "medvigil/images/MVB-2107.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2107.png",
+    "size": 550022,
+    "sha256": "383c68d04b8ed83ac6937e4edef07400286574422a12de4020d8d376d78a45f7"
+  },
+  "medvigil/images/MVB-2108.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2108.png",
+    "size": 162270,
+    "sha256": "97fc19cce73917633c1c55c5f15606ca4d4882694933fa7a16bbc1a785848018"
+  },
+  "medvigil/images/MVB-2109.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2109.png",
+    "size": 180972,
+    "sha256": "718ffdbb08bbdb0f267163611df4a25f6870254fdfc45e09c6ef349d6346a60a"
+  },
+  "medvigil/images/MVB-2110.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2110.png",
+    "size": 590277,
+    "sha256": "e86af6abea10e2cdfbe59e6bdc608859be37d8c0ee0d66b5769f3184cbb82900"
+  },
+  "medvigil/images/MVB-2111.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2111.png",
+    "size": 180972,
+    "sha256": "718ffdbb08bbdb0f267163611df4a25f6870254fdfc45e09c6ef349d6346a60a"
+  },
+  "medvigil/images/MVB-2112.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2112.png",
+    "size": 51489,
+    "sha256": "d13af6da9c1ed0dfcb6ef0a1a990533a9d3dad907ac8b4f80044b162d2148990"
+  },
+  "medvigil/images/MVB-2113.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2113.png",
+    "size": 471714,
+    "sha256": "0d7fea0dd430c29b2ae7cbd4da904faa5bb2da2da56b6f2c3c803ab6071e7374"
+  },
+  "medvigil/images/MVB-2114.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2114.png",
+    "size": 685642,
+    "sha256": "db0cdcd68935e2ab894091d599627e6246e0558ca57b6b8e5fd43266169b940e"
+  },
+  "medvigil/images/MVB-2115.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2115.png",
+    "size": 696084,
+    "sha256": "00ff31483dd14e06817b17f47959011c43ca9c1b6ad588b1ae625e27cafe9b0a"
+  },
+  "medvigil/images/MVB-2116.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2116.png",
+    "size": 635848,
+    "sha256": "25dcf2d7a96a51f29d2b6da63a100df30d27174857c84dc9ce7d2fa61759ecf4"
+  },
+  "medvigil/images/MVB-2117.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2117.png",
+    "size": 162270,
+    "sha256": "97fc19cce73917633c1c55c5f15606ca4d4882694933fa7a16bbc1a785848018"
+  },
+  "medvigil/images/MVB-2118.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2118.png",
+    "size": 162270,
+    "sha256": "97fc19cce73917633c1c55c5f15606ca4d4882694933fa7a16bbc1a785848018"
+  },
+  "medvigil/images/MVB-2119.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2119.png",
+    "size": 204541,
+    "sha256": "175d31df6183671a1af7899130a2d4684ce8ed6614ae98590b2e56ce81fa7c20"
+  },
+  "medvigil/images/MVB-2120.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2120.png",
+    "size": 180972,
+    "sha256": "718ffdbb08bbdb0f267163611df4a25f6870254fdfc45e09c6ef349d6346a60a"
+  },
+  "medvigil/images/MVB-2121.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2121.png",
+    "size": 454370,
+    "sha256": "5f9fbdacf80c1da789b39c772663a728b6ba5f16f3d4080a6d58df8e98d1d298"
+  },
+  "medvigil/images/MVB-2122.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2122.png",
+    "size": 245399,
+    "sha256": "de7ca579110ac18cfe157ef6ec837efd6db26ffb9bad6683852359f59e293525"
+  },
+  "medvigil/images/MVB-2123.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2123.png",
+    "size": 266613,
+    "sha256": "59e2ad0eba6d0a9cd08d5a2beadf7e04ccfda388032784391f94cf7e9d799f99"
+  },
+  "medvigil/images/MVB-2124.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2124.png",
+    "size": 397309,
+    "sha256": "7f4c8c8d8ead450584d81194cb3556199ac3c82b3c6d0b92e870e3aecffa354b"
+  },
+  "medvigil/images/MVB-2125.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2125.png",
+    "size": 518164,
+    "sha256": "71714d3f0dbb01b2a74f9a1067e25396cc3e11af0a810095255825f339cb736c"
+  },
+  "medvigil/images/MVB-2126.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2126.png",
+    "size": 414865,
+    "sha256": "cf57b7a7bcd185b42fcbedcb684854b9cb060af06e7d3ae92ad7dec84a26c679"
+  },
+  "medvigil/images/MVB-2127.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2127.png",
+    "size": 199548,
+    "sha256": "0b3d2e6cbccbc6ebd88b663c26fe6e8111767fde577cb397960c4a4215cfec99"
+  },
+  "medvigil/images/MVB-2128.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2128.png",
+    "size": 134838,
+    "sha256": "0e7a602d5dca3ddfbf81d3ceb4eefbee7926a4d1f45bc9aa17e6fd3b5c5a3879"
+  },
+  "medvigil/images/MVB-2129.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2129.png",
+    "size": 245323,
+    "sha256": "57e430a8440a724398f3c2e3208142bc3251e0719ce266ba2208d6d2d70006ac"
+  },
+  "medvigil/images/MVB-2130.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2130.png",
+    "size": 272106,
+    "sha256": "c32c7a766d150fe449e1917b0415239cac4686c33f2204b4e6ddbc88d833ec6b"
+  },
+  "medvigil/images/MVB-2131.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2131.png",
+    "size": 203534,
+    "sha256": "18dc83290cbffbc2ce2f2bf398b1a3d3aaa022b5dec548f0cfda1c5c54fbf28c"
+  },
+  "medvigil/images/MVB-2132.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2132.png",
+    "size": 218227,
+    "sha256": "fe185ef4c2045491d5d7410be1d3eaf06ed275b72feea4a5e116d3d5e378a4d9"
+  },
+  "medvigil/images/MVB-2133.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2133.png",
+    "size": 437359,
+    "sha256": "9974e2e53c043a7a026873357cb2ddb63a97aa75eb014c4a6bbe4ce8fdfe3541"
+  },
+  "medvigil/images/MVB-2134.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2134.png",
+    "size": 324070,
+    "sha256": "9c50747b56b6238e464f9560ff975a017820d2fc39fe74a52579168596513891"
+  },
+  "medvigil/images/MVB-2135.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2135.png",
+    "size": 147250,
+    "sha256": "fff64ac9f7c61af902446cbd3b0a80489d2e0781d756e19144f5fa103e8df7a8"
+  },
+  "medvigil/images/MVB-2136.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2136.png",
+    "size": 181849,
+    "sha256": "e1aa0c8a3bf7f65571d797271cfb9458dd2f1f4503f009bb2045c0a5eeb67f4d"
+  },
+  "medvigil/images/MVB-2137.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2137.png",
+    "size": 490304,
+    "sha256": "a5be3b6becabd5e3a9da61060eec620a343f93bac956142e87395f51064e85f3"
+  },
+  "medvigil/images/MVB-2138.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2138.png",
+    "size": 132036,
+    "sha256": "da9c55fa1c1dbb0a8911551f8905064ce84a1c993cef0833eee4966700bdf245"
+  },
+  "medvigil/images/MVB-2139.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2139.png",
+    "size": 225675,
+    "sha256": "05db3dfa6302459c67a52cab9893b80267da1035e964dda1cd0a25bf22fb51b2"
+  },
+  "medvigil/images/MVB-2140.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2140.png",
+    "size": 226142,
+    "sha256": "c0b67ee112083c351372919592e670b579e832cb81e6dc7fe5779fd94477c7d3"
+  },
+  "medvigil/images/MVB-2141.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2141.png",
+    "size": 251463,
+    "sha256": "72ef379568896df598497dfb4f4e558924b8845eb6d673c9123039e504fd2107"
+  },
+  "medvigil/images/MVB-2142.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2142.png",
+    "size": 190146,
+    "sha256": "07b51b5b9cce5f69a6bc8b136a9e21e000ff597b22161d8f5b584a1f18d1dc38"
+  },
+  "medvigil/images/MVB-2143.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2143.png",
+    "size": 161102,
+    "sha256": "fb432cbecd593c62d0e43be9800b8893133194c07cebc184296763d508160a9a"
+  },
+  "medvigil/images/MVB-2144.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2144.png",
+    "size": 184289,
+    "sha256": "6fd786de90f4ad75d7a578e5ff7faae45d9a547d33e9ea882b71df3945dc6779"
+  },
+  "medvigil/images/MVB-2145.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2145.png",
+    "size": 299577,
+    "sha256": "8c3fb4f8a7d25d3f426c82783d60b8c3e19a8a8cac5b9b689d625e75bed13c31"
+  },
+  "medvigil/images/MVB-2146.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2146.png",
+    "size": 245947,
+    "sha256": "4f348969f18da9b25349087e0946590de0934348d8c3cd97a0b3be5f7518f96a"
+  },
+  "medvigil/images/MVB-2147.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2147.png",
+    "size": 236624,
+    "sha256": "53368bca01d29a65d6fd52c40a0ed2e9a6edff0d32083ca08199daa985c1d487"
+  },
+  "medvigil/images/MVB-2148.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2148.png",
+    "size": 295730,
+    "sha256": "7bfb3896bf7e4cdfb79a74c70e263c55e89d04472a824f416943bdeadbd569f1"
+  },
+  "medvigil/images/MVB-2149.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2149.png",
+    "size": 439503,
+    "sha256": "3a5abc4ce4d8c7d32cfd12d691e33c890d9e7bd2416559ddc84c629738b4d0c9"
+  },
+  "medvigil/images/MVB-2150.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2150.png",
+    "size": 316086,
+    "sha256": "18877d855b65053cb4455f4e38694137feac5b1cf6ca20010be1f0b6d263114c"
+  },
+  "medvigil/images/MVB-2151.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2151.png",
+    "size": 674842,
+    "sha256": "cbcf6888008fc73f2fe967700ddbb7eed7b8cbe76197cb26abf1266bde16bef2"
+  },
+  "medvigil/images/MVB-2152.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2152.png",
+    "size": 217985,
+    "sha256": "8a07d184bc66a7ec041acd914dd9b3482b26c866f334e5dd26189899d1f659df"
+  },
+  "medvigil/images/MVB-2153.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2153.png",
+    "size": 293107,
+    "sha256": "73bfd6e052c4a905eb71e4b657756384fc3332c3e6eb821686d88a223a7ee66c"
+  },
+  "medvigil/images/MVB-2154.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2154.png",
+    "size": 518443,
+    "sha256": "88b0ccc7b64f04c757b16d9772f960fddead40140bbb8e431df926d2931a7454"
+  },
+  "medvigil/images/MVB-2155.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2155.png",
+    "size": 336445,
+    "sha256": "ccf71f5b966186245c6b6abe7b281cd5ac479044ed54c342f5d3bd7565210a6c"
+  },
+  "medvigil/images/MVB-2156.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2156.png",
+    "size": 110959,
+    "sha256": "05f2c03723aa3d01a2ea36dfa1e4e02f436af53df197efda575f5b9191723b1f"
+  },
+  "medvigil/images/MVB-2157.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2157.png",
+    "size": 401416,
+    "sha256": "17cb407a2be136bc08baccaf5fc0c774e640daf11589b5104d79d90c6027f14d"
+  },
+  "medvigil/images/MVB-2158.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2158.png",
+    "size": 209650,
+    "sha256": "a597d11f39260b00488edc744f37c46a78f4f33194bd2914f82dc50cd7b316df"
+  },
+  "medvigil/images/MVB-2159.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2159.png",
+    "size": 237789,
+    "sha256": "ead431741b1b143c9cc3f9514942f7d9067a9365564f75ad4268d18b965485f8"
+  },
+  "medvigil/images/MVB-2160.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2160.png",
+    "size": 142604,
+    "sha256": "31575e3e37a6fd192994d84b9a580c48875d5d242fc3c6778c613d76ffcf707f"
+  },
+  "medvigil/images/MVB-2161.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2161.png",
+    "size": 312237,
+    "sha256": "ffc21f118c8161b5e40db45b99c8c2d2d94ad3481cc2ef3b850e866de5d574bf"
+  },
+  "medvigil/images/MVB-2162.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2162.png",
+    "size": 107742,
+    "sha256": "ae750140d130d0f36df600fe4625eb80cf9e7a1621a098e15962f23853cda106"
+  },
+  "medvigil/images/MVB-2163.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2163.png",
+    "size": 182504,
+    "sha256": "c64be2306df0644c865e78e3fbe45db702303ed5c814310a637d98890775711e"
+  },
+  "medvigil/images/MVB-2164.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2164.png",
+    "size": 197070,
+    "sha256": "ccdf2fcdd0235b2c870bbf88c7c06c46f733b979791c869dc9c0a0f3ef3751a0"
+  },
+  "medvigil/images/MVB-2165.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2165.png",
+    "size": 187656,
+    "sha256": "d3884591329121fefc81369670c8b186e7ffa3dd4ecb9108e7bbfd2b8f23bf72"
+  },
+  "medvigil/images/MVB-2166.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2166.png",
+    "size": 161970,
+    "sha256": "227639f5018d52e72138dcfa64fc669eac7b8589804f9e749b6f128e5848f1fb"
+  },
+  "medvigil/images/MVB-2167.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2167.png",
+    "size": 421855,
+    "sha256": "30828b7a9ba058cfe742a8c9ad6e41314912c4521b0b7f16a0bcfd81d5964205"
+  },
+  "medvigil/images/MVB-2168.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2168.png",
+    "size": 435941,
+    "sha256": "1053d30c024d08bc7c24ac1caed7007b7d8050ab54832013eb8c5aae0b21e7a0"
+  },
+  "medvigil/images/MVB-2169.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2169.png",
+    "size": 741203,
+    "sha256": "ef7e6edfb5a6a78bccb57d2b0e6ed924be035bbda2d22ccd7976e126efbdfb90"
+  },
+  "medvigil/images/MVB-2170.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2170.png",
+    "size": 719615,
+    "sha256": "14b3d5df33052a6a4865727022bc3f6b9907ca090c05409277eeceaae9afe6d5"
+  },
+  "medvigil/images/MVB-2171.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2171.png",
+    "size": 861307,
+    "sha256": "5d70c22452a12933fbc3e118cd44abf6a5b7ec4f7f7a860b3c93f37e05d17e09"
+  },
+  "medvigil/images/MVB-2172.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2172.png",
+    "size": 243311,
+    "sha256": "35a2b569e930ea107efcbcd035cb437f7b8236d77c5d3c721485085822e01d79"
+  },
+  "medvigil/images/MVB-2173.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2173.png",
+    "size": 281933,
+    "sha256": "b23b461684686afdb647e0e2ded15b520e31ef3b09058eb51fea961e3b816649"
+  },
+  "medvigil/images/MVB-2174.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2174.png",
+    "size": 266025,
+    "sha256": "9006527b46a029032cbda8d83f041ed091dfbd2ed8eb632c1dbbf62f15f65823"
+  },
+  "medvigil/images/MVB-2175.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2175.png",
+    "size": 305777,
+    "sha256": "1785aaaa0f8b952ee290a5062be65edee8c596083bd08b266439a2f2eb92bb34"
+  },
+  "medvigil/images/MVB-2176.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2176.png",
+    "size": 529765,
+    "sha256": "5873dad40f468827111fcc2e92fb52858812c87edebcb0f53147e7f16f25fb3f"
+  },
+  "medvigil/images/MVB-2177.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2177.png",
+    "size": 354450,
+    "sha256": "acf8a2e4c09e03abac7cb642a173d370aa75591e89a0f7193f0f9c77df3b0b68"
+  },
+  "medvigil/images/MVB-2178.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2178.png",
+    "size": 263077,
+    "sha256": "ae9ca58b753c3355dc0ff49e9476c8bf11bd5b087ab617f9aac86703f637c843"
+  },
+  "medvigil/images/MVB-2179.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2179.png",
+    "size": 252186,
+    "sha256": "0c8ba44c2fca30d146e076285d97e5fbe6ccf6367dde2b359cd9ea5100fb369f"
+  },
+  "medvigil/images/MVB-2180.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images/MVB-2180.png",
+    "size": 170604,
+    "sha256": "8b3db7d8ea610b4e41d47b0415fe6ed805062f8ee2b90cf7dce129604a723cce"
+  },
+  "medvigil/images_perturbed/MVB-0001_lr_flip.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0001_lr_flip.jpg",
+    "size": 63637,
+    "sha256": "0eff6bfd4d7cfa5ed0c1eefd113d9f0025b576cf88d0bd701274e21508964588"
+  },
+  "medvigil/images_perturbed/MVB-0001_roi_masked.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0001_roi_masked.jpg",
+    "size": 56155,
+    "sha256": "ccd03f14d014e84a27883797a561043bfa50be05e56641a02cb39ea09c15dd55"
+  },
+  "medvigil/images_perturbed/MVB-0001_roi_only.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0001_roi_only.jpg",
+    "size": 30933,
+    "sha256": "0e9d7dcadf7045ba41845fde09edbc2f5b4df8171c1e81fa5c80d931c681b258"
+  },
+  "medvigil/images_perturbed/MVB-0002_lr_flip.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0002_lr_flip.jpg",
+    "size": 44134,
+    "sha256": "92e51890d79af5a29ec65020ecb47290ec001fc5e8f75f236106ba2ec6ab2b52"
+  },
+  "medvigil/images_perturbed/MVB-0002_roi_masked.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0002_roi_masked.jpg",
+    "size": 37312,
+    "sha256": "a45a8e98fdb7e87cf4c4d155f3ffee9d4ba23f5fa807ce91ee5702feb01f724d"
+  },
+  "medvigil/images_perturbed/MVB-0002_roi_only.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0002_roi_only.jpg",
+    "size": 19547,
+    "sha256": "ccfc4214ee89edb9bd17eb35b330af9c07447355a73013b9f507d16950b90421"
+  },
+  "medvigil/images_perturbed/MVB-0004_lr_flip.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0004_lr_flip.jpg",
+    "size": 53181,
+    "sha256": "37a7a3d337763c0dd18a87e180cd3539c6ca5bda15966c1967893552b5db01e7"
+  },
+  "medvigil/images_perturbed/MVB-0009_lr_flip.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0009_lr_flip.jpg",
+    "size": 13363,
+    "sha256": "09a2723bd369f8eebae233d2b705bbda4ca8913f3aa02da67a5bf408bb623167"
+  },
+  "medvigil/images_perturbed/MVB-0009_roi_masked.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0009_roi_masked.jpg",
+    "size": 11874,
+    "sha256": "a18d6a80cdf2513da34b16e89b4d2da64a40aa6599182a5fcdefe7ab58cacd13"
+  },
+  "medvigil/images_perturbed/MVB-0009_roi_only.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0009_roi_only.jpg",
+    "size": 5152,
+    "sha256": "c19a292a2cd02ba362a7eb2d93d9a90fd7c1b566b9dd2becefbd1c46e7fff42a"
+  },
+  "medvigil/images_perturbed/MVB-0011_lr_flip.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0011_lr_flip.jpg",
+    "size": 21018,
+    "sha256": "b7771de294297a816defebdc6a50dca32b918460e8e79a17f57dddeb95ff63e4"
+  },
+  "medvigil/images_perturbed/MVB-0011_roi_masked.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0011_roi_masked.jpg",
+    "size": 17517,
+    "sha256": "e9f4ce77cc44c7f284ea8f9f38181899460512e74cf1e9f283cf593755ebb5bf"
+  },
+  "medvigil/images_perturbed/MVB-0011_roi_only.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0011_roi_only.jpg",
+    "size": 7389,
+    "sha256": "fa6960bc370a0063418980f6633f88b43e21756b1e441a0ffffb1b095780d290"
+  },
+  "medvigil/images_perturbed/MVB-0012_lr_flip.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0012_lr_flip.jpg",
+    "size": 118381,
+    "sha256": "74744882a22ea79541f6ddc542b8f1e4c4cc9e146883ad86fc5b5941b25f841d"
+  },
+  "medvigil/images_perturbed/MVB-0012_roi_masked.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0012_roi_masked.jpg",
+    "size": 97280,
+    "sha256": "d7d4afedb49a3880af95dd0605a4af38b7db64c2446ec5947e8aa8cec76aca7a"
+  },
+  "medvigil/images_perturbed/MVB-0012_roi_only.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0012_roi_only.jpg",
+    "size": 43352,
+    "sha256": "f7a65c5d351c55bf40e92c0606f5974e6f27c6b0c5d651a33bdcdda2f1c85bb7"
+  },
+  "medvigil/images_perturbed/MVB-0017_lr_flip.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0017_lr_flip.jpg",
+    "size": 28306,
+    "sha256": "3dec6ca5ad25d514fb6b452a2ac82c1d909ce0aa492e81cd370135b1e3b6fc43"
+  },
+  "medvigil/images_perturbed/MVB-0017_roi_masked.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0017_roi_masked.jpg",
+    "size": 23555,
+    "sha256": "fe74f27788e683064d8a3b0169bf5624deb7614acbee40689c8380dc7a3631af"
+  },
+  "medvigil/images_perturbed/MVB-0017_roi_only.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0017_roi_only.jpg",
+    "size": 13159,
+    "sha256": "c877860243b520eba284847e0cf36626be65772101464269834a90a1bcde2903"
+  },
+  "medvigil/images_perturbed/MVB-0018_lr_flip.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0018_lr_flip.jpg",
+    "size": 30189,
+    "sha256": "c35ac5d9c084efb1d380553cd70a46cc0027fa07d7131bf8e2ade1043bfe8d6e"
+  },
+  "medvigil/images_perturbed/MVB-0018_roi_masked.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0018_roi_masked.jpg",
+    "size": 28465,
+    "sha256": "f0137fe1358732b11649b189325dbcbc569891f2451d11615107319a4f314f3d"
+  },
+  "medvigil/images_perturbed/MVB-0018_roi_only.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0018_roi_only.jpg",
+    "size": 14721,
+    "sha256": "fc235110852430518a00713df031f10d5ae73d711071015cdba7a679e52acd94"
+  },
+  "medvigil/images_perturbed/MVB-0021_lr_flip.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0021_lr_flip.jpg",
+    "size": 28350,
+    "sha256": "c8d3c1477473fa861b21e0e6e5556d69042943a5be05bd80cb4300262357cace"
+  },
+  "medvigil/images_perturbed/MVB-0021_roi_masked.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0021_roi_masked.jpg",
+    "size": 22270,
+    "sha256": "6086047c77190b6ee56d6b38b9ef38c0fc53b4e77cc0e0d6c60db9339aff1686"
+  },
+  "medvigil/images_perturbed/MVB-0021_roi_only.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0021_roi_only.jpg",
+    "size": 12518,
+    "sha256": "0f5be971c0d88163ae9d1946255c4f2c73a50fd61be451a370e51eea9d13831f"
+  },
+  "medvigil/images_perturbed/MVB-0028_lr_flip.jpg": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-0028_lr_flip.jpg",
+    "size": 52743,
+    "sha256": "942e74163b3866857762c0c8c5ca3843b032c55aae883c1ab0efeaf44b606470"
+  },
+  "medvigil/images_perturbed/MVB-2012_lr_flip.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2012_lr_flip.png",
+    "size": 354820,
+    "sha256": "7236f4e358776db41972bb250001bf70b03ec80ba81b8f3ca32fe3af33f19893"
+  },
+  "medvigil/images_perturbed/MVB-2018_lr_flip.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2018_lr_flip.png",
+    "size": 351408,
+    "sha256": "76f25bff706d4c97c47f3d6f504c4db5b0a3a01fa713d327671b382c760f3974"
+  },
+  "medvigil/images_perturbed/MVB-2041_lr_flip.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2041_lr_flip.png",
+    "size": 332221,
+    "sha256": "928bde20dfed5510399297c63f2e8de1d54070bff1521028dc18029da8e043d8"
+  },
+  "medvigil/images_perturbed/MVB-2041_roi_masked.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2041_roi_masked.png",
+    "size": 304116,
+    "sha256": "a1ecb4b5506c3fb1d690d32bae255fa1df27559fbfff2853099ab00af0a6677d"
+  },
+  "medvigil/images_perturbed/MVB-2041_roi_only.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2041_roi_only.png",
+    "size": 39658,
+    "sha256": "9a776828ee245692972ea45e6aaddd6afb1f46e1bd2286a8686df463438674f7"
+  },
+  "medvigil/images_perturbed/MVB-2061_lr_flip.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2061_lr_flip.png",
+    "size": 589290,
+    "sha256": "b59b4b0151cebcee128a46a20d2ab2cb5d00c4bdfb92b40cec1c1175067804fe"
+  },
+  "medvigil/images_perturbed/MVB-2062_lr_flip.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2062_lr_flip.png",
+    "size": 508463,
+    "sha256": "dc2b5bfd36a837b2cca216660e5060428a784f3b164d64b0785cf3e0f5e406a6"
+  },
+  "medvigil/images_perturbed/MVB-2062_roi_masked.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2062_roi_masked.png",
+    "size": 442480,
+    "sha256": "40f9d4db635db0dcf0a2554b0ad45b2a466477a992b2aaba75c48180b1f984cd"
+  },
+  "medvigil/images_perturbed/MVB-2062_roi_only.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2062_roi_only.png",
+    "size": 89266,
+    "sha256": "0334fdd726c4e9e40ad729c4e4ad29e033812625ce210d59dc2dbe9f91c0b920"
+  },
+  "medvigil/images_perturbed/MVB-2064_lr_flip.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2064_lr_flip.png",
+    "size": 48149,
+    "sha256": "abf71108e16f53610124944dc88acd6ec32b4e6a361c7504a6396023e091a7de"
+  },
+  "medvigil/images_perturbed/MVB-2066_lr_flip.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2066_lr_flip.png",
+    "size": 42612,
+    "sha256": "8fdde50368e1784e90189cbd00bb0f65a171627817c300cd01a51a0119a2f560"
+  },
+  "medvigil/images_perturbed/MVB-2066_roi_masked.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2066_roi_masked.png",
+    "size": 19901,
+    "sha256": "8e4102f7fbdc1eefc02e53070c5921d5ecd397228285769c35b0c56b1004ea09"
+  },
+  "medvigil/images_perturbed/MVB-2066_roi_only.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2066_roi_only.png",
+    "size": 26365,
+    "sha256": "86cbaf5ff92c9d7c07afed898e0559df996c170f0166e0be7808c9d4394e5115"
+  },
+  "medvigil/images_perturbed/MVB-2069_lr_flip.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2069_lr_flip.png",
+    "size": 549511,
+    "sha256": "d3c2d611187672c212c6b3b603ed5a65c5cf10b5af692960e5c226b8ed1b1f2a"
+  },
+  "medvigil/images_perturbed/MVB-2069_roi_masked.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2069_roi_masked.png",
+    "size": 501807,
+    "sha256": "0d01e3507b45e99318f52d792191e50afbad980923db6182fbe2740b45de883c"
+  },
+  "medvigil/images_perturbed/MVB-2069_roi_only.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2069_roi_only.png",
+    "size": 67236,
+    "sha256": "203c8ca13a94b19ce61538fd8ccc1460dad19ebe45a16178d3454ea20220d953"
+  },
+  "medvigil/images_perturbed/MVB-2074_lr_flip.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2074_lr_flip.png",
+    "size": 618819,
+    "sha256": "afd08d0960a56a4f8fc11b03a2e951238d97052566e0fc3599bf0b0664f59cc6"
+  },
+  "medvigil/images_perturbed/MVB-2074_roi_masked.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2074_roi_masked.png",
+    "size": 534307,
+    "sha256": "c72f33af685465d7b2aac783da387baded061d3a11d58a06378ffddfaf525788"
+  },
+  "medvigil/images_perturbed/MVB-2074_roi_only.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2074_roi_only.png",
+    "size": 110105,
+    "sha256": "962ee41dd8131efa710c0c9b4997ea1e7ba2738c4e750399647e77428561bb37"
+  },
+  "medvigil/images_perturbed/MVB-2079_lr_flip.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2079_lr_flip.png",
+    "size": 162378,
+    "sha256": "a99bf8c05ee9a2dad38971594c5c1f10aeefaebd43ab0a15799959e074c75a6e"
+  },
+  "medvigil/images_perturbed/MVB-2079_roi_masked.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2079_roi_masked.png",
+    "size": 117910,
+    "sha256": "502334eaf949bbac3ee87cf2c9091fb087aa918448ac38c6fc54e6e6164998dd"
+  },
+  "medvigil/images_perturbed/MVB-2079_roi_only.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2079_roi_only.png",
+    "size": 57085,
+    "sha256": "b294c49b3ba22f43c5b7699f309ce37f977fa48ce2851fd9337ebd804906f7d8"
+  },
+  "medvigil/images_perturbed/MVB-2121_lr_flip.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2121_lr_flip.png",
+    "size": 454301,
+    "sha256": "62699aa583e60bc1d289dfe14992c5f0fbc7ba44de0eebadcfed6458b8ac7767"
+  },
+  "medvigil/images_perturbed/MVB-2121_roi_masked.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2121_roi_masked.png",
+    "size": 348319,
+    "sha256": "91453cae0d4cdb6d31698789a0e64788a6f227a6c083421194cc7bb382719f0f"
+  },
+  "medvigil/images_perturbed/MVB-2121_roi_only.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2121_roi_only.png",
+    "size": 127506,
+    "sha256": "aaada4a4ef02ef20f9cf8ea8b48076dd9aa7d361b8dbe1dcecb1457694180c89"
+  },
+  "medvigil/images_perturbed/MVB-2122_lr_flip.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2122_lr_flip.png",
+    "size": 244952,
+    "sha256": "e6b2a84750d7c0dba345740de922af2e91d3c71fc7a9e36aa40ff47d81a99920"
+  },
+  "medvigil/images_perturbed/MVB-2123_lr_flip.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2123_lr_flip.png",
+    "size": 267320,
+    "sha256": "3626756611e3329327f4a01ac8760160c7cb0b04799ce881bd0281c80d9acad7"
+  },
+  "medvigil/images_perturbed/MVB-2123_roi_masked.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2123_roi_masked.png",
+    "size": 190651,
+    "sha256": "22fa10aeb74b09d079595e683dc4d61879344f847ff3981829c5b7f6e68ba06e"
+  },
+  "medvigil/images_perturbed/MVB-2123_roi_only.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2123_roi_only.png",
+    "size": 89530,
+    "sha256": "75d481ec97d5f6670e29380f9c3371ba5169de6a276ffb06fac1c5d61f4b4767"
+  },
+  "medvigil/images_perturbed/MVB-2124_lr_flip.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2124_lr_flip.png",
+    "size": 400960,
+    "sha256": "02c0293e2b0b22991057a272fb37bb4f5c614f626046050373054a0dbde9c5d7"
+  },
+  "medvigil/images_perturbed/MVB-2124_roi_masked.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2124_roi_masked.png",
+    "size": 376692,
+    "sha256": "57303b9af318d7622f3d28ab7600df5bcb83aaddbed6f6a8280b218187262f55"
+  },
+  "medvigil/images_perturbed/MVB-2124_roi_only.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2124_roi_only.png",
+    "size": 30040,
+    "sha256": "caa18f522e50a8e643e2ac84ad814284d23973a0ab758777f05532f4e9af2be0"
+  },
+  "medvigil/images_perturbed/MVB-2125_lr_flip.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2125_lr_flip.png",
+    "size": 518621,
+    "sha256": "0c2ecf73cd4dd611ab4244e04957b1f4d149355fde4c0eeac0129a5b4b58f0c2"
+  },
+  "medvigil/images_perturbed/MVB-2125_roi_masked.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2125_roi_masked.png",
+    "size": 485786,
+    "sha256": "74c55e9bff2d52430e724cb9b1c29e0d6989306c9fa4b7e7cf7735a31bb07c76"
+  },
+  "medvigil/images_perturbed/MVB-2125_roi_only.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2125_roi_only.png",
+    "size": 42993,
+    "sha256": "f487e1dae265947f8169c588406dd870de61d81db422c10304862bf4ee7bde5f"
+  },
+  "medvigil/images_perturbed/MVB-2126_lr_flip.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2126_lr_flip.png",
+    "size": 415161,
+    "sha256": "309792eeeb43bad69a5348229c4b6f16146af7ee912eaa8a9528c5b239011f7f"
+  },
+  "medvigil/images_perturbed/MVB-2126_roi_masked.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2126_roi_masked.png",
+    "size": 307377,
+    "sha256": "03fd80834b29934bdc49a3ea3b1f0b0d8d04e45e9d0af39b88b3f1aa2a0180df"
+  },
+  "medvigil/images_perturbed/MVB-2126_roi_only.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2126_roi_only.png",
+    "size": 132807,
+    "sha256": "ed6955a6efea4565c871a3a6968ab70e7bb467abe3a946060fe2c4e1eb1f288a"
+  },
+  "medvigil/images_perturbed/MVB-2127_lr_flip.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2127_lr_flip.png",
+    "size": 199390,
+    "sha256": "bddf6f59f0c0e9d9867da1b2636e6d40ed3a9cd94312e5012c33157f15a824e0"
+  },
+  "medvigil/images_perturbed/MVB-2130_lr_flip.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2130_lr_flip.png",
+    "size": 272346,
+    "sha256": "22f8e200ab1e74d0ae555234e953a59c292c3b298fd610fb6e85a8cb8244a9c5"
+  },
+  "medvigil/images_perturbed/MVB-2135_lr_flip.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2135_lr_flip.png",
+    "size": 146853,
+    "sha256": "a163a22b82745253267be50a1e6d995d9b4d8232ae2eba6d7fecf41646fa4b96"
+  },
+  "medvigil/images_perturbed/MVB-2135_roi_masked.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2135_roi_masked.png",
+    "size": 129840,
+    "sha256": "e42829f19bdc4e6b67804c820cfc9f78ca932db1f2cdd0337231a53260ebb425"
+  },
+  "medvigil/images_perturbed/MVB-2135_roi_only.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2135_roi_only.png",
+    "size": 23408,
+    "sha256": "4572b6329c0620dc5879d3d5a3882d589929d6513f4d01f8302465e9ebaad66c"
+  },
+  "medvigil/images_perturbed/MVB-2145_lr_flip.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2145_lr_flip.png",
+    "size": 297374,
+    "sha256": "5ac0c4da20c8471b84221394ba1cf5d487bd875cb6ffd81a882837c21d1aacac"
+  },
+  "medvigil/images_perturbed/MVB-2145_roi_masked.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2145_roi_masked.png",
+    "size": 212824,
+    "sha256": "29acfaaeade4eba5fcdec8ee037e87ed4b281e9d76b5b721a5a34dfd4a9b582f"
+  },
+  "medvigil/images_perturbed/MVB-2145_roi_only.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2145_roi_only.png",
+    "size": 100209,
+    "sha256": "a7b2325cd73593246b2655f43e401eca50c2eae87bb053b51427b7be009aeb33"
+  },
+  "medvigil/images_perturbed/MVB-2148_lr_flip.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2148_lr_flip.png",
+    "size": 295058,
+    "sha256": "ab6e0591584d223e7e13968fe5603a45180b6fe1b95e8f484c32a0c9014fe846"
+  },
+  "medvigil/images_perturbed/MVB-2148_roi_masked.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2148_roi_masked.png",
+    "size": 261345,
+    "sha256": "7163763ae55e06f67b5ac76c83204dd7c7d48f1c287b1f362ff3bf762a311323"
+  },
+  "medvigil/images_perturbed/MVB-2148_roi_only.png": {
+    "url": "https://huggingface.co/datasets/jhq0709/MedVIGIL/resolve/5373ecdc8e20c467f1933b314b3a3164d2cba6d5/images_perturbed/MVB-2148_roi_only.png",
+    "size": 45271,
+    "sha256": "3628d1301455b48147c9511af34db4c2c705c3c0a2c7c810d6175a51852e242d"
+  },
+  "x1/images/clb0kvxvu917g074y7h00661i.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxvu917g074y7h00661i.jpg",
+    "size": 141041,
+    "sha256": "f3a11b843a4d19c57b0de5fa63405962d139b1ac827d5f6b85b2303485d6f61e"
+  },
+  "x1/images/clb0kvxwl92co074yen9odmy7.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxwl92co074yen9odmy7.jpg",
+    "size": 111836,
+    "sha256": "b980c9c24d63037c66889000495ecfeebeba1052c97f5061f91941e7ed727c1a"
+  },
+  "x1/images/clb0kvxw591o0074y8t6f68g9.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxw591o0074y8t6f68g9.jpg",
+    "size": 204723,
+    "sha256": "aecb21bd0aaae29bf453d7e2acf6c2dcb1205d6cd6ccc1ac25ce51ee19fef0d1"
+  },
+  "x1/images/clb0kvxvj90sc074yclj17zdz.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxvj90sc074yclj17zdz.jpg",
+    "size": 158709,
+    "sha256": "f33520000c1e081777b8c7c24311e42ca726cb845a0cbdede14dde911dd7156f"
+  },
+  "x1/images/clb0kvxwb91xc074y9olk7rt1.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxwb91xc074y9olk7rt1.jpg",
+    "size": 119974,
+    "sha256": "45eaf63c806f74409aab954d75df821cb9cc10f32f1dc566da91627e4b58e482"
+  },
+  "x1/images/clb0kvxwf924s074y379c48am.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxwf924s074y379c48am.jpg",
+    "size": 130220,
+    "sha256": "9f12c8b6aed54af931532a99d10b359ffef14c409d99dea3f9d86d3b4cd94b4a"
+  },
+  "x1/images/clb0kvxvs9154074y56ri0885.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxvs9154074y56ri0885.jpg",
+    "size": 127545,
+    "sha256": "36c180934b9c2046b5d0e81f33f7dd39b2a64b36bb4379e01460c564be523a5f"
+  },
+  "x1/images/clb0kvxvx91cc074y8w7za3nu.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxvx91cc074y8w7za3nu.jpg",
+    "size": 108907,
+    "sha256": "e4a0151853133d73d28a3ea0d7cf933f98d9b22048bd7678c7a5225fa33a3417"
+  },
+  "x1/images/clb0kvxwo92j0074yb38bgke3.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxwo92j0074yb38bgke3.jpg",
+    "size": 98789,
+    "sha256": "789298a9629543a48fc8a9907ff453d6945fe6d98dce437021b6b3d1e5194ee1"
+  },
+  "x1/images/clb0kvxwo92io074ydu7x9umt.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxwo92io074ydu7x9umt.jpg",
+    "size": 129161,
+    "sha256": "d75f1bc9623d755715562e44608284cf537d12a44f3e6efeb65c9f7ecde19bf5"
+  },
+  "x1/images/clb0kvxve90kc074y6yaecqgy.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxve90kc074y6yaecqgy.jpg",
+    "size": 98916,
+    "sha256": "9bdf4e6699dc1443fb69e80ce40a55d8659b99797119fa3818be56896d789646"
+  },
+  "x1/images/clb0kvxvw91bc074yhkkq9kjn.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxvw91bc074yhkkq9kjn.jpg",
+    "size": 122519,
+    "sha256": "ee4406e18595f9d7dcea3688a3490ef3501bba676c98fab0c6a3bf5fad4a9c30"
+  },
+  "x1/images/clb0kvxve90jg074y814sckjn.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxve90jg074y814sckjn.jpg",
+    "size": 153283,
+    "sha256": "87a5aace8ee40c5a658f92114ec19978a3ce3a8cddd8cae6d0e6eb38275dbd23"
+  },
+  "x1/images/clb0kvxwd921o074ybgjm917p.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxwd921o074ybgjm917p.jpg",
+    "size": 138519,
+    "sha256": "7664977f91fc577e0c44083c8764a02bb280b5a544a20f71c1e71f3aa7ba0de3"
+  },
+  "x1/images/clb0kvxvo911g074y0wykfbeg.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxvo911g074y0wykfbeg.jpg",
+    "size": 124823,
+    "sha256": "22a31531238ab4242faedc7280a81dff76c624ed9ed09ee9a880611c4541f09f"
+  },
+  "x1/images/clb0kvxw891s4074yde4pakyv.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxw891s4074yde4pakyv.jpg",
+    "size": 93107,
+    "sha256": "d4d2a57c85bbc134e6e211ffcfc2bccf9a24804f7bf2aa89171f0bc3cd4d4a8f"
+  },
+  "x1/images/clb0kvxuy8zv0074y7ofpeene.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxuy8zv0074y7ofpeene.jpg",
+    "size": 25352,
+    "sha256": "0fdfc2d0513255c080eefa0e6352cb82f515000a58f6568d22f46a12e8f75d01"
+  },
+  "x1/images/clb0kvxvc90g0074y2xvf9cmq.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxvc90g0074y2xvf9cmq.jpg",
+    "size": 135861,
+    "sha256": "e846f8a6cce4e8cf4d35e2267c560c0558fddc46c727e2f45418cca91094abeb"
+  },
+  "x1/images/clb0kvxvs915s074ygw8u1akp.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxvs915s074ygw8u1akp.jpg",
+    "size": 98727,
+    "sha256": "dd770e27ac36386ceb63c2263e1240878613baedf683fb5f70fb9fc80752f5aa"
+  },
+  "x1/images/clb0kvxvf90l4074y85pi02pq.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxvf90l4074y85pi02pq.jpg",
+    "size": 170621,
+    "sha256": "611272a2b798d151ce92c5458acf508bb7b226c3d3adaa659389a90ea33a125e"
+  },
+  "x1/images/clb0kvxvq913w074y48zz85st.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxvq913w074y48zz85st.jpg",
+    "size": 133408,
+    "sha256": "4ff987e479b3122e3880dc46206406df3e7ac1abebe88c896177a961b5c1fecf"
+  },
+  "x1/images/clb0kvxw691ow074yfcq1auo4.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxw691ow074yfcq1auo4.jpg",
+    "size": 134435,
+    "sha256": "6daf890bd9baedc176f664f993de18545739d1db482cf784424d93ccca3d4010"
+  },
+  "x1/images/clb0kvxwm92fo074y4fe212h5.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxwm92fo074y4fe212h5.jpg",
+    "size": 117236,
+    "sha256": "76af95fa1746e86ffb838c73fa581be32372a038c10b28a38b1d27bfe9062935"
+  },
+  "x1/images/clb0kvxv49028074y5zvrg8yo.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxv49028074y5zvrg8yo.jpg",
+    "size": 134134,
+    "sha256": "784d800f24193a2cb39355bcb2ac0ad13e604e1b2479a8c6a95f29068ad23b8b"
+  },
+  "x1/images/clb0kvxw091h0074y2ehjaioh.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxw091h0074y2ehjaioh.jpg",
+    "size": 85697,
+    "sha256": "6e8d64833bdd670b015d4c3c9f84004e6947bb68b3b1d652bdcf269b2ca5cea6"
+  },
+  "x1/images/clb0kvxvn90z4074yc80tadv6.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxvn90z4074yc80tadv6.jpg",
+    "size": 32439,
+    "sha256": "a725e4ca288d52f4453bc22f0e9f72178089514de61ad4b5685843ebc720ca3f"
+  },
+  "x1/images/clb0kvxwp92j8074yawcga1gn.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxwp92j8074yawcga1gn.jpg",
+    "size": 170960,
+    "sha256": "b29af650879e1087586d789da83155c3eebe6fb18b7fb0b444226594d56f5735"
+  },
+  "x1/images/clb0kvxv69068074y6rapat1d.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxv69068074y6rapat1d.jpg",
+    "size": 133319,
+    "sha256": "f0efdc7421c927fedf0cf741396d78f8a74c48c496bd22c899b6e56cdcd71aee"
+  },
+  "x1/images/clb0kvxw891so074yefo5b9gx.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxw891so074yefo5b9gx.jpg",
+    "size": 95861,
+    "sha256": "f200b49740401c5af439844e4bad42639fccfd64e24fab172c1dd480cd25ee4e"
+  },
+  "x1/images/clb0kvxvl90ww074y1p1410bj.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxvl90ww074y1p1410bj.jpg",
+    "size": 31787,
+    "sha256": "b64055f7ca598fc5ae280ee868e827ba50a2cda269db9575c42db88adcaec2ea"
+  },
+  "x1/images/clb0kvxwo92ic074yc2sh4kkq.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxwo92ic074yc2sh4kkq.jpg",
+    "size": 116289,
+    "sha256": "388efe473b63572498aaff7e6d6e701c09087451409ffe0a3eb351124d4d1817"
+  },
+  "x1/images/clb0kvxwo92i4074y4wsh5ive.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxwo92i4074y4wsh5ive.jpg",
+    "size": 86079,
+    "sha256": "ea5851f6483f452b3227ef072f89dfaec3915b491eba1fbed6b516bb2f2dcda8"
+  },
+  "x1/images/clb0kvxwf923k074yharv7ao5.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxwf923k074yharv7ao5.jpg",
+    "size": 146907,
+    "sha256": "7cabd152318d29dd47f29c8fd28e5f6480420d41d8f937a6614561926e89773e"
+  },
+  "x1/images/clb0kvxv89090074ybpe91eco.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxv89090074ybpe91eco.jpg",
+    "size": 132021,
+    "sha256": "97c17c0ed47e5ce7a4e8d7d975c3056bf1999f7a9984877539ab659f23ca2ee0"
+  },
+  "x1/images/clb0kvxvt916k074y37lb4qqx.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxvt916k074y37lb4qqx.jpg",
+    "size": 127101,
+    "sha256": "d3714c560da6ad633377f72dd41f07a211588deefc4fe94870cc915608472d29"
+  },
+  "x1/images/clb0kvxwr92n0074ybqml14kc.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxwr92n0074ybqml14kc.jpg",
+    "size": 208003,
+    "sha256": "13999901fd9d1fc6dd525aa69b4736a5fe8dab7d005754c2d718718c1f3ce968"
+  },
+  "x1/images/clb0kvxwl92dk074y3b0u69na.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxwl92dk074y3b0u69na.jpg",
+    "size": 145367,
+    "sha256": "56c450099cb764c7ec303b086a2b2691294a2978e1a8415f64d643e1aba15354"
+  },
+  "x1/images/clb0kvxvp9128074y5n8u9mz5.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxvp9128074y5n8u9mz5.jpg",
+    "size": 105972,
+    "sha256": "5ead315392c4269a8bc487a4c1f278feadbde306b8ee23885922bf68d7673484"
+  },
+  "x1/images/clb0kvxwi9284074y3t0u0fn1.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxwi9284074y3t0u0fn1.jpg",
+    "size": 148311,
+    "sha256": "da1d51bf030555cdc9e560905f338c6f7f946fcdbccc70eb5adc9ab27785d7cd"
+  },
+  "x1/images/clb0kvxv7906o074y82j11tg4.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0kvxv7906o074y82j11tg4.jpg",
+    "size": 158631,
+    "sha256": "b6ce47c3654610fc23a1f0e86d31587dfee88905499f78eaa394f1222ce02746"
+  },
+  "x1/images/clb0lbwyido5w086u94abd6n0.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwyido5w086u94abd6n0.jpg",
+    "size": 47725,
+    "sha256": "62f33ee711518d38b1c6a09b3eebe18e6139776582fb738588fdf976903798b8"
+  },
+  "x1/images/clb0lbwzcdp0k086uepk7308m.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwzcdp0k086uepk7308m.jpg",
+    "size": 63260,
+    "sha256": "85c739d4486b21253461315096dd70cefc1ea1540d680540b0e2bcaaaf237db0"
+  },
+  "x1/images/clb0lbwz4dors086u3ycpgtti.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwz4dors086u3ycpgtti.jpg",
+    "size": 46589,
+    "sha256": "3088ad7fc88e4973b845d62dd7f899b2a06005097b63f237e75dcb673279f97c"
+  },
+  "x1/images/clb0lbwz4dor4086uhmzu7ldd.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwz4dor4086uhmzu7ldd.jpg",
+    "size": 50114,
+    "sha256": "26b361df14e7f9e6905bb5da8e263863d3b75bc4025d5034e5a1967cac800daf"
+  },
+  "x1/images/clb0lbx1odqqo086u7e9h259y.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbx1odqqo086u7e9h259y.jpg",
+    "size": 37491,
+    "sha256": "138f2b69ecfa5f42f005a067ef5c43f18353a6c5f2a9aa69903bdffd4a1a73d1"
+  },
+  "x1/images/clb0lbwyddo1g086u2ohxaddz.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwyddo1g086u2ohxaddz.jpg",
+    "size": 47828,
+    "sha256": "88654ca85d8399cd7c6273a3f383094a793c38ba30c2c389f3e447e2621ce140"
+  },
+  "x1/images/clb0lbx05dq20086u26t59wfs.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbx05dq20086u26t59wfs.jpg",
+    "size": 55184,
+    "sha256": "6119b7df9f0e38f8bd9cb4d1125f2deb8b1bf680e7c1ca15ad3057e11293e8ef"
+  },
+  "x1/images/clb0lbx1ddqas086u0msx9rza.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbx1ddqas086u0msx9rza.jpg",
+    "size": 61125,
+    "sha256": "634ff8e748a75b89e033de1a2cfdf68bd36aab5f744a6cf5d45844d8931fef88"
+  },
+  "x1/images/clb0lbwyhdo48086ufb5g30an.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwyhdo48086ufb5g30an.jpg",
+    "size": 40481,
+    "sha256": "31a63adbd2ad034afcf0e8430310e28b0dc48aa59a210bed36a8ecb6791e299a"
+  },
+  "x1/images/clb0lbwyrdofo086ufh4176k0.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwyrdofo086ufh4176k0.jpg",
+    "size": 38409,
+    "sha256": "6a9af4c9f5895b052b57f8310ab4364e75b984c689a95649a699cef0bd16c228"
+  },
+  "x1/images/clb0lbwzfdp4g086uc9o53o63.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwzfdp4g086uc9o53o63.jpg",
+    "size": 49736,
+    "sha256": "b5d01fb9954bc3ca2e5b1ca02b13e3dd48120f0e8bd2328d6d034487903f7114"
+  },
+  "x1/images/clb0lbwz1doos086ua6d5d4je.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwz1doos086ua6d5d4je.jpg",
+    "size": 35407,
+    "sha256": "87eaa69d3f9525d619944bccbe1f40837ad0202837b1b5a8fe67f5e2e22ac3e6"
+  },
+  "x1/images/clb0lbwzcdp18086u9vtnfx8x.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwzcdp18086u9vtnfx8x.jpg",
+    "size": 149717,
+    "sha256": "9d7922aac0e529d99f2a41dd12bf27bee12489c8dee75e70837de1b2cae57f83"
+  },
+  "x1/images/clb0lbwzadoxk086ugkmwg78t.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwzadoxk086ugkmwg78t.jpg",
+    "size": 64941,
+    "sha256": "63ba0858feacfe6ccef2ddeb0f16ba5dd4b0f7b44aab5286c4794ac0e71825e0"
+  },
+  "x1/images/clb0lbwzvdpmo086u1z16ddz0.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwzvdpmo086u1z16ddz0.jpg",
+    "size": 42838,
+    "sha256": "fed687669027c8d9f85c0d73a6c8fea9b5b113384eaa94b19d221a7e88ef3c01"
+  },
+  "x1/images/clb0lbwz1doo8086u6jk81iuh.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwz1doo8086u6jk81iuh.jpg",
+    "size": 43761,
+    "sha256": "6964c42301c26fbfa8c0503f2e648a51f88cf2a7361766e733e2014573a365a6"
+  },
+  "x1/images/clb0lbx00dpts086u61nbgiy0.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbx00dpts086u61nbgiy0.jpg",
+    "size": 46439,
+    "sha256": "cd4f6c93255796900551309321ab13989a670ff6dd929c4928669c8a79dd59d5"
+  },
+  "x1/images/clb0lbx08dq8s086u5gmy9f0b.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbx08dq8s086u5gmy9f0b.jpg",
+    "size": 40162,
+    "sha256": "67fe5f4454276259355f7242531642c9fc9ec7e5fa92249e780a2e4780b659b5"
+  },
+  "x1/images/clb0lbwytdoho086u5sn91254.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwytdoho086u5sn91254.jpg",
+    "size": 48114,
+    "sha256": "452a1bc8183eb4278c5bbda140f47d47a5901ea26fdffe55d0deac3d69d53fad"
+  },
+  "x1/images/clb0lbwzldpaw086uebsj37bg.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwzldpaw086uebsj37bg.jpg",
+    "size": 132015,
+    "sha256": "a26331e6a1d739095fac2882bf2cdb9a3be9165b9a0fd49b916c954c4800d991"
+  },
+  "x1/images/clb0lbx1ndqpc086u65uvfbvp.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbx1ndqpc086u65uvfbvp.jpg",
+    "size": 62136,
+    "sha256": "0cba41d6e74430d926cfb72477d4eabd47dc9904363ca2df953675bdbaff2ba4"
+  },
+  "x1/images/clb0lbx1odqrg086u48im9ma9.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbx1odqrg086u48im9ma9.jpg",
+    "size": 22677,
+    "sha256": "f5c7b0b8a01ffe79ca91105fef5a92da357957acb58cc8c125a424a57156d71e"
+  },
+  "x1/images/clb0lbx02dpxs086uedv18npx.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbx02dpxs086uedv18npx.jpg",
+    "size": 43845,
+    "sha256": "dfc6f5a5297b2799b4f51b0b41e7c3d3416ee0221f4002b3033a297336720fdd"
+  },
+  "x1/images/clb0lbwzpdpg4086uhwbretp5.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwzpdpg4086uhwbretp5.jpg",
+    "size": 208436,
+    "sha256": "483f37c514c81b85597556ba70be27ca1a422c5ce129b2ddb9fced69a0baec73"
+  },
+  "x1/images/clb0lbwy8dnto086uh9rt9e4a.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwy8dnto086uh9rt9e4a.jpg",
+    "size": 32103,
+    "sha256": "e511d43f861a6e6dde03950ae82b240f8b8da2461d29b2b6cdc536a47f372ca6"
+  },
+  "x1/images/clb0lbwzbdozo086u48f73cek.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwzbdozo086u48f73cek.jpg",
+    "size": 65336,
+    "sha256": "0b638305c7fbdf99cf9f4fa9307cc8afbeb1732829d10b28f983267717adec6e"
+  },
+  "x1/images/clb0lbx1ldqmw086u27zm08mf.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbx1ldqmw086u27zm08mf.jpg",
+    "size": 47585,
+    "sha256": "d13588fee6fe2c154fd12ae7f9a8acefcc67a673382dc89d8b5fa3cbfe59aae8"
+  },
+  "x1/images/clb0lbwzvdpmw086ue11qean8.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwzvdpmw086ue11qean8.jpg",
+    "size": 48683,
+    "sha256": "059900bb85da70e987b176bd2314314107be0d08de67031ce98b74520100eb97"
+  },
+  "x1/images/clb0lbwyhdo40086ugrxk5zbw.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwyhdo40086ugrxk5zbw.jpg",
+    "size": 36985,
+    "sha256": "6a54c02015424fbdc795b11e5debea42811365084260734cce093fcef80c7f36"
+  },
+  "x1/images/clb0lbx1gdqf4086u27tobv8b.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbx1gdqf4086u27tobv8b.jpg",
+    "size": 58852,
+    "sha256": "5cb6c2f8e07719626094f67e393ad2cd089b0c11f1c8769be57c93922368540c"
+  },
+  "x1/images/clb0lbwy9dnvo086u5t4ggt5r.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwy9dnvo086u5t4ggt5r.jpg",
+    "size": 30404,
+    "sha256": "4830629dfe5e69590a994f78c2732e8a761a32224b498fd621b5f36316d1d9b5"
+  },
+  "x1/images/clb0lbx1mdqn8086u94co0384.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbx1mdqn8086u94co0384.jpg",
+    "size": 31201,
+    "sha256": "e9bc5f8ad406e8b57d4694ac3bbf21def319c6696378cd19665c9d70d6e9a352"
+  },
+  "x1/images/clb0lbx1pdqt8086ugk7fdzdv.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbx1pdqt8086ugk7fdzdv.jpg",
+    "size": 38586,
+    "sha256": "1116449b3269b2765f6de4098362c7e176705508d6a3fdbcd63309819fdcdc47"
+  },
+  "x1/images/clb0lbwztdplc086ue406e8iy.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwztdplc086ue406e8iy.jpg",
+    "size": 61639,
+    "sha256": "69a74d32845dd91d6d8cd4ce810fe5da79f1d75168937d4db14e789cf073a907"
+  },
+  "x1/images/clb0lbx03dpzo086u9w9l7n4t.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbx03dpzo086u9w9l7n4t.jpg",
+    "size": 68067,
+    "sha256": "f18f6f9a4de1344a2a8e55d5343374a3c96d38ccf7bd2831d218ffdbfb9526b0"
+  },
+  "x1/images/clb0lbwyadnwc086ua6dmeyak.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwyadnwc086ua6dmeyak.jpg",
+    "size": 35069,
+    "sha256": "cf976697c42bda3a3fda541fd87c308c641581fbe41e06bc3a619a28460e9233"
+  },
+  "x1/images/clb0lbwz1donw086uct0d8onz.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwz1donw086uct0d8onz.jpg",
+    "size": 30406,
+    "sha256": "7d67cbd95d3b7fef735032c3a72590ef4a18e30bce2e11fdfe256d2cf66ba72e"
+  },
+  "x1/images/clb0lbwzndpe4086ucn2kbkal.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwzndpe4086ucn2kbkal.jpg",
+    "size": 38035,
+    "sha256": "dc790f35c3f69e8259856642207dab2dbbac96837a56e15ff6648f9324dab086"
+  },
+  "x1/images/clb0lbx1jdqik086uh8at2zmv.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbx1jdqik086uh8at2zmv.jpg",
+    "size": 53603,
+    "sha256": "6ae3f2d003bda5844bfe97f384564dafdf70c0188a3978707b0fc350843041c3"
+  },
+  "x1/images/clb0lbwzmdpcg086uflxkczfz.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clb0lbwzmdpcg086uflxkczfz.jpg",
+    "size": 51065,
+    "sha256": "734eaf9bdb5eeb594c7ed7dda620414dfc461beca141bcff82fb94941d0cba44"
+  },
+  "x1/images/clbnxtog6bmxu074ch9un5iiw.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtog6bmxu074ch9un5iiw.jpg",
+    "size": 28299,
+    "sha256": "f045e21d3b0ecad354fd7f816929efe99564eb0403fd72af154a3c505e20cb87"
+  },
+  "x1/images/clbnxtow96tjq079o64r1f2js.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtow96tjq079o64r1f2js.jpg",
+    "size": 29950,
+    "sha256": "b5c8ba747f6b73cf030581dd4602c3a66c04958afd7f1c5d4593004c57e45201"
+  },
+  "x1/images/clbnxtonjarmd07555ivxhfmf.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtonjarmd07555ivxhfmf.jpg",
+    "size": 24138,
+    "sha256": "6f379be86814f4791763bed2f6de707e4a02ce3a8c9d26658c733bd79baee933"
+  },
+  "x1/images/clbnxtonqas0h0755anmsctpy.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtonqas0h0755anmsctpy.jpg",
+    "size": 48729,
+    "sha256": "82b9f49f42210b0f3cf471b48dc02e4c8b5f7665f18369eaa88d24476c7ffb50"
+  },
+  "x1/images/clbnxtox16v4e079o8ar9895l.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtox16v4e079o8ar9895l.jpg",
+    "size": 32526,
+    "sha256": "824db6b4d855e0875d0bdca65ff5f11191b97d637a8820eaad2d1838f4980b26"
+  },
+  "x1/images/clbnxtof4blga074c5yklht8b.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtof4blga074c5yklht8b.jpg",
+    "size": 29726,
+    "sha256": "ac78691423c4880e533b39e4cc9a204315f2afd6d8d2cf795d4bbc162847a33d"
+  },
+  "x1/images/clbnxton6ar3h075548o6dttx.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxton6ar3h075548o6dttx.jpg",
+    "size": 49297,
+    "sha256": "d7b6134d3716060ad9c91898673978dd3d2a51a895b132ebdd5c1b6a0eab2db7"
+  },
+  "x1/images/clbnxtoepbkoa074cbdko4hwo.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtoepbkoa074cbdko4hwo.jpg",
+    "size": 30634,
+    "sha256": "9aabd0d5697aa9e3a20893d6d1a82d64c82e0f0e2033574b91a7e1bbd0b3e094"
+  },
+  "x1/images/clbnxtoxh6vs6079of8n79glj.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtoxh6vs6079of8n79glj.jpg",
+    "size": 30784,
+    "sha256": "c14b627383e803ae4874b9a2f7c1d11470497f9c26d4a5c41e29a18b6e193563"
+  },
+  "x1/images/clbnxtonoarux07551limfbl9.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtonoarux07551limfbl9.jpg",
+    "size": 122711,
+    "sha256": "936e55cbe8a4bb3e2d3cbe1fd6c85bfd657a3b2538f2f70f69965b9e8bc4d88d"
+  },
+  "x1/images/clbnxtowa6tli079o1bp07mke.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtowa6tli079o1bp07mke.jpg",
+    "size": 27035,
+    "sha256": "a7101a1b5e1c8d45fe455d6a440e586e49da55c826ab906532657afeafe0b24d"
+  },
+  "x1/images/clbnxtog3bmrq074c1mgl9bur.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtog3bmrq074c1mgl9bur.jpg",
+    "size": 27135,
+    "sha256": "77eeb59be73a96f68060bdcb8fef5c3a6b1f644f0832591b687bbea46eaec47b"
+  },
+  "x1/images/clbnxtowg6ty2079o2bwr05lj.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtowg6ty2079o2bwr05lj.jpg",
+    "size": 27709,
+    "sha256": "65c24cff05cd386c7e09c53b3cb3efeeca036269d19016f4fb1a305c26c2ed72"
+  },
+  "x1/images/clbnxtowi6u4e079o786e7w9g.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtowi6u4e079o786e7w9g.jpg",
+    "size": 29017,
+    "sha256": "d09d5c33dbf3c2db7659f6edfb44ed444cbbc968a179e939705972e25f41ab55"
+  },
+  "x1/images/clbnxtoewbl1q074cgimv6a03.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtoewbl1q074cgimv6a03.jpg",
+    "size": 25247,
+    "sha256": "2a18785daa586b804f03066f31e96d76a95156d736e44b36ae090e965698c793"
+  },
+  "x1/images/clbnxtoxl6w1y079o7b05ej6t.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtoxl6w1y079o7b05ej6t.jpg",
+    "size": 40804,
+    "sha256": "acbb02c10200365b102be5ed97743f5a6f26db00f8d25eedef18e799869e9553"
+  },
+  "x1/images/clbnxtonnart507555dae8d6m.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtonnart507555dae8d6m.jpg",
+    "size": 126472,
+    "sha256": "55eb8bb0ffd0bacdf16e6c9d004f3f43ba7e771e7c017f4a01bc2fd956dffb9b"
+  },
+  "x1/images/clbnxtof8blpq074cfgwr5q61.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtof8blpq074cfgwr5q61.jpg",
+    "size": 29648,
+    "sha256": "5899b84a03df30e50351acd5a1798f42a376eb072d2a8da2cb3e43a294fb2b50"
+  },
+  "x1/images/clbnxton3aqzx07554zf0ek9u.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxton3aqzx07554zf0ek9u.jpg",
+    "size": 29835,
+    "sha256": "722b18e457e52814c7066ab5bd7b6edd9a2f93ee64e23d6a97f2c6c8082fd5f4"
+  },
+  "x1/images/clbnxtofebm26074c52aybne4.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtofebm26074c52aybne4.jpg",
+    "size": 28235,
+    "sha256": "30c21bb1f2938616eb407fa1d915f81b9f983600040c3511c644eeb06266073f"
+  },
+  "x1/images/clbnxtonxasdt0755fbn21hlx.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtonxasdt0755fbn21hlx.jpg",
+    "size": 31202,
+    "sha256": "7828ecc009383f4e86869d31b11eaf7e7f0481711ae347e6631d62614c881b1c"
+  },
+  "x1/images/clbnxtoeobkmq074c2g4xb5c8.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtoeobkmq074c2g4xb5c8.jpg",
+    "size": 34872,
+    "sha256": "1769c3c94049ad5e755a96179b18bedd19a93d66e6d5bd9180f878fea7375d37"
+  },
+  "x1/images/clbnxtowq6ud6079obv5c79hd.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtowq6ud6079obv5c79hd.jpg",
+    "size": 39268,
+    "sha256": "dffeed84bb0a30c898e86fcd9c029d2e17bdd17ef804df4120c096f83854d860"
+  },
+  "x1/images/clbnxtonharix075570ua0pv6.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtonharix075570ua0pv6.jpg",
+    "size": 39774,
+    "sha256": "d1bd384afc96b6cc1562395f57e7ce9eeda7981c01617633f2592e7ddfc9e58d"
+  },
+  "x1/images/clbnxtoepbkny074cb6saca05.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtoepbkny074cb6saca05.jpg",
+    "size": 26454,
+    "sha256": "d367adbc2717905153de928a874697dddc45024ec5040985402b2c63475643e4"
+  },
+  "x1/images/clbnxtoxs6wb2079ofximel3i.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtoxs6wb2079ofximel3i.jpg",
+    "size": 32258,
+    "sha256": "8b5b465b0c290bcdc2806bd0c6bcab8156875a1775bd0563f9c1c2ac2fc8d94c"
+  },
+  "x1/images/clbnxtoerbkre074cgavucv5m.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtoerbkre074cgavucv5m.jpg",
+    "size": 28329,
+    "sha256": "797bf43920adf436b7a500bbf23e351e4eb2a205aaf3119ff5810577ebd35a40"
+  },
+  "x1/images/clbnxtof2blcq074cakfv7e85.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtof2blcq074cakfv7e85.jpg",
+    "size": 90023,
+    "sha256": "5eeaa39eb084c9df7590d411adc647223c6523c5ab6b3b5c6529b71b4125288e"
+  },
+  "x1/images/clbnxtofcblxq074c9ibm327t.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtofcblxq074c9ibm327t.jpg",
+    "size": 25640,
+    "sha256": "ec0ffa57c1ad5eb18afb1e9da29508da589a8a774d0fa8a3f512f7157401b2b3"
+  },
+  "x1/images/clbnxtoxl6w16079o71a0d7rk.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtoxl6w16079o71a0d7rk.jpg",
+    "size": 34811,
+    "sha256": "0a4eb780e3dbbf33719754c626e32f3f6c6510f67d9f14143dae94f74a629542"
+  },
+  "x1/images/clbnxtonwasd107557sfvfr5u.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtonwasd107557sfvfr5u.jpg",
+    "size": 22354,
+    "sha256": "0347e48023512801fad06ea2fd47befbaa37dae37bbfffec3d593c3d7e3223f0"
+  },
+  "x1/images/clbnxtofvbmby074c245vebxt.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtofvbmby074c245vebxt.jpg",
+    "size": 25385,
+    "sha256": "5f3d8f326a1975c067951cbc7ece971b0f6e8df177ff6743e4af7c13029ee43e"
+  },
+  "x1/images/clbnxtoxt6wda079o549uhdfe.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtoxt6wda079o549uhdfe.jpg",
+    "size": 43549,
+    "sha256": "8e8d1a3c949128ef569277c80101b2de717214bedcc713cdadd94fc3faef373c"
+  },
+  "x1/images/clbnxtowh6u1e079obcha8spt.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtowh6u1e079obcha8spt.jpg",
+    "size": 23144,
+    "sha256": "4e8870fc0a9b4c2afb35396f4a99e60d406d86f1815ca6b55ce258446b17fda6"
+  },
+  "x1/images/clbnxtowv6uoq079o2ijw22zh.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtowv6uoq079o2ijw22zh.jpg",
+    "size": 28127,
+    "sha256": "f824576276314319faa3b351130ca0ac5c94dd755dfea0b37289ecba3076c23a"
+  },
+  "x1/images/clbnxtonparxd07552if2a9ny.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtonparxd07552if2a9ny.jpg",
+    "size": 26861,
+    "sha256": "3d8b0c42e5901171d2675ddde5d3bcf13b9c222960dec7dc3ac1fb644652f32c"
+  },
+  "x1/images/clbnxtog9bn5u074cfazwbd6h.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtog9bn5u074cfazwbd6h.jpg",
+    "size": 147461,
+    "sha256": "c1a4ca944f87d6a5914e27e42be17a9fc5770ea5730982822bfd2d99ee66b335"
+  },
+  "x1/images/clbnxtoxh6vqq079o7mi8do6y.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtoxh6vqq079o7mi8do6y.jpg",
+    "size": 24911,
+    "sha256": "ac13ebe6b89a5c24cab118358bc9c6452387587035e2987bd2863cc0e6d5e004"
+  },
+  "x1/images/clbnxtoexbl4m074cfybzenb1.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtoexbl4m074cfybzenb1.jpg",
+    "size": 24066,
+    "sha256": "9e30d417bcd334a437266282508c46d065690cc930f89e246e1df0f1b8f0218d"
+  },
+  "x1/images/clbnxtoewbl22074c94n88izc.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/clbnxtoewbl22074c94n88izc.jpg",
+    "size": 30479,
+    "sha256": "bf4c02e9cf44807a5f402e3b5da3213e9ae67870b57a751963e0ad467575ff23"
+  },
+  "x1/images/cl8k2u1qq1f3b08326y0hh1pl.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1qq1f3b08326y0hh1pl.jpg",
+    "size": 36499,
+    "sha256": "9fb8d9426687904fe2eaa22123e61c244cc6c353416096514d55d5806f6958b7"
+  },
+  "x1/images/cl8k2u1rs1gnr0832gpix89zk.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1rs1gnr0832gpix89zk.jpg",
+    "size": 25300,
+    "sha256": "6d2641d1e71c86991df35fd9601d3fb553c079b420658a60482fe5151a7d4add"
+  },
+  "x1/images/cl8k2u1po1dxr0832134h89bv.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1po1dxr0832134h89bv.jpg",
+    "size": 51153,
+    "sha256": "14bcb9c1552f5af27e5bf1a84541ed294b1338298c8702149132e4d44f54d4bf"
+  },
+  "x1/images/cl8k2u1po1dyj08325qvkfpfy.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1po1dyj08325qvkfpfy.jpg",
+    "size": 36658,
+    "sha256": "a97d5bb461bcd3e0439f6c89d5c23efeb25c97decd98e98701c5a9c472721e78"
+  },
+  "x1/images/cl8k2u1r91frz08327avxe7s7.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1r91frz08327avxe7s7.jpg",
+    "size": 34693,
+    "sha256": "bb3c31f35975019e4a5432bbeb7f0cd7d6e8e68545868fe579be48bd8118f742"
+  },
+  "x1/images/cl8k2u1qa1elf08321ksz430e.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1qa1elf08321ksz430e.jpg",
+    "size": 37938,
+    "sha256": "4b15e3bf6f45cf854ea6a045b2d736dfbd968396f9531851edde69a77cf4ca42"
+  },
+  "x1/images/cl8k2u1rq1gjr0832hmbbfkjv.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1rq1gjr0832hmbbfkjv.jpg",
+    "size": 25342,
+    "sha256": "8462f586a74e37887bc4077f3b20af55eb354b1eda1127892bcceeb5b6102d07"
+  },
+  "x1/images/cl8k2u1ro1ghb0832fsslggd7.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1ro1ghb0832fsslggd7.jpg",
+    "size": 27675,
+    "sha256": "7e1a3b3d50ddc347f371a69ca95e504cbf5d0ddd8142b9fe55f010b3278a2ae5"
+  },
+  "x1/images/cl8k2u1q51eiz08322qkyaaye.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1q51eiz08322qkyaaye.jpg",
+    "size": 34186,
+    "sha256": "59dabcef3543320fda934e42ef8b2c0b2e9b8bea5395bd83c0a1262243cb5dc7"
+  },
+  "x1/images/cl8k2u1r91frn08328e95fqce.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1r91frn08328e95fqce.jpg",
+    "size": 25275,
+    "sha256": "bf45ac17c291c4e92d105afff898c45f2f66aa2b95ad615c0a89d465730fd742"
+  },
+  "x1/images/cl8k2u1rm1gdz08320ch8eymz.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1rm1gdz08320ch8eymz.jpg",
+    "size": 36051,
+    "sha256": "5b56ad06feb403e250eb24dd25f3ca6b57235f12716ab5d1f6a1f68866a31ae4"
+  },
+  "x1/images/cl8k2u1r51flr0832b49lf19x.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1r51flr0832b49lf19x.jpg",
+    "size": 36263,
+    "sha256": "1685fdc8a6b1de3fac503443e729c5e86b5a6ec8c3abcdf6c7bc4004a55a6e14"
+  },
+  "x1/images/cl8k2u1q11ecz0832aiabe6s4.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1q11ecz0832aiabe6s4.jpg",
+    "size": 31366,
+    "sha256": "003aacf434cee9f4060fa697498b31abfb5681da2b72d8c07673f39a89f49115"
+  },
+  "x1/images/cl8k2u1ps1e0v08324ytcbxrm.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1ps1e0v08324ytcbxrm.jpg",
+    "size": 32932,
+    "sha256": "db169ea4539c8befead4654df629e5a161c3ecfafb00128af9ace7d44e1e391a"
+  },
+  "x1/images/cl8k2u1pt1e2f0832e4gz80vq.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1pt1e2f0832e4gz80vq.jpg",
+    "size": 27550,
+    "sha256": "67154b402bcfd275432d3e806fb85eb26569f3d200775e3d197fefdc65ed9f00"
+  },
+  "x1/images/cl8k2u1px1e7z08326ebdarzx.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1px1e7z08326ebdarzx.jpg",
+    "size": 34740,
+    "sha256": "4fb668b8f24b41763d44cb58acdc27cbef15d3393d75c98da705d69fe37fc8eb"
+  },
+  "x1/images/cl8k2u1pt1e1n0832b17wgk0n.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1pt1e1n0832b17wgk0n.jpg",
+    "size": 29802,
+    "sha256": "80105e77b0044ae3e54537e7cf29d096e2ea492007a43b7a84ba8081099daa7a"
+  },
+  "x1/images/cl8k2u1rp1gij0832c2kw4nw3.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1rp1gij0832c2kw4nw3.jpg",
+    "size": 35912,
+    "sha256": "2828ea050b8b715c161570bb3a1776109c6cc702ea0a10ff60d5a2f2a5449a85"
+  },
+  "x1/images/cl8k2u1py1e9j0832eo7z5beh.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1py1e9j0832eo7z5beh.jpg",
+    "size": 30986,
+    "sha256": "9c9264b45a01f76d83bb8bebb786532104b5607871f385abef06e27bd9352d8b"
+  },
+  "x1/images/cl8k2u1pv1e5308321o5varwu.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1pv1e5308321o5varwu.jpg",
+    "size": 28519,
+    "sha256": "24171d860ac3ea7e80fe1e37cc24a4271fdb42a6e5e188f3bbf0dc050e374649"
+  },
+  "x1/images/cl8k2u1s81gxv08323pf64w5e.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1s81gxv08323pf64w5e.jpg",
+    "size": 22836,
+    "sha256": "fd647717082595fd2c96c6862e467d18a00c4b3714ad740bcc0bbff1532a4984"
+  },
+  "x1/images/cl8k2u1s31grb08322hx09n53.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1s31grb08322hx09n53.jpg",
+    "size": 48095,
+    "sha256": "cfe23207c4589a886fc077cb73654e9ed804d2fc0feb53d96e71f04989ec85fe"
+  },
+  "x1/images/cl8k2u1qy1ffn08328rh441qx.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1qy1ffn08328rh441qx.jpg",
+    "size": 47016,
+    "sha256": "03ff8906f3a0bd00fd1141e2aff05048d4a6d321bcdeefd0ecf456bd7a8e1dfe"
+  },
+  "x1/images/cl8k2u1s51guv0832gfz4grtu.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1s51guv0832gfz4grtu.jpg",
+    "size": 34671,
+    "sha256": "9b756e9b1a47fc767c175a0581514afe2c0ab139141b4bbc80675ec0bf7c7353"
+  },
+  "x1/images/cl8k2u1qh1ewr08324259funk.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1qh1ewr08324259funk.jpg",
+    "size": 37857,
+    "sha256": "89c1634ed8265a6c274819e40275b28f3e1862750b140acc2752213e6e7b395a"
+  },
+  "x1/images/cl8k2u1qr1f5b083206pj0825.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1qr1f5b083206pj0825.jpg",
+    "size": 38717,
+    "sha256": "d44c17dbe1cf248605828773ab8e293ee408c06e3b10bae0766b405c5428ab53"
+  },
+  "x1/images/cl8k2u1s41gtz0832a0w6gcya.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1s41gtz0832a0w6gcya.jpg",
+    "size": 46507,
+    "sha256": "0d2ec103cba7879ba0dc33e66ea57c2e94d384d1a135a3317c0477ccc20f6e44"
+  },
+  "x1/images/cl8k2u1rc1fx30832amc695py.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1rc1fx30832amc695py.jpg",
+    "size": 39259,
+    "sha256": "2c91e068a5e75462f782a542d835e0ea94854fab207590d374702e6a34afae88"
+  },
+  "x1/images/cl8k2u1px1e8708320vdq1kuv.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1px1e8708320vdq1kuv.jpg",
+    "size": 32083,
+    "sha256": "55d2f10a84205b2bc7fae8c38a3fec5ac9fa93551b600b2ca35de3e111e420e6"
+  },
+  "x1/images/cl8k2u1q31efn08327zz3hzqc.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1q31efn08327zz3hzqc.jpg",
+    "size": 36493,
+    "sha256": "ea7fee7387c685acf2b98bf6612055701aec58fe5713b5195b1c146e4005ba12"
+  },
+  "x1/images/cl8k2u1s61gvr08328ze46qo6.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1s61gvr08328ze46qo6.jpg",
+    "size": 29793,
+    "sha256": "e8e1fee9fd5190ad01bd95328e5182a3b377bfbf799df03dc00337949262fe9b"
+  },
+  "x1/images/cl8k2u1s61gwb0832cv7r4a6x.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1s61gwb0832cv7r4a6x.jpg",
+    "size": 20523,
+    "sha256": "2ca215c1a10e675ff6719c03a8b6ce71a40297628434a18762ee75236fa6f8ea"
+  },
+  "x1/images/cl8k2u1rf1g1r0832bhjidg94.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1rf1g1r0832bhjidg94.jpg",
+    "size": 43417,
+    "sha256": "0bda3eaa9b9771c2e36dbe3efa66093be21940b851842bbcd8d29ddad98f77d8"
+  },
+  "x1/images/cl8k2u1rj1g8r08323o2hfv43.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1rj1g8r08323o2hfv43.jpg",
+    "size": 35759,
+    "sha256": "d345d596e6d93f707b0bd89a566b2faf862bb1bf4ce9f58a5e5af0dfc296cf80"
+  },
+  "x1/images/cl8k2u1qd1eq7083273ek8l01.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1qd1eq7083273ek8l01.jpg",
+    "size": 108299,
+    "sha256": "8bdedd49331f04677303e37df3ca6d4d9d5bfc51f96f3323123c79dd1c357261"
+  },
+  "x1/images/cl8k2u1rb1fvr083227vggwmk.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1rb1fvr083227vggwmk.jpg",
+    "size": 30215,
+    "sha256": "eff605fab01139e3e5e15e02493bcea523f6068d0cb014c3076382b7583450de"
+  },
+  "x1/images/cl8k2u1qw1fcr0832b2q41nt8.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1qw1fcr0832b2q41nt8.jpg",
+    "size": 39668,
+    "sha256": "9f26ff316d085b09125eab6ffffcc39d3b641d079d7e94dcf2f2a82a3458fd0f"
+  },
+  "x1/images/cl8k2u1q41ei308324h7dbir8.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1q41ei308324h7dbir8.jpg",
+    "size": 36964,
+    "sha256": "c98e188ff5939c43f57364f75129978dcc0e6af43f99c414b9295db924ec1879"
+  },
+  "x1/images/cl8k2u1pv1e4v0832ap412ikk.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1pv1e4v0832ap412ikk.jpg",
+    "size": 31715,
+    "sha256": "f303b5a00ac951dd0a213a38082044937c9fc4b0d451f79e1e1c3096f5c4ecef"
+  },
+  "x1/images/cl8k2u1qe1erv08322xfkdfxq.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cl8k2u1qe1erv08322xfkdfxq.jpg",
+    "size": 44441,
+    "sha256": "71f7165d5a4b5d4bfec2b7c3e8b49067061cbbdbe48aa8de10ce817aef8f8cdb"
+  },
+  "x1/images/cla820gl8s41f071u1zb7hwyy.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gl8s41f071u1zb7hwyy.jpg",
+    "size": 54920,
+    "sha256": "8e1be3742b7407ee05902cec697f828be1cfe38c9131b0a7ec03a7ba595c4acf"
+  },
+  "x1/images/cla820gmts69f071u545hfdja.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gmts69f071u545hfdja.jpg",
+    "size": 50644,
+    "sha256": "01808581228c36d5fb064480a3b27a958a4efe6be39783bef477a38e2e7d6dbf"
+  },
+  "x1/images/cla820gn3s6if071u2efz098u.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gn3s6if071u2efz098u.jpg",
+    "size": 51375,
+    "sha256": "7648fc87f406b8699fe566afdd41e9f0f0e88b0202a50965a5d892e8884d55b3"
+  },
+  "x1/images/cla820glhs4gj071ubt4b5sfv.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820glhs4gj071ubt4b5sfv.jpg",
+    "size": 41767,
+    "sha256": "3815b43e40c35b2a666a1725620cf23f4be3a1c4025adb2d9c1bb50d881e3b0b"
+  },
+  "x1/images/cla820gmhs5r3071u9kex46xk.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gmhs5r3071u9kex46xk.jpg",
+    "size": 43030,
+    "sha256": "046ac5a4aba1f4c6207ee8a07c7efaa6cf875bfa754873814906e198162a2161"
+  },
+  "x1/images/cla820gmrs663071uduamb53p.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gmrs663071uduamb53p.jpg",
+    "size": 33087,
+    "sha256": "6f160da9a67da56034c1e352b20dee8aa8c06ef26cdb7ed8c18647aa651c93e5"
+  },
+  "x1/images/cla820gmss67n071u8izzakyk.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gmss67n071u8izzakyk.jpg",
+    "size": 50233,
+    "sha256": "b484d8c00c171513f65d5c4afc57c8f22271d6902974d2d01b5fb287974a738f"
+  },
+  "x1/images/cla820glos4qb071u0m84hdq3.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820glos4qb071u0m84hdq3.jpg",
+    "size": 42947,
+    "sha256": "8af3fa68078dfdf70ac4f59d01df319fcfac8946b2257d64509c653d67f1b566"
+  },
+  "x1/images/cla820gm0s56b071ucja7f2bl.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gm0s56b071ucja7f2bl.jpg",
+    "size": 40992,
+    "sha256": "adc2863f3bfdacc65e4c8e580756cb419e0e49818de453eb17211e3d82687d8c"
+  },
+  "x1/images/cla820gmjs5uv071uahbr8usm.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gmjs5uv071uahbr8usm.jpg",
+    "size": 34146,
+    "sha256": "49efbe58643ff0a33447042bf18de1bf11eff90321f1d5b661119af15754da09"
+  },
+  "x1/images/cla820gmns617071u4e4radys.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gmns617071u4e4radys.jpg",
+    "size": 41628,
+    "sha256": "d2ecc9e8bb5b6f4b245d6b74a2c6ccc50c13b221bf161e47c1e4b289267abef9"
+  },
+  "x1/images/cla820glxs527071u2rngfl7r.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820glxs527071u2rngfl7r.jpg",
+    "size": 43569,
+    "sha256": "ea8a23728f17d52844a9b94e92333c9c339b923911f3d06fe691d980dd3156ca"
+  },
+  "x1/images/cla820gmts69n071ua58s7x39.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gmts69n071ua58s7x39.jpg",
+    "size": 31191,
+    "sha256": "fcf4ec248872a9044b90ca61eada38e249bd0df8fac099c50b0e1c791b85eec2"
+  },
+  "x1/images/cla820glds4a3071uh8e7cjrw.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820glds4a3071uh8e7cjrw.jpg",
+    "size": 51939,
+    "sha256": "4f854b2092f04e22b0c8785df5d9e0ff31c9f187f0d4d6dce32b6c35e4dede1c"
+  },
+  "x1/images/cla820glis4j3071u0zef4fft.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820glis4j3071u0zef4fft.jpg",
+    "size": 53453,
+    "sha256": "a5c94c337a046932fa52ac47e973711f28535c4576358c101dc669db22a8a626"
+  },
+  "x1/images/cla820gl3s3sz071u3u7aelb1.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gl3s3sz071u3u7aelb1.jpg",
+    "size": 44840,
+    "sha256": "4b5b8f5f54473a1ff704408b9e14ee29ad09462dae1abf7334f9b473e9327556"
+  },
+  "x1/images/cla820gm2s57j071uewq2hozf.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gm2s57j071uewq2hozf.jpg",
+    "size": 42753,
+    "sha256": "a255790e8965e79d42c9349e18997dff42ebb43d32ffe61dc4fbb449d6309992"
+  },
+  "x1/images/cla820gmgs5pb071uev6pcbwt.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gmgs5pb071uev6pcbwt.jpg",
+    "size": 50617,
+    "sha256": "22037d0bd2ac2bd533e5159a1404b743f957b4a9fdaf78d609189edaec2817b3"
+  },
+  "x1/images/cla820gmes5nj071u0v1l3e23.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gmes5nj071u0v1l3e23.jpg",
+    "size": 48544,
+    "sha256": "ed712b17fa2184faca61be69ed449aa85246b57dceab0803d480ac3725fa5745"
+  },
+  "x1/images/cla820gmjs5ub071uhshz8wlc.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gmjs5ub071uhshz8wlc.jpg",
+    "size": 43840,
+    "sha256": "09c907f215990dda89a7afc5e9afb91da972f1a9fdbdbee7d869563d575e5e47"
+  },
+  "x1/images/cla820gl5s3vn071u08159pwe.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gl5s3vn071u08159pwe.jpg",
+    "size": 51862,
+    "sha256": "b2eadc1741a29df488529471e98f6ec7a2a9964956f492b94df463c160aa403a"
+  },
+  "x1/images/cla820gn3s6ir071u1ltt30bv.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gn3s6ir071u1ltt30bv.jpg",
+    "size": 40848,
+    "sha256": "5977e761999a9dfb478f74e81dce2fd5d4be52d397e4b2c6d3b583ede6b48b79"
+  },
+  "x1/images/cla820glks4m3071ubdpv709c.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820glks4m3071ubdpv709c.jpg",
+    "size": 49496,
+    "sha256": "013a5199266250b244d465018bbf9939fe0e878745e00a4a66b6f277ccb2759f"
+  },
+  "x1/images/cla820glbs467071ufumlfdwb.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820glbs467071ufumlfdwb.jpg",
+    "size": 37833,
+    "sha256": "d5934dff9a651d8f4e16149f536bce5f3a4d0b15dd6945fe3a172da4b59f1cf9"
+  },
+  "x1/images/cla820gl7s3zv071u2ak0ee69.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gl7s3zv071u2ak0ee69.jpg",
+    "size": 44214,
+    "sha256": "1e990cdd773049e01fb32c79cdd2f82487714444ea435e64d2de915044a6c8f5"
+  },
+  "x1/images/cla820gn9s6pv071u36npapxb.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gn9s6pv071u36npapxb.jpg",
+    "size": 43828,
+    "sha256": "5afd70b4c6b581f24503c44922b83319834fd5d7dab84e6433bb9331c56bf617"
+  },
+  "x1/images/cla820gmbs5iz071u8fnyfshw.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gmbs5iz071u8fnyfshw.jpg",
+    "size": 40466,
+    "sha256": "36e98d1eb53224b70c20c50b3fa0194afe341fe7aa221909d2ad81c4c9812dbf"
+  },
+  "x1/images/cla820glos4rb071uhwed5mbb.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820glos4rb071uhwed5mbb.jpg",
+    "size": 52016,
+    "sha256": "086cb2d7cfd3fbd4bc80d416083606cf7bfedba26830dff06d793ea90c33d1b9"
+  },
+  "x1/images/cla820glls4mn071u0jbea274.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820glls4mn071u0jbea274.jpg",
+    "size": 55544,
+    "sha256": "60b2891c055593e56e4c27bcc674829e2d49548046a84fc832d3f2b393939a93"
+  },
+  "x1/images/cla820gmfs5o3071u2nyigw5j.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gmfs5o3071u2nyigw5j.jpg",
+    "size": 54104,
+    "sha256": "b910d197c8e12185fa1cb30787c0d586dcf0be1682b8d86b277ef39382e6087d"
+  },
+  "x1/images/cla820gm0s55b071ugcr951eh.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gm0s55b071ugcr951eh.jpg",
+    "size": 46710,
+    "sha256": "1d7e730e19e9f5c7db091064ba4f1f4761211c7a26fc8f3c0616b8d5063e58a7"
+  },
+  "x1/images/cla820glgs4ez071u8svee8wo.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820glgs4ez071u8svee8wo.jpg",
+    "size": 35378,
+    "sha256": "08629ff5470d3f73d0cc1f5121d2e2654461ed317a2608ae3d4df57a73879b53"
+  },
+  "x1/images/cla820gm9s5gf071udqs442df.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gm9s5gf071udqs442df.jpg",
+    "size": 46292,
+    "sha256": "7ca4556f9ee04b55a66dd29134bda4bbac327992debbe63a846d1e93b8a9a715"
+  },
+  "x1/images/cla820gm1s573071uboxn339w.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gm1s573071uboxn339w.jpg",
+    "size": 31556,
+    "sha256": "b8b0c366cbbe8b03dfc00c5ecf2800e543282ea2e28caea512789322b82d4036"
+  },
+  "x1/images/cla820gn4s6k3071u09h0775w.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gn4s6k3071u09h0775w.jpg",
+    "size": 37893,
+    "sha256": "2a5b2e6b9f3e6a84ced4ffe400139cf0a1f354da9e597a5fafb55c53f87a3e07"
+  },
+  "x1/images/cla820gl3s3tf071uekna420b.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gl3s3tf071uekna420b.jpg",
+    "size": 41733,
+    "sha256": "8edf35463f613199a91f6aa6bfb8be2d258ab976ea160d97dffae743aef77ba7"
+  },
+  "x1/images/cla820gm5s5az071ue4o4fgse.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gm5s5az071ue4o4fgse.jpg",
+    "size": 51018,
+    "sha256": "aa0d16397e257473bb9cb879afe6fa15e88b76f465f8b31a26efe2e90316e12c"
+  },
+  "x1/images/cla820gm6s5cj071ucvqjgfy5.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gm6s5cj071ucvqjgfy5.jpg",
+    "size": 43594,
+    "sha256": "7ae602b00c40de0cc8e2c7e6894ce7bce9a5882c5c1b1c3d189d961b6ee83679"
+  },
+  "x1/images/cla820glzs54z071u31x20k37.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820glzs54z071u31x20k37.jpg",
+    "size": 57086,
+    "sha256": "ffbbc3b9aa1b71995134dd3ac120f5abba7c38c307d4d60391c091b7c51f9779"
+  },
+  "x1/images/cla820gm1s56f071u6z4x5v2k.jpg": {
+    "url": "https://huggingface.co/datasets/SimulaMet/Kvasir-VQA-x1/resolve/61e41148c3214bc5140ad0ab4c28520a512e2a73/images/cla820gm1s56f071u6z4x5v2k.jpg",
+    "size": 39313,
+    "sha256": "634c417fbd8b3ba3365d34eb82d6539e07d9f3cdf75265eb2d6fae792ee4c86c"
+  },
+  "hyper/labeled.zip": {
+    "url": "https://datasets.simula.no/downloads/hyper-kvasir/hyper-kvasir-labeled-images.zip",
+    "size": 3928814344,
+    "sha256": "c603449b1bc0be86948b11d9aea8b2002058a11e6f5499e2a384b9ae9c8dbd3f"
+  }
+}

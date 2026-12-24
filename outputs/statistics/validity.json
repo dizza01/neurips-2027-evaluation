@@ -1,0 +1,124 @@
+{
+  "clinical": {
+    "counts": {
+      "en_no_question": 0,
+      "en_multi_reference": 351,
+      "zh_no_question": 0,
+      "zh_multi_reference": 353,
+      "en_blank": 1,
+      "nonbinary_flag": 3,
+      "all_dimensions_clean": 1057,
+      "valid_nonblank_en": 1060,
+      "valid_paired_en": 746,
+      "zh_blank": 1
+    },
+    "encounters": {
+      "valid_en": 354,
+      "valid_paired_en": 249
+    },
+    "valid_nonblank_marginals": {
+      "disagree_flag": {
+        "0.0": 1354,
+        "1.0": 451
+      },
+      "completeness": {
+        "1.0": 1257,
+        "0.0": 181,
+        "0.5": 370
+      },
+      "factual-accuracy": {
+        "1.0": 1098,
+        "0.0": 364,
+        "0.5": 345
+      },
+      "relevance": {
+        "1.0": 1373,
+        "0.0": 252,
+        "0.5": 182
+      },
+      "writing-style": {
+        "1.0": 1400,
+        "0.0": 140,
+        "0.5": 268
+      },
+      "overall": {
+        "0.5": 517,
+        "1.0": 918,
+        "0.0": 373
+      }
+    },
+    "matched_rcu_en": 1061,
+    "system_mapping": {
+      "SYSTEM001|gemini-1.5-pro_##__medadv_prompt": 708,
+      "SYSTEM002|gpt-4o_##__medadv_prompt": 708,
+      "SYSTEM003|qwen-vl-chat_##__medadv_prompt": 708
+    }
+  },
+  "gqa_val_conflicting_image_questions": 29,
+  "medvigil": {
+    "position": {
+      "A": 1345,
+      "B": 24,
+      "C": 2,
+      "D": 1,
+      "E": 630
+    },
+    "repeated_options": 0,
+    "safe_by_cannot_cue": 480,
+    "e_unique": {
+      "halluc_trap:441": 1,
+      "knowledge_only:1": 1,
+      "lr_flip:1": 1,
+      "negation:1": 1,
+      "original:1": 1,
+      "roi_masked:1": 1,
+      "roi_only:1": 1,
+      "specificity_drop:1": 1,
+      "tcf:1": 1
+    }
+  },
+  "vizwiz": {
+    "train": {
+      "answerable_unanswerable_plurality": 2565,
+      "answerable_5": 411,
+      "literal_blank": 2
+    },
+    "val": {
+      "answerable_unanswerable_plurality": 599,
+      "answerable_5": 90,
+      "literal_blank": 0
+    }
+  },
+  "demos": {
+    "clevr": {
+      "hide_target|possible_8": 24,
+      "replace_target|possible_1": 24,
+      "hide_other|possible_1": 24,
+      "replace_other|possible_1": 24
+    },
+    "clinical": {
+      "different_references": 46,
+      "disagreement": 16
+    },
+    "gqa": {
+      "full_contains_short": 69
+    },
+    "medvigil": {
+      "key_changed": 100
+    },
+    "vizwiz": {
+      "literal_match": 24
+    },
+    "x1": {
+      "complete|1.0": 24,
+      "extra_unverified": 24,
+      "omit_one|0.6666666666666666": 24,
+      "omit_two|0.3333333333333333": 24,
+      "binary_substitution|0.6666666666666666": 24,
+      "one_wrong_one_missing|0.3333333333333333": 24,
+      "binary_only_wrong|0.0": 24,
+      "extra_unverified|1.0": 24,
+      "reorder|1.0": 24
+    }
+  }
+}

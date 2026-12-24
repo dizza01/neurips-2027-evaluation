@@ -1,0 +1,55 @@
+{
+  "seg": {
+    "edges": 1001,
+    "source_ids": 1001,
+    "target_ids": 1000,
+    "source_many": 0,
+    "target_many": 1,
+    "bijective_edges": 999
+  },
+  "instrument": {
+    "edges": 607,
+    "source_ids": 591,
+    "target_ids": 590,
+    "source_many": 16,
+    "target_many": 17,
+    "bijective_edges": 573
+  },
+  "hyper": {
+    "edges": 3317,
+    "source_ids": 3317,
+    "target_ids": 3316,
+    "source_many": 0,
+    "target_many": 1,
+    "bijective_edges": 3315,
+    "labels": 10662,
+    "labelled_ids": 10662,
+    "join_to_catalogue": 10662,
+    "edges_labelled": 3317
+  },
+  "medvigil_slake": {
+    "edges": 60,
+    "source_ids": 60,
+    "target_ids": 26,
+    "source_many": 0,
+    "target_many": 14,
+    "bijective_edges": 12
+  },
+  "shared_exact_pixel_hashes": {
+    "instrument-seg": 1,
+    "hyper-seg": 1000,
+    "hyper-instrument": 1
+  },
+  "exact_pixel_counts": {
+    "seg": 1000,
+    "instrument": 582,
+    "hyper": 3316
+  },
+  "instrument_split": {
+    "ids": {
+      "train": 472,
+      "test": 118
+    },
+    "pixel_overlap": 3
+  }
+}

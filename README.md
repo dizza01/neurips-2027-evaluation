@@ -1,3 +1,62 @@
+# Phase 0 · exploratory dataset audit
+
+Start with the [executive summary](reports/phase_0/executive_summary.md), [direction comparison](reports/phase_0/research_direction_comparison.md) and [research decisions](research/open_questions.md). This local CPU study profiles public release files and tests bounded transformations. No inference, training, hosted scoring or benchmark build is involved.
+
+## Navigation
+
+- [Dataset inventory](reports/phase_0/dataset_inventory.md) and [machine-readable registry](research/dataset_registry.json) give versions, sources, rights and acquisition scope. [File receipts](outputs/statistics/receipts.csv) contain SHA-256 values. The repository licence does not grant rights to upstream data.
+- [Dataset comparison](reports/phase_0/dataset_comparison.md) links the six core audits. [Field dictionary](outputs/statistics/dictionary.csv) summarises observed schema, provenance, limitations and distributions. [Coverage](outputs/statistics/coverage.csv) and [exact links](outputs/statistics/exact_links.json) support the [enrichment report](reports/phase_0/cross_dataset_enrichment.md).
+- [Transformations](reports/phase_0/transformation_feasibility.md), [ground truth](reports/phase_0/ground_truth_assessment.md) and [safety-informed design](reports/phase_0/safety_informed_design.md) explain what can be labelled independently.
+- [Opportunities](reports/phase_0/experimental_opportunities.md) and [candidate resources](reports/phase_0/candidate_dataset_designs.md) remain alternatives. [Progress](research/progress_log.md) and [decisions](research/decision_log.md) document the audit.
+
+## Verified snapshot
+
+The 24 December 2026 audit covers 25 resources, including 17 with local data. It produced 285 field profiles, 149 stratified sample records and 656 demonstration variants. The raw directory contains 7.21 GB of the 8.65 GB used by data and work tables. The workspace is about 8.82 GB including the environment. See the [progress log](research/progress_log.md) for exact bytes, limitations and verification results.
+
+## Reproduce locally
+
+Work from this directory. The original run used Apple silicon, 16 GiB RAM and CPython 3.9.6 in a project environment with installed user packages. Use a fresh supported Python with OpenSSL, for example Python 3.11, to avoid the system Python LibreSSL warning. The dependency versions are pinned in [pyproject.toml](pyproject.toml). For an existing environment with the packages installed, skip setup.
+
+```sh
+python3.11 -m venv .venv
+.venv/bin/python -m pip install .
+```
+
+**Offline rerun with the existing raw files**
+
+```sh
+.venv/bin/python -m scripts.reproduce --refresh
+.venv/bin/python -m unittest discover -s tests -v
+```
+
+The refresh recomputes image signatures. Omitting it reuses the index caches in `data/interim`. The runner is serial, validates source sizes and hashes, pins the CLEVR engine before importing it, writes inventory and diagnostics and runs tests. The narrative reports are researcher-facing interpretations of this snapshot. Read them alongside the regenerated tables if changing revisions. The original paper text extraction was a reading aid and is not a dependency.
+
+**Fresh acquisition** requires permitted internet access, acceptance of applicable source terms and adequate disk space. Reserve about 15 GB free including working headroom. Review [the file allowlist](configs/files.json), [archive sizes](configs/archives.json) and [selected members](configs/members.json). The [supplementary hashes](configs/auxiliary_hashes.json) pin the selected members and generated indexes. A metadata change can cause a mismatch even if images are unchanged. Review any mismatch before updating the snapshot. No login, model weights or credentials are required for these selections.
+
+```sh
+.venv/bin/python -m scripts.reproduce --acquire --refresh
+```
+
+For isolated retries, run `python -m scripts.acquisition.fetch x1` or `python -m scripts.acquisition.ranges gqa` in the environment. `python -m scripts.acquisition.trees` gets the two pinned image metadata lists. The registry step requires the complete selected files. The ZIP reader rejects servers that ignore byte ranges. It never falls back to full remote image archives. Compare the envelope of a new run with the saved receipt before interpreting a changed source. Compression sizes are payload estimates, independent of retry traffic. The 15 GB raw-data guard and 5 GB free-space reserve are local conservative settings. Check free space separately if changing selections. No raw source should be edited to make a check pass.
+
+## Local-only material
+
+| Path | Contents |
+|---|---|
+| `data/raw/` | Original files, selected ZIP members, complete archives where practical and generated remote file indexes |
+| `data/interim/` | Decoded metadata, parent image bytes, match candidates, confidence proxies, IDs and work tables |
+| `outputs/private/` | Local dictionaries with examples, including nested fields |
+| `outputs/sample_records/` | Stratified Markdown and JSON reports, text previews, visual review sheets and match IDs |
+| `outputs/proof_of_concept/` | Six sets of labelled demonstrations with original records, edited views and checks |
+
+These paths are excluded from Git. Preserve them locally under appropriate access controls. Several sources include medical images, private visual context or verbatim posts. Do not upload sample packs or reuse the repository's code licence as a data licence. The exported diagnostic tables contain aggregate results or file metadata. Unit tests using the downloaded records skip when those local fixtures are absent.
+
+---
+
+## Pre-existing Viking notes
+
+The following historical setup guide is preserved for context. It references files outside this checkout. Phase 0 does not use the cluster or require those steps.
+
 # Viking setup
 
 The bootstrap uses Slurm account `cs-medvlm-2026` and the verified portable

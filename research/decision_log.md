@@ -1,0 +1,19 @@
+# Decisions · 24 December 2026
+
+- Preserve the existing guide, use CPU only, keep upstream bytes and record-level outputs local. Treat 10 GB as the preferred target, leave disk headroom. No credentials, challenge registration, model use, cloud or uploads.
+- Start with manifests, HEAD or byte ranges and inspect compressed directories before selecting large members. Keep raw archives intact or save exact requested members. Count releases, observed slices and demonstrations separately.
+- Use source-image or case clusters. No patient independence assumption. Split MEDIQA-EVAL from related MORQA unless keys and answer identity support linkage.
+- Prefer the CLEVR no-images release (89,363,837 bytes) to the 19,021,600,724-byte archive. For GQA prioritise the two balanced files, with split-specific coverage of relations. Avoid downloading 21.8 GB of GQA images.
+- Use OSF public post-challenge releases only. Pin source revisions. Compare response texts exactly and retain rater, language and dataset in keys. Distinguish source judge scores in files from new inference.
+- Acquire adjacent RCU annotations, VizWiz AnswerTherapy and upstream encounter files to test three specific linkage opportunities. No personal profile tables or unrelated records required.
+- MedVIGIL has repeated image files. Use source digests as clusters for interventions. Preserve unfilled fields. Score official keys and policies only within their stated task.
+- MEDIQA-EVAL contains two values of 5.0. Preserve these, exclude invalid pairs and report differences against MORQA v2 separately. Exclude the input-only duplicate from denominators.
+- GI image names did not intersect the segmentation or HyperKvasir names. This justifies acquiring the 3.93 GB labelled subset of HyperKvasir for hash comparison. The 1.55 GB parent VQA shards are decoded in batches. Sample 40 x1 images per parent class and compare all file digests in the pinned tree.
+- The JPEG setting was explored on five files. Its full digest reproduction certifies byte compatibility with this encoder, without identifying the historical production pipeline. Perceptual matches stay separate and do not authorise label transfer.
+- Use the closed CLEVR colour domain with selectors independent of colour. Do not claim pixel-level sufficiency. Treat altered clinical input and altered reference ratings as missing.
+- The balanced GQA validation subset has zero resolvable non-self equivalent edges. Reject paraphrase inference on this subset. Use the entailment subgraph only after relation-specific review.
+- The 0.5 values on three nominally binary disagreement flags are tracked independently of the two scale-violating 5.0 entries. Use five ordinal dimensions for primary feasibility counts and show the stricter six-field alternative.
+- The planned enrichment expanded to 25 entries after locating RCU, the two upstream clinical sources, the separate VinDr VQA card and AnswerTherapy. The public release is sufficient for the current linkage study. No registration or credential requests were made.
+- Test the sensitivity of existing numeric score vectors without re-running the systems. The observed mean-versus-maximum ranking differences support investigating measurement stability as its own contribution. Their direction does not establish which scoring convention is valid.
+- Retain the clinical score stability study and CLEVR observation study as separate leading options. Use unchanged responses and existing ratings for the first. Restrict the second to the declared formal information set until visual equivalence can be established. The 16-criterion comparison is advisory.
+- Record all data used for exploration, including public test labels, as exposed. Future confirmatory claims require an appropriate evaluation design. Withhold per-record material from version control, including images embedded in local sample reports.

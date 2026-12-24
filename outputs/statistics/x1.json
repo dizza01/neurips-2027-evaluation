@@ -1,0 +1,108 @@
+{
+  "splits": {
+    "test": {
+      "rows": 15955,
+      "arity_1": 5496,
+      "arity_mismatch": 0,
+      "class_length_mismatch": 0,
+      "image_url_mismatch": 0,
+      "repeated_prompt_within_row": 26,
+      "blank_component": 0,
+      "yes_no_components": 5694,
+      "multi_value_components": 4661,
+      "atomic_occurrences": 31622,
+      "arity_3": 5208,
+      "arity_2": 5251,
+      "images": 4058,
+      "unique_questions": 7089,
+      "unique_image_prompts": 15952,
+      "exact_duplicate_excess": 0,
+      "unique_components": 24279,
+      "unordered_bundles": 15953,
+      "per_image": {
+        "n": 4058,
+        "min": 1,
+        "median": 4.0,
+        "max": 12,
+        "mean": 3.932
+      }
+    },
+    "train": {
+      "rows": 143594,
+      "arity_3": 47136,
+      "arity_mismatch": 0,
+      "class_length_mismatch": 0,
+      "image_url_mismatch": 0,
+      "repeated_prompt_within_row": 224,
+      "blank_component": 0,
+      "yes_no_components": 50876,
+      "multi_value_components": 42248,
+      "atomic_occurrences": 284964,
+      "arity_2": 47098,
+      "arity_1": 49360,
+      "images": 6212,
+      "unique_questions": 35786,
+      "unique_image_prompts": 143316,
+      "exact_duplicate_excess": 5,
+      "unique_components": 54453,
+      "unordered_bundles": 143436,
+      "per_image": {
+        "n": 6212,
+        "min": 1,
+        "median": 26.0,
+        "max": 50,
+        "mean": 23.116
+      }
+    }
+  },
+  "overlap": {
+    "images": 3821,
+    "prompts": 4470,
+    "image_prompt": 61,
+    "atoms": 24010,
+    "rows": 4,
+    "bundles": 30,
+    "file_sha256": 3822
+  },
+  "images": 6449,
+  "per_image": {
+    "n": 6449,
+    "min": 1,
+    "median": 24,
+    "max": 51,
+    "mean": 24.74
+  },
+  "image_files": 6500,
+  "file_hashes": 6375,
+  "orphan_images": 51,
+  "missing_files": 0,
+  "atomic_prompts": 18,
+  "atomic_image_prompts": 54484,
+  "conflicting": 238,
+  "distinct_classes": {
+    "polyp_type": 20008,
+    "polyp_removal_status": 23599,
+    "text_presence": 23600,
+    "box_artifact_presence": 23476,
+    "landmark_presence": 12031,
+    "abnormality_color": 18607,
+    "polyp_count": 18809,
+    "instrument_location": 18915,
+    "procedure_type": 23667,
+    "instrument_presence": 18877,
+    "abnormality_presence": 18535,
+    "finding_presence": 2500,
+    "finding_count": 20571,
+    "instrument_count": 21272,
+    "abnormality_location": 18809,
+    "landmark_location": 13134,
+    "polyp_size": 19642,
+    "landmark_color": 534
+  },
+  "unique_filled_unconflicted_prompts_by_arity_images": {
+    "1": 6449,
+    "3": 3941,
+    "triple_with_binary": 3934,
+    "2": 3946
+  }
+}

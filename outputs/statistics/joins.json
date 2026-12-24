@@ -1,0 +1,145 @@
+{
+  "seg": {
+    "left": 6500,
+    "right": 1000,
+    "results": {
+      "unmatched": 5498,
+      "file_one": 1001,
+      "approx_one": 1
+    },
+    "by_source": {
+      "('Ulcerative Colitis', 'unmatched')": 1000,
+      "('Polyps', 'file_one')": 1000,
+      "('Esophagitis', 'unmatched')": 1000,
+      "('Normal', 'unmatched')": 2500,
+      "('Instrument', 'unmatched')": 998,
+      "('Instrument', 'approx_one')": 1,
+      "('Instrument', 'file_one')": 1
+    },
+    "hit_target": 1000,
+    "multi_target": 2,
+    "filename_overlap": 0,
+    "one_to_one": 998,
+    "dimension_mismatch": 1,
+    "edges": 1002,
+    "matched_unique_pixel_hashes": 1001,
+    "mask": 1000,
+    "aligned": 1000,
+    "empty": 0,
+    "area": {
+      "n": 1000,
+      "min": 0.004739268974883774,
+      "median": 0.11400724156702018,
+      "max": 0.8118197138419853,
+      "mean": 0.154
+    }
+  },
+  "instrument": {
+    "left": 6500,
+    "right": 590,
+    "results": {
+      "unmatched": 5908,
+      "approx_one": 1,
+      "file_one": 575,
+      "file_multi": 16
+    },
+    "by_source": {
+      "('Ulcerative Colitis', 'unmatched')": 1000,
+      "('Polyps', 'unmatched')": 998,
+      "('Polyps', 'approx_one')": 1,
+      "('Polyps', 'file_one')": 1,
+      "('Esophagitis', 'unmatched')": 1000,
+      "('Normal', 'unmatched')": 2500,
+      "('Instrument', 'unmatched')": 410,
+      "('Instrument', 'file_multi')": 16,
+      "('Instrument', 'file_one')": 574
+    },
+    "hit_target": 590,
+    "multi_target": 18,
+    "filename_overlap": 0,
+    "one_to_one": 572,
+    "dimension_mismatch": 1,
+    "edges": 608,
+    "matched_unique_pixel_hashes": 583,
+    "mask": 590,
+    "aligned": 590,
+    "empty": 0,
+    "area": {
+      "n": 590,
+      "min": 0.004810474537037037,
+      "median": 0.083160400390625,
+      "max": 0.40764476634837965,
+      "mean": 0.099
+    }
+  },
+  "hyper": {
+    "left": 6500,
+    "right": 10662,
+    "results": {
+      "unmatched": 3168,
+      "approx_one": 15,
+      "file_one": 3317
+    },
+    "by_source": {
+      "('Ulcerative Colitis', 'unmatched')": 998,
+      "('Ulcerative Colitis', 'approx_one')": 2,
+      "('Polyps', 'file_one')": 1000,
+      "('Esophagitis', 'unmatched')": 988,
+      "('Esophagitis', 'approx_one')": 12,
+      "('Normal', 'file_one')": 1925,
+      "('Normal', 'unmatched')": 575,
+      "('Instrument', 'file_one')": 392,
+      "('Instrument', 'unmatched')": 607,
+      "('Instrument', 'approx_one')": 1
+    },
+    "hit_target": 3330,
+    "multi_target": 2,
+    "filename_overlap": 0,
+    "one_to_one": 3328,
+    "dimension_mismatch": 15,
+    "edges": 3332,
+    "matched_unique_pixel_hashes": 3331
+  },
+  "x1_sample": {
+    "left": 200,
+    "right": 6500,
+    "results": {
+      "approx_one": 166,
+      "approx_multi": 34
+    },
+    "by_source": {
+      "(None, 'approx_one')": 166,
+      "(None, 'approx_multi')": 34
+    },
+    "hit_target": 329,
+    "multi_target": 6,
+    "filename_overlap": 200,
+    "one_to_one": 166,
+    "dimension_mismatch": 17,
+    "edges": 335,
+    "matched_unique_pixel_hashes": 200,
+    "same_id": {
+      "equal_size": 200,
+      "within_threshold": 200
+    }
+  },
+  "medvigil_slake": {
+    "left": 240,
+    "right": 642,
+    "results": {
+      "unmatched": 180,
+      "pixels_one": 60
+    },
+    "by_source": {
+      "(None, 'unmatched')": 180,
+      "(None, 'pixels_one')": 60
+    },
+    "hit_target": 26,
+    "multi_target": 14,
+    "filename_overlap": 0,
+    "one_to_one": 12,
+    "dimension_mismatch": 0,
+    "edges": 60,
+    "matched_unique_pixel_hashes": 26
+  }
+}

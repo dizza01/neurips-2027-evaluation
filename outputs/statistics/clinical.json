@@ -1,0 +1,1093 @@
+{
+  "morqa_files": {
+    "iiyi_test_ratings_human.json": {
+      "rows": 4800,
+      "encounters": 100,
+      "labels": {
+        "completeness": 800,
+        "disagree_flag": 800,
+        "factual-accuracy": 800,
+        "overall": 800,
+        "relevance": 800,
+        "writing-style": 800
+      },
+      "nonblank_comments": 0
+    },
+    "iiyi_test_ratings_human_v2.json": {
+      "rows": 4800,
+      "encounters": 100,
+      "labels": {
+        "completeness": 800,
+        "disagree_flag": 800,
+        "factual-accuracy": 800,
+        "overall": 800,
+        "relevance": 800,
+        "writing-style": 800
+      },
+      "nonblank_comments": 0
+    },
+    "iiyi_valid_ratings_human.json": {
+      "rows": 2688,
+      "encounters": 56,
+      "labels": {
+        "completeness": 448,
+        "disagree_flag": 448,
+        "factual-accuracy": 448,
+        "overall": 448,
+        "relevance": 448,
+        "writing-style": 448
+      },
+      "nonblank_comments": 0
+    },
+    "liveqa_test_ratings_human.json": {
+      "rows": 295,
+      "encounters": 40,
+      "labels": {
+        "overall": 295
+      },
+      "nonblank_comments": 0
+    },
+    "ratings_comments_human.json": {
+      "rows": 1809,
+      "encounters": 354,
+      "labels": {
+        "null": 1809
+      },
+      "nonblank_comments": 972
+    },
+    "woundcare_test_ratings_human.json": {
+      "rows": 5022,
+      "encounters": 93,
+      "labels": {
+        "completeness": 837,
+        "disagree_flag": 837,
+        "factual-accuracy": 837,
+        "overall": 837,
+        "relevance": 837,
+        "writing-style": 837
+      },
+      "nonblank_comments": 0
+    },
+    "woundcare_valid_ratings_human.json": {
+      "rows": 3150,
+      "encounters": 105,
+      "labels": {
+        "completeness": 525,
+        "disagree_flag": 525,
+        "factual-accuracy": 525,
+        "overall": 525,
+        "relevance": 525,
+        "writing-style": 525
+      },
+      "nonblank_comments": 0
+    },
+    "iiyi_test_ratings_human-zh.json": {
+      "rows": 1000,
+      "encounters": 100,
+      "labels": {
+        "factual-consistency-wgold": 500,
+        "writing-style": 500
+      },
+      "nonblank_comments": 0
+    },
+    "iiyi_valid_ratings_human-zh.json": {
+      "rows": 560,
+      "encounters": 56,
+      "labels": {
+        "factual-consistency-wgold": 280,
+        "writing-style": 280
+      },
+      "nonblank_comments": 0
+    },
+    "meddialog_test_ratings_human-zh.json": {
+      "rows": 1554,
+      "encounters": 259,
+      "labels": {
+        "factual-consistency-wgold": 777,
+        "writing-style": 777
+      },
+      "nonblank_comments": 0
+    },
+    "meddialog_valid_ratings_human-zh.json": {
+      "rows": 1416,
+      "encounters": 236,
+      "labels": {
+        "factual-consistency-wgold": 708,
+        "writing-style": 708
+      },
+      "nonblank_comments": 0
+    },
+    "woundcare_test_ratings_human-zh.json": {
+      "rows": 1116,
+      "encounters": 93,
+      "labels": {
+        "factual-consistency-wgold": 558,
+        "writing-style": 558
+      },
+      "nonblank_comments": 0
+    },
+    "woundcare_valid_ratings_human-zh.json": {
+      "rows": 1050,
+      "encounters": 105,
+      "labels": {
+        "factual-consistency-wgold": 525,
+        "writing-style": 525
+      },
+      "nonblank_comments": 0
+    }
+  },
+  "valid": {
+    "iiyi": {
+      "rows": 2352,
+      "encounters": 56,
+      "source_rows": 56,
+      "unmatched": 0,
+      "query_texts": 56,
+      "images": 157,
+      "images_per_case": {
+        "1": 11,
+        "16": 1,
+        "2": 22,
+        "3": 11,
+        "4": 5,
+        "5": 3,
+        "6": 3
+      },
+      "wound_images_in_zip": null,
+      "refs": 417,
+      "refs_per_case": {
+        "10": 1,
+        "11": 3,
+        "12": 2,
+        "13": 1,
+        "14": 1,
+        "15": 1,
+        "17": 2,
+        "2": 6,
+        "24": 2,
+        "3": 4,
+        "4": 9,
+        "5": 8,
+        "6": 3,
+        "7": 2,
+        "8": 5,
+        "9": 6
+      },
+      "comments": 201,
+      "extension_ids": 56,
+      "rcu_systems": {
+        "counts": {
+          "responses": 168,
+          "with_span": 168,
+          "offset_mismatch": 2
+        },
+        "labels": {
+          "shortest_answer": 255,
+          "medical_iaa": 345
+        },
+        "documents": 56
+      },
+      "rcu_gold": {
+        "counts": {
+          "responses": 529,
+          "with_span": 523,
+          "offset_mismatch": 1
+        },
+        "labels": {
+          "shortest_answer": 609,
+          "medical_iaa": 870,
+          "prognosis": 12
+        },
+        "documents": 56
+      },
+      "en": {
+        "n": 2016,
+        "systems": 168,
+        "responses_per_case": {
+          "3": 56
+        },
+        "duplicate_keys": 0,
+        "raters_per_response": {
+          "2": 168
+        },
+        "reference_count_in_matched_baselines": {
+          "10": 15,
+          "11": 18,
+          "12": 3,
+          "13": 9,
+          "14": 6,
+          "15": 3,
+          "16": 3,
+          "17": 3,
+          "19": 6,
+          "26": 6,
+          "4": 18,
+          "5": 12,
+          "6": 27,
+          "7": 24,
+          "8": 9,
+          "9": 6
+        },
+        "matches": {
+          "unique_morqa_system": 168,
+          "ambiguous_system": 0,
+          "any_morqa_response": 168,
+          "exact_baseline": 168,
+          "exact_rcu": 168,
+          "rcu_trimmed": 168,
+          "changed_text_within_system": 0,
+          "matched_score": 2016
+        },
+        "metrics": {
+          "disagree_flag": {
+            "values": {
+              "0.0": 253,
+              "1.0": 83
+            },
+            "agreement": {
+              "pairs": 168,
+              "equal": 143,
+              "opposite": 25,
+              "exact_fraction": 0.8512
+            }
+          },
+          "completeness": {
+            "values": {
+              "0.0": 45,
+              "0.5": 102,
+              "1.0": 189
+            },
+            "agreement": {
+              "pairs": 168,
+              "equal": 84,
+              "opposite": 22,
+              "exact_fraction": 0.5
+            }
+          },
+          "factual-accuracy": {
+            "values": {
+              "0.0": 77,
+              "0.5": 61,
+              "1.0": 198
+            },
+            "agreement": {
+              "pairs": 168,
+              "equal": 123,
+              "opposite": 8,
+              "exact_fraction": 0.7321
+            }
+          },
+          "relevance": {
+            "values": {
+              "0.0": 66,
+              "0.5": 42,
+              "1.0": 228
+            },
+            "agreement": {
+              "pairs": 168,
+              "equal": 130,
+              "opposite": 10,
+              "exact_fraction": 0.7738
+            }
+          },
+          "writing-style": {
+            "values": {
+              "0.0": 37,
+              "0.5": 66,
+              "1.0": 233
+            },
+            "agreement": {
+              "pairs": 168,
+              "equal": 100,
+              "opposite": 16,
+              "exact_fraction": 0.5952
+            }
+          },
+          "overall": {
+            "values": {
+              "0.0": 75,
+              "0.5": 129,
+              "1.0": 132
+            },
+            "agreement": {
+              "pairs": 168,
+              "equal": 109,
+              "opposite": 4,
+              "exact_fraction": 0.6488
+            }
+          }
+        }
+      },
+      "zh": {
+        "n": 336,
+        "systems": 168,
+        "responses_per_case": {
+          "3": 56
+        },
+        "duplicate_keys": 0,
+        "raters_per_response": {
+          "1": 168
+        },
+        "reference_count_in_matched_baselines": {
+          "10": 15,
+          "11": 18,
+          "12": 3,
+          "13": 9,
+          "14": 6,
+          "15": 3,
+          "16": 3,
+          "17": 3,
+          "19": 6,
+          "26": 6,
+          "4": 18,
+          "5": 12,
+          "6": 27,
+          "7": 24,
+          "8": 9,
+          "9": 6
+        },
+        "matches": {
+          "unique_morqa_system": 168,
+          "ambiguous_system": 0,
+          "any_morqa_response": 168,
+          "exact_baseline": 168,
+          "exact_rcu": 0,
+          "rcu_trimmed": 0,
+          "changed_text_within_system": 0,
+          "matched_score": 336
+        },
+        "metrics": {
+          "factual-consistency-wgold": {
+            "values": {
+              "0.0": 60,
+              "0.5": 97,
+              "1.0": 11
+            },
+            "agreement": {
+              "pairs": 0,
+              "equal": 0,
+              "opposite": 0,
+              "exact_fraction": null
+            }
+          },
+          "writing-style": {
+            "values": {
+              "0.5": 7,
+              "1.0": 161
+            },
+            "agreement": {
+              "pairs": 0,
+              "equal": 0,
+              "opposite": 0,
+              "exact_fraction": null
+            }
+          }
+        }
+      }
+    },
+    "woundcare": {
+      "rows": 2520,
+      "encounters": 105,
+      "source_rows": 105,
+      "unmatched": 0,
+      "query_texts": 84,
+      "images": 147,
+      "images_per_case": {
+        "1": 72,
+        "2": 25,
+        "3": 7,
+        "4": 1
+      },
+      "wound_images_in_zip": 147,
+      "refs": 210,
+      "refs_per_case": {
+        "2": 105
+      },
+      "comments": 122,
+      "wound_type": {
+        "atypical": 8,
+        "traumatic": 89,
+        "unknown": 8
+      },
+      "rcu_systems": {
+        "counts": {
+          "responses": 315,
+          "with_span": 314,
+          "offset_mismatch": 5
+        },
+        "labels": {
+          "shortest_answer": 403,
+          "medical_iaa": 857,
+          "prognosis": 59
+        },
+        "documents": 105
+      },
+      "rcu_gold": {
+        "counts": {
+          "responses": 210,
+          "with_span": 210,
+          "offset_mismatch": 0
+        },
+        "labels": {
+          "shortest_answer": 251,
+          "prognosis": 59,
+          "medical_iaa": 342
+        },
+        "documents": 105
+      },
+      "en": {
+        "n": 1890,
+        "systems": 315,
+        "responses_per_case": {
+          "3": 105
+        },
+        "duplicate_keys": 0,
+        "raters_per_response": {
+          "1": 315
+        },
+        "reference_count_in_matched_baselines": {
+          "2": 315
+        },
+        "matches": {
+          "unique_morqa_system": 315,
+          "ambiguous_system": 0,
+          "any_morqa_response": 315,
+          "exact_baseline": 315,
+          "exact_rcu": 314,
+          "rcu_trimmed": 315,
+          "changed_text_within_system": 0,
+          "matched_score": 1890
+        },
+        "metrics": {
+          "disagree_flag": {
+            "values": {
+              "0.0": 244,
+              "1.0": 71
+            },
+            "agreement": {
+              "pairs": 0,
+              "equal": 0,
+              "opposite": 0,
+              "exact_fraction": null
+            }
+          },
+          "completeness": {
+            "values": {
+              "0.0": 5,
+              "0.5": 39,
+              "1.0": 271
+            },
+            "agreement": {
+              "pairs": 0,
+              "equal": 0,
+              "opposite": 0,
+              "exact_fraction": null
+            }
+          },
+          "factual-accuracy": {
+            "values": {
+              "0.0": 36,
+              "0.5": 26,
+              "1.0": 253
+            },
+            "agreement": {
+              "pairs": 0,
+              "equal": 0,
+              "opposite": 0,
+              "exact_fraction": null
+            }
+          },
+          "relevance": {
+            "values": {
+              "0.0": 6,
+              "0.5": 7,
+              "1.0": 302
+            },
+            "agreement": {
+              "pairs": 0,
+              "equal": 0,
+              "opposite": 0,
+              "exact_fraction": null
+            }
+          },
+          "writing-style": {
+            "values": {
+              "0.0": 4,
+              "0.5": 15,
+              "1.0": 296
+            },
+            "agreement": {
+              "pairs": 0,
+              "equal": 0,
+              "opposite": 0,
+              "exact_fraction": null
+            }
+          },
+          "overall": {
+            "values": {
+              "0.0": 48,
+              "0.5": 66,
+              "1.0": 201
+            },
+            "agreement": {
+              "pairs": 0,
+              "equal": 0,
+              "opposite": 0,
+              "exact_fraction": null
+            }
+          }
+        }
+      },
+      "zh": {
+        "n": 630,
+        "systems": 315,
+        "responses_per_case": {
+          "3": 105
+        },
+        "duplicate_keys": 0,
+        "raters_per_response": {
+          "1": 315
+        },
+        "reference_count_in_matched_baselines": {
+          "2": 315
+        },
+        "matches": {
+          "unique_morqa_system": 315,
+          "ambiguous_system": 0,
+          "any_morqa_response": 315,
+          "exact_baseline": 315,
+          "exact_rcu": 0,
+          "rcu_trimmed": 0,
+          "changed_text_within_system": 0,
+          "matched_score": 630
+        },
+        "metrics": {
+          "factual-consistency-wgold": {
+            "values": {
+              "0.0": 35,
+              "0.5": 162,
+              "1.0": 118
+            },
+            "agreement": {
+              "pairs": 0,
+              "equal": 0,
+              "opposite": 0,
+              "exact_fraction": null
+            }
+          },
+          "writing-style": {
+            "values": {
+              "0.0": 1,
+              "0.5": 8,
+              "1.0": 306
+            },
+            "agreement": {
+              "pairs": 0,
+              "equal": 0,
+              "opposite": 0,
+              "exact_fraction": null
+            }
+          }
+        }
+      }
+    }
+  },
+  "input_only": {
+    "rows": 8106,
+    "values": {
+      "-1.0": 8106
+    },
+    "aligned": 8106
+  },
+  "test": {
+    "iiyi": {
+      "rows": 4200,
+      "encounters": 100,
+      "source_rows": 100,
+      "unmatched": 0,
+      "query_texts": 100,
+      "images": 314,
+      "images_per_case": {
+        "1": 18,
+        "10": 1,
+        "12": 1,
+        "2": 30,
+        "3": 18,
+        "4": 15,
+        "5": 8,
+        "6": 5,
+        "7": 3,
+        "9": 1
+      },
+      "wound_images_in_zip": null,
+      "refs": 926,
+      "refs_per_case": {
+        "10": 8,
+        "11": 4,
+        "12": 3,
+        "13": 7,
+        "14": 1,
+        "15": 2,
+        "16": 2,
+        "17": 2,
+        "18": 2,
+        "19": 1,
+        "2": 5,
+        "20": 1,
+        "21": 3,
+        "22": 1,
+        "23": 1,
+        "25": 1,
+        "3": 6,
+        "4": 8,
+        "5": 7,
+        "6": 8,
+        "7": 8,
+        "8": 13,
+        "9": 6
+      },
+      "comments": 465,
+      "extension_ids": 100,
+      "rcu_systems": {
+        "counts": {
+          "responses": 300,
+          "with_span": 299,
+          "offset_mismatch": 6
+        },
+        "labels": {
+          "shortest_answer": 455,
+          "medical_iaa": 581
+        },
+        "documents": 100
+      },
+      "rcu_gold": {
+        "counts": {
+          "responses": 1126,
+          "with_span": 1126,
+          "offset_mismatch": 0
+        },
+        "labels": {
+          "shortest_answer": 1347,
+          "medical_iaa": 1640,
+          "prognosis": 11
+        },
+        "documents": 100
+      },
+      "en": {
+        "n": 3600,
+        "systems": 300,
+        "responses_per_case": {
+          "3": 100
+        },
+        "duplicate_keys": 0,
+        "raters_per_response": {
+          "2": 300
+        },
+        "reference_count_in_matched_baselines": {
+          "10": 39,
+          "11": 18,
+          "12": 24,
+          "13": 12,
+          "14": 9,
+          "15": 21,
+          "16": 3,
+          "17": 6,
+          "18": 6,
+          "19": 6,
+          "20": 6,
+          "21": 3,
+          "22": 3,
+          "23": 9,
+          "24": 3,
+          "25": 3,
+          "27": 3,
+          "4": 15,
+          "5": 18,
+          "6": 24,
+          "7": 21,
+          "8": 24,
+          "9": 24
+        },
+        "matches": {
+          "unique_morqa_system": 300,
+          "ambiguous_system": 0,
+          "any_morqa_response": 300,
+          "exact_baseline": 300,
+          "exact_rcu": 300,
+          "rcu_trimmed": 300,
+          "changed_text_within_system": 0,
+          "matched_score": 3600
+        },
+        "metrics": {
+          "disagree_flag": {
+            "values": {
+              "0.0": 425,
+              "0.5": 3,
+              "1.0": 172
+            },
+            "agreement": {
+              "pairs": 297,
+              "equal": 233,
+              "opposite": 64,
+              "exact_fraction": 0.7845
+            }
+          },
+          "completeness": {
+            "values": {
+              "0.0": 122,
+              "0.5": 162,
+              "1.0": 316
+            },
+            "agreement": {
+              "pairs": 300,
+              "equal": 126,
+              "opposite": 62,
+              "exact_fraction": 0.42
+            }
+          },
+          "factual-accuracy": {
+            "values": {
+              "0.0": 211,
+              "0.5": 159,
+              "1.0": 229,
+              "5.0": 1
+            },
+            "agreement": {
+              "pairs": 299,
+              "equal": 178,
+              "opposite": 26,
+              "exact_fraction": 0.5953
+            }
+          },
+          "relevance": {
+            "values": {
+              "0.0": 177,
+              "0.5": 115,
+              "1.0": 307,
+              "5.0": 1
+            },
+            "agreement": {
+              "pairs": 299,
+              "equal": 196,
+              "opposite": 31,
+              "exact_fraction": 0.6555
+            }
+          },
+          "writing-style": {
+            "values": {
+              "0.0": 88,
+              "0.5": 160,
+              "1.0": 352
+            },
+            "agreement": {
+              "pairs": 300,
+              "equal": 104,
+              "opposite": 66,
+              "exact_fraction": 0.3467
+            }
+          },
+          "overall": {
+            "values": {
+              "0.0": 204,
+              "0.5": 193,
+              "1.0": 203
+            },
+            "agreement": {
+              "pairs": 300,
+              "equal": 178,
+              "opposite": 17,
+              "exact_fraction": 0.5933
+            }
+          }
+        }
+      },
+      "zh": {
+        "n": 600,
+        "systems": 300,
+        "responses_per_case": {
+          "3": 100
+        },
+        "duplicate_keys": 0,
+        "raters_per_response": {
+          "1": 300
+        },
+        "reference_count_in_matched_baselines": {
+          "10": 39,
+          "11": 18,
+          "12": 24,
+          "13": 12,
+          "14": 9,
+          "15": 21,
+          "16": 3,
+          "17": 6,
+          "18": 6,
+          "19": 6,
+          "20": 6,
+          "21": 3,
+          "22": 3,
+          "23": 9,
+          "24": 3,
+          "25": 3,
+          "27": 3,
+          "4": 15,
+          "5": 18,
+          "6": 24,
+          "7": 21,
+          "8": 24,
+          "9": 24
+        },
+        "matches": {
+          "unique_morqa_system": 300,
+          "ambiguous_system": 0,
+          "any_morqa_response": 300,
+          "exact_baseline": 300,
+          "exact_rcu": 0,
+          "rcu_trimmed": 0,
+          "changed_text_within_system": 0,
+          "matched_score": 600
+        },
+        "metrics": {
+          "factual-consistency-wgold": {
+            "values": {
+              "0.0": 120,
+              "0.5": 157,
+              "1.0": 23
+            },
+            "agreement": {
+              "pairs": 0,
+              "equal": 0,
+              "opposite": 0,
+              "exact_fraction": null
+            }
+          },
+          "writing-style": {
+            "values": {
+              "0.5": 15,
+              "1.0": 285
+            },
+            "agreement": {
+              "pairs": 0,
+              "equal": 0,
+              "opposite": 0,
+              "exact_fraction": null
+            }
+          }
+        }
+      }
+    },
+    "woundcare": {
+      "rows": 3906,
+      "encounters": 93,
+      "source_rows": 93,
+      "unmatched": 0,
+      "query_texts": 79,
+      "images": 152,
+      "images_per_case": {
+        "1": 55,
+        "2": 19,
+        "3": 17,
+        "4": 2
+      },
+      "wound_images_in_zip": 152,
+      "refs": 279,
+      "refs_per_case": {
+        "3": 93
+      },
+      "comments": 184,
+      "wound_type": {
+        "atypical": 2,
+        "pressure": 2,
+        "surgical": 1,
+        "traumatic": 77,
+        "unknown": 11
+      },
+      "rcu_systems": {
+        "counts": {
+          "responses": 279,
+          "with_span": 279,
+          "offset_mismatch": 11
+        },
+        "labels": {
+          "shortest_answer": 391,
+          "medical_iaa": 778,
+          "prognosis": 50
+        },
+        "documents": 93
+      },
+      "rcu_gold": {
+        "counts": {
+          "responses": 279,
+          "with_span": 279,
+          "offset_mismatch": 1
+        },
+        "labels": {
+          "shortest_answer": 376,
+          "medical_iaa": 573,
+          "prognosis": 79
+        },
+        "documents": 93
+      },
+      "en": {
+        "n": 3348,
+        "systems": 279,
+        "responses_per_case": {
+          "3": 93
+        },
+        "duplicate_keys": 0,
+        "raters_per_response": {
+          "2": 279
+        },
+        "reference_count_in_matched_baselines": {
+          "3": 279
+        },
+        "matches": {
+          "unique_morqa_system": 279,
+          "ambiguous_system": 0,
+          "any_morqa_response": 279,
+          "exact_baseline": 279,
+          "exact_rcu": 279,
+          "rcu_trimmed": 279,
+          "changed_text_within_system": 0,
+          "matched_score": 3348
+        },
+        "metrics": {
+          "disagree_flag": {
+            "values": {
+              "0.0": 433,
+              "1.0": 125
+            },
+            "agreement": {
+              "pairs": 279,
+              "equal": 226,
+              "opposite": 53,
+              "exact_fraction": 0.81
+            }
+          },
+          "completeness": {
+            "values": {
+              "0.0": 10,
+              "0.5": 67,
+              "1.0": 481
+            },
+            "agreement": {
+              "pairs": 279,
+              "equal": 220,
+              "opposite": 8,
+              "exact_fraction": 0.7885
+            }
+          },
+          "factual-accuracy": {
+            "values": {
+              "0.0": 41,
+              "0.5": 99,
+              "1.0": 418
+            },
+            "agreement": {
+              "pairs": 279,
+              "equal": 199,
+              "opposite": 5,
+              "exact_fraction": 0.7133
+            }
+          },
+          "relevance": {
+            "values": {
+              "0.0": 4,
+              "0.5": 18,
+              "1.0": 536
+            },
+            "agreement": {
+              "pairs": 279,
+              "equal": 262,
+              "opposite": 3,
+              "exact_fraction": 0.9391
+            }
+          },
+          "writing-style": {
+            "values": {
+              "0.0": 12,
+              "0.5": 27,
+              "1.0": 519
+            },
+            "agreement": {
+              "pairs": 279,
+              "equal": 255,
+              "opposite": 3,
+              "exact_fraction": 0.914
+            }
+          },
+          "overall": {
+            "values": {
+              "0.0": 47,
+              "0.5": 129,
+              "1.0": 382
+            },
+            "agreement": {
+              "pairs": 279,
+              "equal": 188,
+              "opposite": 6,
+              "exact_fraction": 0.6738
+            }
+          }
+        }
+      },
+      "zh": {
+        "n": 558,
+        "systems": 279,
+        "responses_per_case": {
+          "3": 93
+        },
+        "duplicate_keys": 0,
+        "raters_per_response": {
+          "1": 279
+        },
+        "reference_count_in_matched_baselines": {
+          "3": 279
+        },
+        "matches": {
+          "unique_morqa_system": 279,
+          "ambiguous_system": 0,
+          "any_morqa_response": 279,
+          "exact_baseline": 279,
+          "exact_rcu": 0,
+          "rcu_trimmed": 0,
+          "changed_text_within_system": 0,
+          "matched_score": 558
+        },
+        "metrics": {
+          "factual-consistency-wgold": {
+            "values": {
+              "0.0": 24,
+              "0.5": 142,
+              "1.0": 113
+            },
+            "agreement": {
+              "pairs": 0,
+              "equal": 0,
+              "opposite": 0,
+              "exact_fraction": null
+            }
+          },
+          "writing-style": {
+            "values": {
+              "0.5": 3,
+              "1.0": 276
+            },
+            "agreement": {
+              "pairs": 0,
+              "equal": 0,
+              "opposite": 0,
+              "exact_fraction": null
+            }
+          }
+        }
+      }
+    }
+  },
+  "split_encounter_overlap": 0,
+  "version_differences": {
+    "changed": 2,
+    "only_value": 2,
+    "invalid_old": 2,
+    "invalid_new": 0
+  }
+}

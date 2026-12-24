@@ -1,0 +1,41 @@
+table,field,rows,types,missing,empty_containers,distinct
+scene,imageId,10696,{'str': 10696},0,0,10696
+scene,width,10696,{'int': 10696},0,0,281
+scene,objects,10696,{'dict': 10696},0,128,10569
+scene,height,10696,{'int': 10696},0,0,450
+scene,location,10696,{'str': 3265},7431,0,2
+scene,weather,10696,{'str': 952},9744,0,10
+object,objectId,174331,{'str': 174331},0,0,174331
+object,name,174331,{'str': 174331},0,0,1536
+object,h,174331,{'int': 174331},0,0,759
+object,relations,174331,{'list': 174331},0,32121,135564
+object,w,174331,{'int': 174331},0,0,887
+object,attributes,174331,{'list': 174331},0,98131,6678
+object,y,174331,{'int': 174331},0,0,860
+object,x,174331,{'int': 174331},0,0,979
+relations[],object,534889,{'str': 534889},0,0,145006
+relations[],name,534889,{'str': 534889},0,0,295
+question,questionId,132062,{'str': 132062},0,0,132062
+question,semantic,132062,{'list': 132062},0,0,120896
+question,entailed,132062,{'list': 132062},0,23341,108516
+question,equivalent,132062,{'list': 132062},0,0,132062
+question,question,132062,{'str': 132062},0,0,96403
+question,imageId,132062,{'str': 132062},0,0,10234
+question,isBalanced,132062,{'bool': 132062},0,0,1
+question,groups,132062,{'dict': 132062},0,0,43076
+question,answer,132062,{'str': 132062},0,0,1469
+question,semanticStr,132062,{'str': 132062},0,0,120896
+question,annotations,132062,{'dict': 132062},0,0,120902
+question,types,132062,{'dict': 132062},0,0,102
+question,fullAnswer,132062,{'str': 132062},0,0,54057
+types,detailed,132062,{'str': 132062},0,0,102
+types,semantic,132062,{'str': 132062},0,0,5
+types,structural,132062,{'str': 132062},0,0,5
+groups,global,132062,"{'str': 68332, 'NoneType': 63730}",65126,0,110
+groups,local,132062,"{'str': 132038, 'NoneType': 24}",24,0,36831
+annotations,answer,132062,{'dict': 132062},0,82588,24904
+annotations,question,132062,{'dict': 132062},0,23527,102027
+annotations,fullAnswer,132062,{'dict': 132062},0,8335,100016
+semantic[],operation,413705,{'str': 413705},0,0,127
+semantic[],dependencies,413705,{'list': 413705},0,148435,19
+semantic[],argument,413705,{'str': 413705},19784,0,135343

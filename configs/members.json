@@ -1,0 +1,60 @@
+{
+  "gqa": [
+    "readme.txt",
+    "val_balanced_questions.json",
+    "train_balanced_questions.json"
+  ],
+  "hyper": [
+    "labeled-images/image-labels.csv"
+  ],
+  "vizwiz": [
+    "val/VizWiz_val_00003978.jpg",
+    "val/VizWiz_val_00003617.jpg",
+    "val/VizWiz_val_00002510.jpg",
+    "val/VizWiz_val_00000389.jpg",
+    "val/VizWiz_val_00001000.jpg",
+    "val/VizWiz_val_00002482.jpg",
+    "val/VizWiz_val_00002425.jpg",
+    "val/VizWiz_val_00004198.jpg",
+    "val/VizWiz_val_00002843.jpg",
+    "val/VizWiz_val_00003567.jpg",
+    "val/VizWiz_val_00000232.jpg",
+    "val/VizWiz_val_00000926.jpg",
+    "val/VizWiz_val_00000869.jpg",
+    "val/VizWiz_val_00003150.jpg",
+    "val/VizWiz_val_00000523.jpg",
+    "val/VizWiz_val_00003437.jpg",
+    "val/VizWiz_val_00001997.jpg",
+    "val/VizWiz_val_00003875.jpg",
+    "val/VizWiz_val_00003443.jpg",
+    "val/VizWiz_val_00001366.jpg",
+    "val/VizWiz_val_00003181.jpg",
+    "val/VizWiz_val_00001375.jpg",
+    "val/VizWiz_val_00002817.jpg",
+    "val/VizWiz_val_00002382.jpg"
+  ],
+  "clevr": [
+    "CLEVR_v1.0/images/val/CLEVR_val_000000.png",
+    "CLEVR_v1.0/images/val/CLEVR_val_000002.png",
+    "CLEVR_v1.0/images/val/CLEVR_val_000004.png",
+    "CLEVR_v1.0/images/val/CLEVR_val_000007.png",
+    "CLEVR_v1.0/images/val/CLEVR_val_000012.png",
+    "CLEVR_v1.0/images/val/CLEVR_val_000016.png",
+    "CLEVR_v1.0/images/val/CLEVR_val_000027.png",
+    "CLEVR_v1.0/images/val/CLEVR_val_000033.png",
+    "CLEVR_v1.0/images/val/CLEVR_val_000038.png",
+    "CLEVR_v1.0/images/val/CLEVR_val_000043.png",
+    "CLEVR_v1.0/images/val/CLEVR_val_000047.png",
+    "CLEVR_v1.0/images/val/CLEVR_val_000055.png"
+  ],
+  "gqa_images": [
+    "images/2417543.jpg",
+    "images/2385332.jpg",
+    "images/2326180.jpg",
+    "images/713411.jpg",
+    "images/2319662.jpg",
+    "images/2415213.jpg",
+    "images/2371480.jpg",
+    "images/2339979.jpg"
+  ]
+}

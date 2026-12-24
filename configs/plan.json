@@ -1,0 +1,7 @@
+{
+ "core":["medvigil","clevr","x1","mediqa","morqa","gqa","vizwiz"],
+ "enrichment":["kvasir_vqa","seg","instrument","hyper","slake","crossexam","omission","derma","wound","rcu","therapy"],
+ "review":["capsule","vindr","vindrvqa","radgraph","naturalbench","healthbench","noharm"],
+ "selection":"Public annotations first. Sample images by key. Inspect GI pixels for joins. Never use test labels restricted by organisers.",
+ "ceiling_bytes":15000000000
+}

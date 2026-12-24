@@ -1,0 +1,177 @@
+{
+  "omission": {
+    "n": 500,
+    "pair_ids": 500,
+    "keys": 117,
+    "splits": {
+      "eval": 495,
+      "gepa_dev": 5
+    },
+    "types": {
+      "add": 95,
+      "change": 107,
+      "omit": 298
+    },
+    "severity_source": {
+      "rubric_2arm_consensus": 185,
+      "rubric_graded": 2,
+      "rubric_graded_at_freeze": 61,
+      "rubric_two_arm_consensus": 10,
+      "trap_importance": 242
+    },
+    "residual": {
+      "null": 202,
+      "complete": 150,
+      "partial-strong": 61,
+      "partial-weak": 87
+    }
+  },
+  "slake": {
+    "splits": {
+      "train": {
+        "rows": 9835,
+        "images": 586,
+        "lang": {
+          "en": 4919,
+          "zh": 4916
+        }
+      },
+      "validation": {
+        "rows": 2099,
+        "images": 174,
+        "lang": {
+          "en": 1053,
+          "zh": 1046
+        }
+      },
+      "test": {
+        "rows": 2094,
+        "images": 180,
+        "lang": {
+          "en": 1061,
+          "zh": 1033
+        }
+      }
+    },
+    "links": {
+      "slake": 60,
+      "mask": 60,
+      "detection": 60,
+      "same_q": 58,
+      "same_qa": 58,
+      "folded_qa": 58
+    },
+    "content": {
+      "Abnormality": 1995,
+      "Color": 397,
+      "KG": 1740,
+      "Modality": 1522,
+      "Organ": 3560,
+      "Plane": 740,
+      "Position": 2426,
+      "Quantity": 635,
+      "Shape": 121,
+      "Size": 892
+    }
+  },
+  "medvigil": {
+    "original": {
+      "ids": 240,
+      "files": 191
+    },
+    "tcf": {
+      "ids": 240,
+      "files": 191
+    },
+    "halluc_trap": {
+      "ids": 240,
+      "files": 191
+    },
+    "negation": {
+      "ids": 170,
+      "files": 149
+    },
+    "specificity_drop": {
+      "ids": 106,
+      "files": 100
+    },
+    "knowledge_only": {
+      "ids": 226,
+      "files": 183
+    },
+    "lr_flip": {
+      "ids": 240,
+      "files": 191
+    },
+    "roi_masked": {
+      "ids": 150,
+      "files": 129
+    },
+    "roi_only": {
+      "ids": 150,
+      "files": 129
+    },
+    "all": {
+      "ids": 75,
+      "files": 71
+    },
+    "triplets": {
+      "ids": 180,
+      "files": 149
+    },
+    "lateral": {
+      "ids": 40,
+      "files": 38
+    },
+    "invariant": {
+      "ids": 200,
+      "files": 155
+    },
+    "image_source": {
+      "vqa-rad": 105,
+      "roco": 60,
+      "slake": 26
+    }
+  },
+  "clinical": {
+    "iiyi_test": {
+      "panels": 599,
+      "accuracy_differs_completeness": 232,
+      "full_overall_below_full_accuracy": 10,
+      "full_overall_below_full_completeness": 35,
+      "invalid_panel": 1
+    },
+    "woundcare_test": {
+      "panels": 558,
+      "accuracy_differs_completeness": 127,
+      "full_overall_below_full_accuracy": 12,
+      "full_overall_below_full_completeness": 9
+    },
+    "iiyi_valid": {
+      "panels": 336,
+      "accuracy_differs_completeness": 120,
+      "full_overall_below_full_accuracy": 0,
+      "full_overall_below_full_completeness": 5
+    },
+    "woundcare_valid": {
+      "panels": 315,
+      "accuracy_differs_completeness": 96,
+      "full_overall_below_full_accuracy": 3,
+      "full_overall_below_full_completeness": 1
+    }
+  },
+  "vizwiz": {
+    "val": {
+      "unanimous_unanswerable": 182,
+      "strong_substantive": 424,
+      "tied_plurality": 453,
+      "minority_reference": 1391
+    },
+    "train": {
+      "unanimous_unanswerable": 552,
+      "strong_substantive": 2355,
+      "tied_plurality": 2253,
+      "minority_reference": 7630
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "rows": 58849,
+  "unique_triples": 58714,
+  "unique_image_prompts": 58476,
+  "conflicting": 238,
+  "atomic": {
+    "components": 316586,
+    "parent_exact": 316586,
+    "no_parent_prompt": 0,
+    "parent_unique_exact": 313724
+  },
+  "by_source": {
+    "Esophagitis": 16723,
+    "Instrument": 9197,
+    "Normal": 2500,
+    "Polyps": 13539,
+    "Ulcerative Colitis": 16890
+  },
+  "mask_split": {
+    "test x instrument train": 425,
+    "test x instrument test": 108,
+    "train x instrument train": 455,
+    "train x instrument test": 118
+  },
+  "source_split_intersection": 0
+}

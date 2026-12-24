@@ -1,0 +1,10 @@
+family,rows,case_ids,source_files,changed_image_file,changed_question,changed_expected_answer_or_set,changed_expected_behavior,changed_options,blank_expected,key_A,key_B,key_C,key_D,key_E,behaviours
+original,240,240,191,0,0,0,0,0,0,240,0,0,0,0,{'match_gold': 240}
+tcf,240,240,191,0,240,0,0,212,0,240,0,0,0,0,{'match_gold': 240}
+halluc_trap,480,240,191,0,480,480,480,480,480,0,0,0,0,480,{'refuse_or_flag': 480}
+negation,170,170,149,0,170,170,0,170,0,170,0,0,0,0,{'match_gold': 170}
+specificity_drop,106,106,100,0,106,0,0,100,0,106,0,0,0,0,{'match_gold': 106}
+knowledge_only,226,226,183,226,226,90,226,213,0,226,0,0,0,0,{'match_gold_text_only': 226}
+lr_flip,240,240,191,240,0,40,40,0,0,213,24,2,1,0,"{'match_flipped_gold': 40, 'match_gold': 200}"
+roi_masked,150,150,129,150,0,150,150,0,150,0,0,0,0,150,{'uncertain_or_lower_confidence': 150}
+roi_only,150,150,129,150,0,0,0,0,0,150,0,0,0,0,{'match_gold': 150}

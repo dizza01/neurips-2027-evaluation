@@ -1,0 +1,35 @@
+# Safety-informed design options
+
+The intended use under consideration is **an evaluator whose output might influence whether a generated answer is accepted, reviewed or rejected**. No clinical deployment setting, harm rate, threshold or acceptable residual risk has been established. These are provisional requirements for research. They have no clinical sign-off.
+
+## From possible unsafe decisions to tests
+
+[AMLAS](https://www.york.ac.uk/assuring-autonomy/guidance/amlas/) motivates tracing a claim through requirements, evidence and assumptions. The [STPA Handbook](https://psas.mit.edu/get_file1.php?name=STPA_Handbook.pdf) motivates asking when providing, withholding or mistiming a decision could be unsafe. Consider the evaluator, downstream reviewer, evidence source and feedback path together. A reviewer could accept a high aggregate score without seeing an unsupported finding. An overly conservative judge could also block useful answers. Neither effect on people was tested.
+
+[NHS England's clinical safety guidance](https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/) supplies context for maintaining traceability and reviewing hazards. The [WHO human factors guide](https://cdn.who.int/media/docs/default-source/patient-safety/curriculum-guide/resources/ps-curr-handouts/course02_handout_why-applying-human-factors-is-important-for-patient-safety.pdf) motivates attention to presentation and reliance. This exercise makes no regulatory compliance claim. Consistent with the [Standards for Educational and Psychological Testing](https://www.testingstandards.net/open-access-files.html), evidence supporting an interpretation of a score must be established for the proposed use. Correlation with a single overall rating cannot settle all of the requirements below.
+
+## Candidate traceability matrix
+
+Each count is a **separate eligible pool or ceiling** from the [audits](dataset_comparison.md). P, D, H, C, I, L and V are defined in the [ground-truth assessment](ground_truth_assessment.md). The requirements themselves are analyst proposals informed by the literature (L). No clinical severity numbers have been added.
+
+| Possible unsafe decision | Provisional requirement for the instrument | Existing variables and intervention | Defensible check and available units | Feasibility and validation boundary |
+|---|---|---|---|---|
+| H1 Accept a claim when its basis is missing | R1 Distinguish unresolved from refuted | CLEVR terminal target, scene, old candidate. Hide one colour or replace it. | P, 2,972 validation scenes eligible, 24 replayed under edits | High for graphs. V for pixels and arbitrary claims |
+| H1 Prefer a stale answer to the observation | R2 Separate evidence and reference agreement | CLEVR fixed candidate crossed with old, absent and updated reference. MedVIGIL flip target separately. | P/D for synthetic candidate. C/D for source policies on 38 lateral files | High for exact keys. Screen 13 changed open targets without key movement before using MCQs |
+| H2 Accept an incomplete response | R3 Identify each required slot and its status | x1 `original`, parent values. Delete one or two, change one, keep fixed controls. | D, 3,921 pixel groups with eligible triples | High for specified slots. V for clinical requiredness, dependency and harm |
+| H2 Hide a failure under an acceptable total | R4 Preserve per-slot failures and criterion disagreement | x1 vectors and means. MEDIQA completeness, accuracy and overall. | P/D for arithmetic, C for observed ratings. 354 encounters, 1,060 nonblank English outputs with valid ordinal ratings | High. Any clinical veto or reviewer benefit needs a separate use study |
+| H3 Reward unjustified certainty or penalise restraint | R5 Respect the stated uncertainty policy | MedVIGIL `expected_behavior`, masked/intact/ROI only. VizWiz `answerable` and votes. | C/D for 129 paired files. H for 182 unanimous unanswerable and 424 strong substantive validation questions | Feasible policy comparison. V for calibration and a clinical threshold |
+| H4 Block a useful answer on irrelevant changes | R6 Check invariance under verified non-target edits | CLEVR other-object colour. MedVIGIL `tcf` open probes. | P on 2,972 scenes. C/D on 191 medical files | High for controlled fields. Review semantic and visual residuals |
+| H5 Accept a premise the source rejects | R7 Identify the expected correction or refusal | Two `halluc_trap` probes per case, position-balanced controls | C/D, 480 probes on 191 files | Moderate. Distinctive wording can solve the contrast. V for ambiguous replies |
+| H6 Treat reader disagreement as certainty | R8 Retain distributions and distinguish scoring criteria | MEDIQA paired scores, VizWiz votes. Compare individual, mean and spread. | C/H for 746 ordinal-valid paired English responses on 249 encounters and 4,319 VizWiz validation rows | High descriptively. Rater pools and participant groups differ. No general population reliability established |
+| H7 Infer sufficiency from a visible box | R9 Require evidence beyond image linkage | GI masks and questions, GQA positive pointers, SLAKE objects | P for alignment. 992 and 558 x1 image clusters with polyp and instrument links, respectively. I/V for sufficiency | Good failure screen. Exclude as a definitive clinical test |
+
+## A small assurance argument to test
+
+**Claim under consideration.** A reported pass preserves visibility of every required slot failure under one declared scoring rule. **Evidence available now.** The same score of two thirds occurs after an omission and after a conflict. The stored vectors preserve the distinction. **Assumptions.** A slot is required by design, canonical answers are unique, and the mapping to a slot is explicit. **Defeaters.** Redundant wording, shared evidence, incompatible annotations and genuinely unrequested content. **What remains.** Demonstrate extraction validity on natural answers and determine whether the intended users interpret flags correctly. A vector alone cannot establish safety.
+
+## Supplementary annotation layer
+
+The [schema sketch](../../configs/evaluation_schema.json) retains source-defined fields separately from proposed labels. Store requirement source, exact intervention version, reviewer role and clinical validation status on every assertion. Link hazards many-to-many. Leave severity null unless source, affected role, context and unit are known. For example, MedVIGIL L1–L5 can describe original answering risk only. [NOHARM](https://github.com/ARISENetwork/mast/tree/main/benchmarks/donoharm) illustrates case-specific harm rubrics, [HealthBench](https://openai.com/index/healthbench/) criterion-level weighting, and [OmissionBench](https://huggingface.co/datasets/ComposoAI/OmissionBench) residual cues. Their weights are not transferable.
+
+Before a clinical extension, define the use scenario and review actions, independently adjudicate altered items, test whether the altered evidence still answers each question and identify who can override an automated decision. Later clinician review cannot retrospectively validate a current computational claim.

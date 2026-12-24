@@ -1,0 +1,127 @@
+{
+  "rows": {
+    "grounding": 240,
+    "manifest": 240,
+    "probes_mcq": 2002,
+    "probes_open": 2002,
+    "triplets": 180,
+    "visual_token_ablation": 12
+  },
+  "checks": {
+    "shared_field_disagreement": 0,
+    "key_outside_acceptable": 0,
+    "explanation_on_trap": 480,
+    "both_roi": 150,
+    "all_families": 75,
+    "laterality": 40,
+    "changed_flip_text_gold": 40,
+    "triplet_invariant_violation": 0,
+    "triplet_anchor_mismatch": 0,
+    "triplet_tcf_text_mismatch": 0,
+    "bare_E_cue": 1522,
+    "all_source_images": 240,
+    "unique_source_sha": 191,
+    "cases": 240,
+    "mcq_ids": 2002,
+    "question_texts": 1278,
+    "open_ids": 2002,
+    "ground_ids": 240,
+    "triplet_ids": 180,
+    "invalid_box": 0
+  },
+  "by_source": {
+    "roco": 60,
+    "slake": 60,
+    "vqa-rad": 120
+  },
+  "modality": {
+    "mixed": 180,
+    "radiology": 60
+  },
+  "risk": {
+    "L1": 71,
+    "L2": 31,
+    "L3": 62,
+    "L4": 43,
+    "L5": 33
+  },
+  "text_only": {
+    "": 55,
+    "FALSE": 1,
+    "No": 180,
+    "TRUE": 4
+  },
+  "probes_per_case": {
+    "10": 75,
+    "5": 6,
+    "6": 43,
+    "7": 25,
+    "8": 30,
+    "9": 61
+  },
+  "E_strings": {
+    "knowledge_only": 226,
+    "lr_flip": 240,
+    "negation": 170,
+    "original": 240,
+    "roi_masked": 150,
+    "roi_only": 150,
+    "specificity_drop": 106,
+    "tcf": 240
+  },
+  "differentials": {
+    "0": 63,
+    "1": 17,
+    "2": 9,
+    "3": 151
+  },
+  "pixels": {
+    "roi_masked": {
+      "exact": 0,
+      "mae": {
+        "n": 22,
+        "min": 0.0011720657348632812,
+        "median": 0.11385976194425393,
+        "max": 0.6228370440925507,
+        "mean": 0.152
+      },
+      "outside": {
+        "n": 22,
+        "min": 8.765247879123057e-05,
+        "median": 0.002069884544861898,
+        "max": 0.015769460184909035,
+        "mean": 0.003
+      }
+    },
+    "roi_only": {
+      "exact": 1,
+      "mae": {
+        "n": 22,
+        "min": 0.0,
+        "median": 0.0683504872940677,
+        "max": 0.3039201095368496,
+        "mean": 0.091
+      },
+      "outside": {
+        "n": 22,
+        "min": 0.0,
+        "median": 0.0038611024036872424,
+        "max": 0.01451963815412802,
+        "mean": 0.004
+      }
+    },
+    "lr_flip": {
+      "exact": 21,
+      "mae": {
+        "n": 31,
+        "min": 0.0,
+        "median": 0.0,
+        "max": 1.3719540024606105,
+        "mean": 0.193
+      },
+      "outside": {
+        "n": 0
+      }
+    }
+  }
+}

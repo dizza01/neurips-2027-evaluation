@@ -1,0 +1,14 @@
+{
+  "jpeg": "6.2",
+  "turbo": "3.1.1",
+  "evaluated": 6500,
+  "matched": 6500,
+  "unchanged": 0,
+  "all_hash_intersection": 0,
+  "unique_target": 6375,
+  "control_sample": {
+    "70": 0,
+    "75": 200,
+    "80": 0
+  }
+}

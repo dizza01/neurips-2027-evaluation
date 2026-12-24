@@ -1,0 +1,65 @@
+{
+  "seg": {
+    "files": 1000,
+    "boxes_table": 1000,
+    "box_id_join": 1000,
+    "box_dimension_match": 1000,
+    "different_mask_same_pixels": 0,
+    "count_checked": 976,
+    "equal_box_count": 917,
+    "zero_count_positive_mask": 0
+  },
+  "instrument": {
+    "files": 590,
+    "boxes_table": 590,
+    "box_id_join": 590,
+    "box_dimension_match": 590,
+    "different_mask_same_pixels": 8,
+    "count_checked": 533,
+    "equal_box_count": 486,
+    "zero_count_positive_mask": 0,
+    "location_checked": 547,
+    "centroid_in_labels": 540,
+    "none_reported": 0,
+    "skip_multiple_targets": 8
+  },
+  "clinical": {
+    "iiyi_valid": {
+      "rater_code_in_reference": 168,
+      "response_literal_in_reference": 0,
+      "exact_nonblank": 168,
+      "valid_spans": 166,
+      "usable_full_panel": 166,
+      "usable_encounters": 56
+    },
+    "woundcare_valid": {
+      "rater_code_in_reference": 0,
+      "response_literal_in_reference": 0,
+      "exact_nonblank": 313,
+      "valid_spans": 308,
+      "usable_full_panel": 308,
+      "usable_encounters": 105
+    },
+    "iiyi_test": {
+      "rater_code_in_reference": 300,
+      "response_literal_in_reference": 0,
+      "exact_nonblank": 300,
+      "valid_spans": 293,
+      "usable_full_panel": 292,
+      "usable_encounters": 100
+    },
+    "woundcare_test": {
+      "rater_code_in_reference": 0,
+      "response_literal_in_reference": 0,
+      "exact_nonblank": 279,
+      "valid_spans": 270,
+      "usable_full_panel": 270,
+      "usable_encounters": 93
+    }
+  },
+  "slake_split_overlap": {
+    "train-validation": 130,
+    "test-train": 142,
+    "test-validation": 26
+  }
+}

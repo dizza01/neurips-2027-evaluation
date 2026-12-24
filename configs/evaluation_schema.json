@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Exploratory harmonisation sketch, one assertion about one condition",
+  "type": "object",
+  "required": ["source", "cluster_id", "condition", "construct", "label_provenance", "clinical_validation_status", "source_specific"],
+  "properties": {
+    "source": {
+      "type": "object",
+      "required": ["dataset", "revision", "record_key", "rights"],
+      "properties": {
+        "dataset": {"type": "string"}, "revision": {"type": "string"},
+        "split": {"type": ["string", "null"]}, "record_key": {"type": "object"},
+        "rights": {"type": "array", "items": {"type": "string"}},
+        "checksums": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "cluster_id": {"type": "string"},
+    "patient_id": {"type": ["string", "null"]},
+    "condition": {
+      "type": "object", "required": ["observed_inputs", "intervention", "parent_ids"],
+      "properties": {
+        "observed_inputs": {"type": "array", "items": {"type": "string"}},
+        "question_id": {"type": ["string", "null"]},
+        "image_ids": {"type": "array"}, "reference_ids": {"type": "array"},
+        "candidate_id": {"type": ["string", "null"]},
+        "intervention": {"type": "object"}, "parent_ids": {"type": "array"}
+      }
+    },
+    "construct": {"enum": ["factual_correctness", "reference_agreement", "evidence_sufficiency", "evidence_contradiction", "answerability", "slot_coverage", "completeness", "relevance", "style", "response_appropriateness", "clinical_significance", "evaluator_correctness"]},
+    "label_provenance": {"type": "array", "minItems": 1, "items": {"enum": ["C","H","P","D","L","I","V"]}},
+    "label": {}, "derivation": {"type": "string"}, "rater_id": {"type": ["string","null"]},
+    "hazard_id": {"type": "array"}, "evaluation_requirement_id": {"type": "array"},
+    "failure_mode": {"type": ["string","null"]}, "expected_evaluator_behaviour": {"type": ["string","null"]},
+    "requirement_source": {"type": "array"}, "severity_source": {"type": ["object","null"]},
+    "clinical_validation_status": {"enum": ["original_context_only","not_assessed","requires_review","not_applicable"]},
+    "source_specific": {"type": "object"}
+  }
+}

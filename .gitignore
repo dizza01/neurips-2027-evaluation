@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Phase 0. Upstream records, derivatives, samples and caches stay local.
+/data/
+/tmp/
+/outputs/sample_records/
+/outputs/proof_of_concept/
+/outputs/private/
+.DS_Store

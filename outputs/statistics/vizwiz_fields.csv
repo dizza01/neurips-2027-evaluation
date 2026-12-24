@@ -1,0 +1,10 @@
+table,field,rows,types,missing,empty_containers,distinct
+question,image,24842,{'str': 24842},0,0,24842
+question,question,24842,{'str': 24842},0,0,12700
+question,answers,24842,{'list': 24842},0,0,24241
+question,answer_type,24842,{'str': 24842},0,0,4
+question,answerable,24842,{'int': 24842},0,0,2
+answers[],answer,248420,{'str': 248420},2,0,48726
+answers[],answer_confidence,248420,{'str': 248420},0,0,3
+test,image,8000,{'str': 8000},0,0,8000
+test,question,8000,{'str': 8000},0,0,4508

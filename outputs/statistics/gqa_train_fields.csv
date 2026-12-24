@@ -1,0 +1,17 @@
+table,field,rows,types,missing,empty_containers,distinct
+scene,imageId,74942,{'str': 74942},0,0,74942
+scene,width,74942,{'int': 74942},0,0,543
+scene,objects,74942,{'dict': 74942},0,653,74290
+scene,height,74942,{'int': 74942},0,0,722
+scene,location,74942,{'str': 23370},51572,0,2
+scene,weather,74942,{'str': 6600},68342,0,10
+object,objectId,1231134,{'str': 1231134},0,0,1231134
+object,name,1231134,{'str': 1231134},0,0,1702
+object,h,1231134,{'int': 1231134},0,0,981
+object,relations,1231134,{'list': 1231134},0,225534,958230
+object,w,1231134,{'int': 1231134},0,0,1066
+object,attributes,1231134,{'list': 1231134},0,695710,26878
+object,y,1231134,{'int': 1231134},0,0,1006
+object,x,1231134,{'int': 1231134},0,0,1087
+relations[],object,3795907,{'str': 3795907},0,0,1025983
+relations[],name,3795907,{'str': 3795907},0,0,310

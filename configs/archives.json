@@ -1,0 +1,7 @@
+{
+ "clevr": ["https://dl.fbaipublicfiles.com/clevr/CLEVR_v1.0.zip",19021600724],
+ "gqa": ["https://downloads.cs.stanford.edu/nlp/data/gqa/questions1.2.zip",1498616372],
+ "gqa_images": ["https://downloads.cs.stanford.edu/nlp/data/gqa/images.zip",21817965542],
+ "vizwiz": ["https://vizwiz.cs.colorado.edu/VizWiz_final/images/val.zip",3488913457],
+ "hyper": ["https://datasets.simula.no/downloads/hyper-kvasir/hyper-kvasir-labeled-images.zip",3928814344]
+}

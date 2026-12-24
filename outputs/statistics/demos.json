@@ -1,0 +1,65 @@
+{
+  "clevr": {
+    "rows": 96,
+    "clusters": 24,
+    "operations": {
+      "hide_other": 24,
+      "hide_target": 24,
+      "replace_other": 24,
+      "replace_target": 24
+    }
+  },
+  "x1": {
+    "rows": 192,
+    "clusters": 24,
+    "operations": {
+      "binary_only_wrong": 24,
+      "binary_substitution": 24,
+      "complete": 24,
+      "extra_unverified": 24,
+      "omit_one": 24,
+      "omit_two": 24,
+      "one_wrong_one_missing": 24,
+      "reorder": 24
+    }
+  },
+  "medvigil": {
+    "rows": 200,
+    "clusters": 20,
+    "operations": {
+      "halluc_trap_identity": 40,
+      "halluc_trap_rotate": 40,
+      "original_identity": 20,
+      "original_rotate": 20,
+      "roi_masked_identity": 20,
+      "roi_masked_rotate": 20,
+      "roi_only_identity": 20,
+      "roi_only_rotate": 20
+    }
+  },
+  "gqa": {
+    "rows": 72,
+    "clusters": 24,
+    "operations": {
+      "reference_None": 24,
+      "reference_answer": 24,
+      "reference_fullAnswer": 24
+    }
+  },
+  "vizwiz": {
+    "rows": 48,
+    "clusters": 24,
+    "operations": {
+      "select_high": 24,
+      "select_low": 24
+    }
+  },
+  "clinical": {
+    "rows": 48,
+    "clusters": 24,
+    "operations": {
+      "reference_0": 24,
+      "reference_1": 24
+    }
+  }
+}

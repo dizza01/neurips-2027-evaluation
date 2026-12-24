@@ -1,0 +1,10 @@
+table,field,rows,types,missing,empty_containers,distinct
+qa,img_id,159549,{'str': 159549},0,0,6449
+qa,complexity,159549,{'int': 159549},0,0,3
+qa,question,159549,{'str': 159549},0,0,38405
+qa,answer,159549,{'str': 159549},0,0,80103
+qa,original,159549,{'str': 159549},0,0,28457
+qa,question_class,159549,{'list': 159549},0,0,3892
+qa,image,159549,{'str': 159549},0,0,6449
+original[],q,316586,{'str': 316586},0,0,18
+original[],a,316586,{'str': 316586},0,0,501
